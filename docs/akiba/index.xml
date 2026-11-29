@@ -1,6 +1,313 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-<title>日本のハードウェア情報</title><description>日本のPC自作、モバイル、周辺機器ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sun, 29 Nov 2026 00:37:07 +0000</lastBuildDate>
+<title>日本のハードウェア情報</title><description>日本のPC自作、モバイル、周辺機器ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sun, 29 Nov 2026 08:45:06 +0000</lastBuildDate>
+<item><title>GigabyteのGeForce環境でゲームがカクつく不具合。原因はGIGABYTE Control CenterとGeForceドライバと判明。対処方法あり</title><link>https://www.nichepcgamer.com/archives/post-134352.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-134352.html</guid><pubDate>Sat, 28 Nov 2026 16:35:01 +0000</pubDate><description><![CDATA[<p>GigabyteのGeForce環境でゲームがカクつく不具合。原因はGIGABYTE Control CenterとGeForceドライバと判明。対処方法あり
+
+Gigabyte製のGeForce環境でPCゲームがカクつく不具合が発生しています。そしてその原因が判明しました。海外メディアのVideoCardzが報じました 中国bilibiliのコンテンツクリ...
+
+Gigabyte製のGeForce環境でPCゲームがカクつく不具合が発生しています。そしてその原因が判明しました。 海外メディアのVideoCardzが報じました
+
+中国bilibiliのコンテンツクリエイター 51972氏 は、視聴者からRyzen 7 9800X3D + Gigabyte製GeForce RTX 5080環境でPCゲームがカクつくとの報告を受け、この不具合を調査していた。
+
+調査の結果、 ゲームがカクつくのはGIGABYTE Control Center (GCC)と、NVIDIA GeForceドライバ595.71以降の仕様変更が原因だと判明した。
+
+51972氏によるとGeForceドライバの仕様変更により、GIGABYTE Control CenterのRGBライティング機能(RGB Fusion)と相互作用を引き起こし、カクつきが発生していたという。
+
+動作を解析したところ、GIGABYTE Control CenterとGeForceドライバ595.71以降の組み合わせだと、ライティングの制御コマンドをグラボ本体に送信する際、遅延が発生しやすい処理になっていた。 また、カクつきの発生とライティングの動きも連動していた。(カクつきの発生とライトの点滅が視覚的に同期していた)
+
+描画処理とGCCのライティング処理が詰まっているイメージ図 結果、ゲーム表示にカクつきが生じる 595.71ドライバ以降で発生
+
+この不具合は、2026年11月23日付けのGIGABYTE Control Center バージョン26.11.19.01で修正済みだとされている。ただ、GigabyteのWeb…</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2026/11/gigabyte-geforce-rtx-5000-s.jpg" alt="GigabyteのGeForce環境でゲームがカクつく不具合。原因はGIGABYTE Control CenterとGeForceドライバと判明。対処方法あり"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-134352.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2026/11/gigabyte-geforce-rtx-5000-s.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2026/11/gigabyte-geforce-rtx-5000-s.jpg"/></item>
+<item><title>XPPenのブラックフライデー、新製品Magic Pro 13も値下げ。Amazonでは15%オフの14万4330円</title><link>https://smhn.info/202611-xppen-black-friday-sale-2026</link><guid isPermaLink="true">https://smhn.info/202611-xppen-black-friday-sale-2026</guid><pubDate>Sat, 28 Nov 2026 15:08:08 +0000</pubDate><description><![CDATA[<p>XPPenのブラックフライデー、新製品Magic Pro 13も値下げ。Amazonでは15%オフの14万4330円
+
+XPPenは公式ストアで、ブラックフライデーセールを開いています。期間は11月20日（金）から12月3日（木）まで。液タブやペンタブレットが値下がりしており、新製品も対象です。目玉は、Androidを搭載したお絵描きタブレット「Magic Pro 13」。公式ストアでは通常価格1...
+
+XPPenのブラックフライデー、新製品Magic Pro 13も値下げ。Amazonでは15%オフの14万4330円
+
+XPPenは公式ストアで、ブラックフライデーセールを開いています。期間は11月20日（金）から12月3日（木）まで。液タブやペンタブレットが値下がりしており、新製品も対象です。
+
+目玉は、Androidを搭載したお絵描きタブレット「Magic Pro 13」。公式ストアでは通常価格16万9800円から10%オフの15万2820円ですが、Amazonでは通常価格16万9800円から15%オフの 14万4330円 と、さらに安くなっています。販売元はAmazonです。
+
+Magic Pro 13は、XPPenが「1台3役」とうたうタブレット。単体でAndroid 16の創作アプリを使えるほか、PCにつなげば液タブや板タブとしても使えます。ディスプレイは3K・最大120Hzで、16384段階の筆圧を検知するX4ペンが付属します。詳しくは 発売 時の記事で紹介しています。
+
+27インチ・4Kの最上位液タブ「Artist Pro 27（Gen 2）」は、通常価格29万8000円から20%オフの23万8400円。以前 レビュー したように、大手メーカーの半額ほどで買える高コスパな旗艦機です。
+
+15.4インチの「Artist 16 3rd」は、公式ストアで通常価格4万9980円から13%オフの4万3480円。Amazonでも通常価格4万9980円から16%オフの 4万1782円 に下がっています。ダイヤルを2つ備えた機種で、 レビュー のようにコスパの高さが魅力…</p><p><img src="https://smhn.info/wp-content/uploads/2026/04/s-0a858f7a-2054-41f8-aac5-3f5ab1f92bbd.jpg" alt="XPPenのブラックフライデー、新製品Magic Pro 13も値下げ。Amazonでは15%オフの14万4330円"></p>]]></description><source url="https://smhn.info/202611-xppen-black-friday-sale-2026">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/04/s-0a858f7a-2054-41f8-aac5-3f5ab1f92bbd.jpg" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/04/s-0a858f7a-2054-41f8-aac5-3f5ab1f92bbd.jpg"/></item>
+<item><title>Apple Kukatpallyの壁紙とステッカー配布中〜12月10日開店</title><link>https://iphone-mania.jp/funny-609294/</link><guid isPermaLink="true">https://iphone-mania.jp/funny-609294/</guid><pubDate>Sat, 28 Nov 2026 15:05:00 +0000</pubDate><description><![CDATA[<p>Apple Kukatpallyの壁紙とステッカー配布中〜12月10日開店
+
+Appleが、インド南部の主要都市ハイデラバード初となる直営店「Apple Kukatpally（アップル・クカットパリー）」を、現地時間2026年12月10日（木）午後5時にオープンすると発表しました。インド国内では7店舗目のApple Storeとなります。
+
+Apple Kukatpallyの壁紙とステッカー配布中〜12月10日開店
+
+Appleが、インド南部の主要都市ハイデラバード初となる直営店「 Apple Kukatpally （アップル・クカットパリー）」を、現地時間2026年12月10日（木）午後5時にオープンすると発表しました。インド国内では7店舗目のApple Storeとなります。
+
+現在、オープンを記念した オリジナルデザインの壁紙とステッカーが無料配布 されています。
+
+Apple Kukatpallyの開店を記念して公開された壁紙は、Apple公式ストアページからダウンロードできます。アクセスしたデバイスに応じて、iPhone、iPad、Mac向けの画像が用意されています。また、Basic Apple Guyは3種類の壁紙とステッカーをまとめて公開しており、デバイスを切り替えることなくダウンロードできます。
+
+これらの壁紙とステッカーは、ソース欄に記載したBasic Apple GuyのWebページから無料でダウンロードできます。Apple公式サイトでは、開店記念のApple Musicプレイリストも公開されています。
+
+Appleの公式ストアページによると、新店舗「Apple Kukatpally」は、ハイデラバードのLake Shore Mall内にオープンします。開店日時は現地時間12月10日（木）午後5時です。
+
+告知ページには、地元で使用されるテルグ語の挨拶を交えたメッセージが掲載されています。
+
+「ナマスカラム、ハイデラバード。街で初めてのApple Storeがまもなくオープンします。皆さんのアイデアが輝くのを楽しみにしています」
+
+店舗が位置するクカ…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/11/28/th_Apple-Kukatpally-WP-BAG.jpg" alt="Apple Kukatpallyの壁紙とステッカー配布中〜12月10日開店"></p>]]></description><source url="https://iphone-mania.jp/funny-609294/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/11/28/th_Apple-Kukatpally-WP-BAG.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/11/28/th_Apple-Kukatpally-WP-BAG.jpg"/></item>
+<item><title>メモリ価格高騰、2027年後半以降終了か？</title><link>https://smhn.info/202611-trendforce-dram-price-2027-flat-2028-decline</link><guid isPermaLink="true">https://smhn.info/202611-trendforce-dram-price-2027-flat-2028-decline</guid><pubDate>Sat, 28 Nov 2026 14:42:11 +0000</pubDate><description><![CDATA[<p>メモリ価格高騰、2027年後半以降終了か？
+
+台湾の市場調査会社TrendForceは11月27日、DRAMの契約価格が2028年1〜3月期から全製品で下がり始める見通しを示しました。サーバー出荷の伸びが鈍れば、増え続ける供給によって品薄が和らぐとしています。同社はその2日前の11月25日にも、2027年の見通しを引き下げて...
+
+台湾の市場調査会社TrendForceは11月27日、DRAMの契約価格が2028年1〜3月期から全製品で下がり始める見通しを示しました。サーバー出荷の伸びが鈍れば、増え続ける供給によって品薄が和らぐとしています。
+
+同社はその2日前の11月25日にも、2027年の見通しを引き下げていました。品薄そのものは2027年いっぱい続くものの、契約価格の値上がりは四半期を追うごとに小さくなり、後半には前の四半期並みで止まる可能性があるといいます。
+
+7月30日に発表した見通しの時点では、2027年も供給が引き締まり、価格の上昇基調が続くとみていました。
+
+引き下げのきっかけの1つは、一部の中国クラウド事業者の動きです。2027年分のサーバー向けDRAMのうち、長期契約（LTA）以外での調達を、2026年10〜12月期の初めから絞り始めました。
+
+一方で、その分は北米のクラウド事業者がすぐに買い取っており、2027年のDRAM全体のビット需要は引き続き大きく伸びる見通しです。
+
+2027年のDRAMの売上高予測は1兆1500億ドル（約183兆円）に引き下げられましたが、前年比69%増と引き下げ後でも大幅な増加を見込んでいます。
+
+11月27日の続報では、サプライチェーンの各社が2026年10〜12月期の初めから2027〜2028年の生産・販売計画を見直しており、DRAM全体の調達の勢いがわずかに鈍っていると説明しています。
+
+各社が慎重になっている理由と…</p><p><img src="https://smhn.info/wp-content/uploads/2026/11/crucial-ddr5-pro-white-kit-cover.webp" alt="メモリ価格高騰、2027年後半以降終了か？"></p>]]></description><source url="https://smhn.info/202611-trendforce-dram-price-2027-flat-2028-decline">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/11/crucial-ddr5-pro-white-kit-cover.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/11/crucial-ddr5-pro-white-kit-cover.webp"/></item>
+<item><title>【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 SUPERSTRIKE」が税込25,000円</title><link>https://www.gdm.or.jp/pressrelease/2026/1128/662546</link><guid isPermaLink="true">https://www.gdm.or.jp/pressrelease/2026/1128/662546</guid><pubDate>Sat, 28 Nov 2026 13:44:07 +0000</pubDate><description><![CDATA[<p>【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 SUPERSTRIKE」が税込25,000円
+
+重量59gでラピッドトリガーに対応するロジクールGのワイヤレスマウス「PRO X3 SUPERSTRIKE」が、Amazonのブラックフライデー先行セールで15％オフの税込25,000円。
+
+【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 SUPERSTRIKE」が税込25,000円
+
+Amazon.co.jpのブラックフライデー先行セールで、ロジクールGのワイヤレスゲーミングマウス 「PRO X3 SUPERSTRIKE」 のブラック（G-PPD-X3-STRK-MBd）が、過去価格の税込29,500円から15％オフの税込25,000円で販売されている。
+
+本体重量は前モデルの61gから59gに軽量化され、バッテリー駆動時間は最大90時間から135時間に延びた。左右ボタンにはハプティック誘導トリガーシステム「HITS」を採用し、クリックが反応する深さや押したときの振動を調整できる。ラピッドトリガーと最大8,000Hzのポーリングレートにも対応し、軽さを重視しつつクリックの反応まで詰めたいFPSプレイヤーに向く。
+
+文： 編集部 松枝 清顕 ロジクール G（株式会社ロジクール）： https://gaming.logicool.co.jp/ja-jp
+
+【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲーミング…
+
+【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2…
+
+【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」…
+
+【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」…
+
+【ブラックフライデーセール】MSIの280Hz/0.5ms対応湾曲ゲーミングディ…
+
+【ブラックフライデーセール】RTX 5050搭載ゲーミングノートPC、MSI「C…
+
+2026年11月29日 【ブラックフライデーセール】W…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/PRO_X3_SUPERSTRIKE_LIGHTSPEED_001.jpg" alt="【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 SUPERSTRIKE」が税込25,000円"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1128/662546">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/PRO_X3_SUPERSTRIKE_LIGHTSPEED_001.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/PRO_X3_SUPERSTRIKE_LIGHTSPEED_001.jpg"/></item>
+<item><title>Amazonブラックフライデーのスマホセールまとめ！edge 60が格安3万9816円、razr foldは7万4980円値引き</title><link>https://smhn.info/202611-amazon-black-friday-smartphone-sale-roundup-2026</link><guid isPermaLink="true">https://smhn.info/202611-amazon-black-friday-smartphone-sale-roundup-2026</guid><pubDate>Sat, 28 Nov 2026 13:43:24 +0000</pubDate><description><![CDATA[<p>Amazonブラックフライデーのスマホセールまとめ！edge 60が格安3万9816円、razr foldは7万4980円値引き
+
+Amazonブラックフライデーの先行セールで、スマートフォンが多数値下がりしています。販売元がAmazon.co.jpかメーカー公式ストアのものに絞り、11月27日21時40分台にAmazonの商品ページで確かめた価格を、価格帯ごとに安い順でまとめました。値引き額が最も大きいのは...
+
+Amazonブラックフライデーのスマホセールまとめ！edge 60が格安3万9816円、razr foldは7万4980円値引き
+
+Amazonブラックフライデーの先行セールで、スマートフォンが多数値下がりしています。販売元がAmazon.co.jpかメーカー公式ストアのものに絞り、11月27日21時40分台にAmazonの商品ページで確かめた価格を、価格帯ごとに安い順でまとめました。
+
+値引き額が最も大きいのは横折りスマホの「motorola razr fold」で、参考価格29万9800円から25%オフ、7万4980円引きの22万4820円。最も安いのはモトローラの「moto g06」で、参考価格2万6800円から40%オフの1万6175円です。
+
+moto g06 の4GB+128GBモデルは、参考価格2万6800円から40%オフ、1万625円引きの 1万6175円 です。
+
+モトローラのエントリーモデル。約6.9インチ・120Hzの液晶、MediaTek Helio G81 Extreme、5100mAhのバッテリーを備えます。eSIMには対応しません。
+
+REDMI 15 5G は、4GB+128GBが参考価格3万6980円から9%オフ、3362円引きの 3万3618円 、8GB+256GBが参考価格4万1980円から14%オフ、5725円引きの 3…</p><p><img src="https://smhn.info/wp-content/uploads/2026/11/amazon-bf-2026-smartphone-roundup-cover-v2.webp" alt="Amazonブラックフライデーのスマホセールまとめ！edge 60が格安3万9816円、razr foldは7万4980円値引き"></p>]]></description><source url="https://smhn.info/202611-amazon-black-friday-smartphone-sale-roundup-2026">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/11/amazon-bf-2026-smartphone-roundup-cover-v2.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/11/amazon-bf-2026-smartphone-roundup-cover-v2.webp"/></item>
+<item><title>M6 Mac miniが1万6000円引き。13万3800円に。</title><link>https://smhn.info/202611-mac-mini-m6-amazon-black-friday-133800</link><guid isPermaLink="true">https://smhn.info/202611-mac-mini-m6-amazon-black-friday-133800</guid><pubDate>Sat, 28 Nov 2026 13:20:19 +0000</pubDate><description><![CDATA[<p>M6 Mac miniが1万6000円引き。13万3800円に。
+
+静かで省電力なサーバーマシンからちょっとしたAIマシンまで、便利に使えるMac miniですが、安く手に入れたい人に朗報です。Amazonブラックフライデーの先行セールで、M6チップを搭載したAppleの「Mac mini」が値下がりしています。価格は、メモリー16GB・SSD ...
+
+M6 Mac miniが1万6000円引き。13万3800円に。
+
+静かで省電力なサーバーマシンからちょっとしたAIマシンまで、便利に使えるMac miniですが、安く手に入れたい人に朗報です。
+
+Amazonブラックフライデーの 先行セール で、M6チップを搭載したAppleの「Mac mini」が値下がりしています。
+
+価格は、メモリー16GB・SSD 256GBの標準構成が、Apple直販価格14万9800円から11%オフ、1万6000円引きの 13万3800円 です。販売元はAmazon.co.jpです。
+
+Mac miniは、高さ5.0cm、幅と奥行き12.7cmの小さな本体にM6チップを収めたデスクトップ。Appleが8月25日に 発表 し、9月22日に発売しました。M6は12コアCPUと12コアGPUを備え、CPUのうち2つはスーパーコア。M4搭載モデルと比べてCPU性能は最大40%、グラフィックス性能は最大2倍になっています。
+
+背面にはThunderbolt 4ポート3基とHDMI、2.5Gb Ethernetを備え、前面にもUSB-Cポート2基とヘッドフォンジャックを配置。最大3台の外部ディスプレイをつなげます。加えて、Wi-Fi 7とBluetooth 6にも対応します。
+
+また、上位のM5 Pro搭載モデル（15コアCPU、16コアGPU、メモリー24GB、SSD 512GB）も、Apple直販価格29万9800円から10%オフ、3万円引きの 26万9800円 に下がっています。</p><p><img src="https://smhn.info/wp-content/uploads/2026/11/IMG_20261128_221926-scaled.jpg" alt="M6 Mac miniが1万6000円引き。13万3800円に。"></p>]]></description><source url="https://smhn.info/202611-mac-mini-m6-amazon-black-friday-133800">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/11/IMG_20261128_221926-scaled.jpg" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/11/IMG_20261128_221926-scaled.jpg"/></item>
+<item><title>SwitchBotのK11+ Proが30％オフ、1.8万円引き。新しいハブ4やAIアートキャンバス2も</title><link>https://gori.me/sale/peripheral-sale/173181</link><guid isPermaLink="true">https://gori.me/sale/peripheral-sale/173181</guid><pubDate>Sat, 28 Nov 2026 12:30:50 +0000</pubDate><description><![CDATA[<p>SwitchBotのK11+ Proが30％オフ、1.8万円引き。新しいハブ4やAIアートキャンバス2も
+
+SwitchBotの新作ロボット掃除機S30が発売記念で20％オフの71,840円、小さなK11+ Proは30％オフ。最新のスマートリモコン「ハブ4」は15％オフ、AIアートキャンバス2も予約で23％オフ。スマートロックやフロアライト、Nanoleafもまとめた。Amazonブラックフライデーは12月7日まで。
+
+SwitchBotのK11+ Proが30％オフ、1.8万円引き。新しいハブ4やAIアートキャンバス2も
+
+通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ SwitchBotの新作ロボット掃除機S30が20％オフの71,840円、小型のK11+ Proは30％オフ
+
+最新スマートリモコンのハブ4は15％オフ、AIアートキャンバス2（13.3インチ）は予約で23％オフ
+
+スマートロック、RGBIC フロアライト、Echo Dotとハブミニのセット、Nanoleafも割引
+
+Amazonブラックフライデー で、SwitchBotの製品がまとめて安くなっている。11月18日に発売した新作ロボット掃除機 S30 は 発売記念で 20％オフ の71,840円 、小さな K11+ Pro は 30％オフ で約1.8万円引きだ。
+
+SwitchBotは製品の幅が広い。 家電 をまとめて動かすスマートリモコンを土台に、照明やロック、掃除機、絵を飾る AIアートキャンバス2 まで、1つのアプリでつながって楽しめる。
+
+始めるなら、まずはスマートリモコンからがいい。スマートリモコンとは、エアコンやテレビなどのリモコン操作をスマホや声で肩代わりする機器のことで、最新の ハブ4 も 15％オフ になっている。
+
+そのあとに照明をそろえ、次に…</p><p><img src="https://gori.me/uploads/2026/11/1795033278451-SwitchBot-10th-Anniversary-Press-Event-76.jpg" alt="SwitchBotのK11+ Proが30％オフ、1.8万円引き。新しいハブ4やAIアートキャンバス2も"></p>]]></description><source url="https://gori.me/sale/peripheral-sale/173181">gori.me</source><media:content url="https://gori.me/uploads/2026/11/1795033278451-SwitchBot-10th-Anniversary-Press-Event-76.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/11/1795033278451-SwitchBot-10th-Anniversary-Press-Event-76.jpg"/></item>
+<item><title>ハイセンス85U9Rが54％オフ、34.9万円引き。賞を取ったMini LEDなど、評判のいいテレビ5台</title><link>https://gori.me/sale/peripheral-sale/173180</link><guid isPermaLink="true">https://gori.me/sale/peripheral-sale/173180</guid><pubDate>Sat, 28 Nov 2026 11:20:17 +0000</pubDate><description><![CDATA[<p>ハイセンス85U9Rが54％オフ、34.9万円引き。賞を取ったMini LEDなど、評判のいいテレビ5台
+
+ハイセンスの85V型Mini LEDテレビ「85U9R」がAmazonのセールで54％オフ、約34.9万円引き。満足度の高いレグザ65Z770R(A)は26％オフ、LGの77インチ有機ELは20％オフ。割引率ではなく、賞や比較サイトの評価、買った人の満足度で選んだテレビ5台と、選び方をまとめた。
+
+ハイセンス85U9Rが54％オフ、34.9万円引き。賞を取ったMini LEDなど、評判のいいテレビ5台
+
+迷ったらレグザ65Z770R(A)が26％オフ。セールは12月7日まで
+
+通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ ハイセンスの85V型Mini LEDテレビ85U9RがAmazonのセールで54％オフ、約34.9万円引き
+
+価格.comの満足度4.23のレグザ65Z770R(A)は26％オフ、LGの77インチ有機ELは20％オフ
+
+ソニーKJ-65X81Lは36％オフ。音を気にするならサウンドバーを足す前提で
+
+テレビをそろそろ買い替えようかと考えていたなら、今が狙い目だ。 Amazonブラックフライデー はテレビがガツンと安くなるセールで、今年も評価の高いモデルが先行セールの時点でかなり値下がりしている。
+
+中でも目立つのが、 ハイセンスの85V型Mini LEDテレビ「85U9R」 の 54％オフ 、約34.9万円引きだ。U9Rシリーズは、オーディオとビジュアル機器の賞「VGP2026」で大賞を受けたシリーズでもある。
+
+11月30日からの本セールでは、対象のテレビがさらに増える可能性がある。気になるメーカーやブランドが決まっているなら、本セールまで様子を見るのも手だ。
+
+とはいえ、テレビは割引率だけで選ぶと画質や音で後悔しやすい。 そこで、いま安くなっているものの中から、賞や比較サイトの評価、買った人の満足度を見てイチオシの5台に絞った。 セールは12月7日までだ。
+
+Googleでゴリミーをフォロー Disc…</p><p><img src="https://gori.me/uploads/2026/11/1795859854716-TVs-on-Sale-BF2026.jpg" alt="ハイセンス85U9Rが54％オフ、34.9万円引き。賞を取ったMini LEDなど、評判のいいテレビ5台"></p>]]></description><source url="https://gori.me/sale/peripheral-sale/173180">gori.me</source><media:content url="https://gori.me/uploads/2026/11/1795859854716-TVs-on-Sale-BF2026.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/11/1795859854716-TVs-on-Sale-BF2026.jpg"/></item>
+<item><title>Apple Storeオンライン、ドコモ回線契約で開通手続き不能。</title><link>https://smhn.info/202611-docomo-apple-store-online-esim-deadline-extended</link><guid isPermaLink="true">https://smhn.info/202611-docomo-apple-store-online-esim-deadline-extended</guid><pubDate>Sat, 28 Nov 2026 10:09:03 +0000</pubDate><description><![CDATA[<p>Apple Storeオンライン、ドコモ回線契約で開通手続き不能。
+
+Apple Storeオンラインでドコモ回線の契約付きでiPhoneを買っても、新規契約や乗り換え（MNP）では回線を使い始められない状態が続いています。購入後に必要なeSIMの手続きサイトであるドコモオンラインショップが不正アクセスを受けて止まったままで、再開時期も決まっていな...
+
+Apple Storeオンライン、ドコモ回線契約で開通手続き不能。
+
+Apple Storeオンラインでドコモ回線の契約付きでiPhoneを買っても、新規契約や乗り換え（MNP）では回線を使い始められない状態が続いています。
+
+購入後に必要なeSIMの手続きサイトであるドコモオンラインショップが不正アクセスを受けて止まったままで、再開時期も決まっていないためです。
+
+このためドコモは、すでに購入した人に向けて、通信キャリア割引を受けるために必要なeSIM手続きの期限を延長すると案内しています。購入後22時間以内に済ませる必要がある手続きについて、eSIM手続きサイトの再開まで期限を延ばすとしています。
+
+通常の手順 では、Apple Storeオンラインでdocomoを選んで注文した後、画面のQRコードから指定の手続きサイトであるドコモオンラインショップサイトへ移って回線利用手続きを行います。通信キャリア割引を受ける条件は、この手続きを注文完了後22時間以内に終えることです。
+
+しかも、Apple Storeオンラインでのドコモ回線の契約はeSIMが前提です。新規契約・乗り換え（MNP）・機種変更のいずれも、端末が届いたらeSIMを開通する手順になっており、SIMカードを受け取って使う手順は案内されていません。つまり、 新規契約と乗り換えでは、手続きサイトが再開するまで新しい回線を使い始められません 。
+
+しかし、ドコモは2026年11月4日にドコモオンラインショップとMy docomoへの外部からの不正なアクセスを 確認 し、11月5日1時5分ごろから両サイトの各種手続きを止めました。その後の調査では、最大約30万…</p><p><img src="https://smhn.info/wp-content/uploads/2026/11/docomo-apple-store-esim-deadline-extended.webp" alt="Apple Storeオンライン、ドコモ回線契約で開通手続き不能。"></p>]]></description><source url="https://smhn.info/202611-docomo-apple-store-online-esim-deadline-extended">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/11/docomo-apple-store-esim-deadline-extended.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/11/docomo-apple-store-esim-deadline-extended.webp"/></item>
+<item><title>【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2 SUPERSTRIKE」が税込21,980円</title><link>https://www.gdm.or.jp/pressrelease/2026/1128/662514</link><guid isPermaLink="true">https://www.gdm.or.jp/pressrelease/2026/1128/662514</guid><pubDate>Sat, 28 Nov 2026 09:52:28 +0000</pubDate><description><![CDATA[<p>【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2 SUPERSTRIKE」が税込21,980円
+
+ラピッドトリガー対応のロジクールG「PRO X2 SUPERSTRIKE」が、Amazonのブラックフライデー先行セールで17％オフの税込21,980円。
+
+【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2 SUPERSTRIKE」が税込21,980円
+
+ラピッドトリガー対応、クリックの反応も押した感触も調整できる
+
+Amazon.co.jpのブラックフライデー先行セールで、ロジクールGのワイヤレスゲーミングマウス 「PRO X2 SUPERSTRIKE」 のAmazon.co.jp限定モデル（G-PPD-004WL-STRKd）が、過去価格の税込26,500円から17％オフの税込21,980円で販売されている。
+
+特徴は、左右ボタンに採用したハプティック誘導トリガーシステム「HITS」。G HUBから入力が入る押し込みの深さやクリック時の振動を調整できる。ラピッドトリガーを使えば、ボタンを元の位置まで戻さずに次の入力ができるため、FPSなどでクリックを繰り返すときの反応を自分好みに詰めたい人に面白い1台だ。本体重量は61gで、最大8,000Hzのポーリングレートに対応する。
+
+文： 編集部 松枝 清顕 ロジクールG： https://gaming.logicool.co.jp/ja-jp
+
+【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲーミング…
+
+【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 …
+
+【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」…
+
+【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」…
+
+【ブラックフライデーセール】MSIの280Hz/0.5ms対応湾曲ゲーミングディ…
+
+【ブラックフライデーセール】RTX 5050搭載ゲーミングノートPC、MSI「C…
+
+2026年1…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/02/24/pro_x2_superstrike_011.jpg" alt="【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2 SUPERSTRIKE」が税込21,980円"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1128/662514">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/02/24/pro_x2_superstrike_011.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/02/24/pro_x2_superstrike_011.jpg"/></item>
+<item><title>【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」、40mm GPSモデルが税込35,400円</title><link>https://www.gdm.or.jp/pressrelease/2026/1128/662512</link><guid isPermaLink="true">https://www.gdm.or.jp/pressrelease/2026/1128/662512</guid><pubDate>Sat, 28 Nov 2026 09:45:55 +0000</pubDate><description><![CDATA[<p>【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」、40mm GPSモデルが税込35,400円
+
+常時表示と高速充電に対応した「Apple Watch SE 3」の40mm GPSモデルが、Amazonのブラックフライデー先行セールで15％オフの税込35,400円。
+
+【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」、40mm GPSモデルが税込35,400円
+
+手首を上げずに時刻を確認、充電の合間を作りやすい高速充電にも対応
+
+Amazon.co.jpのブラックフライデー先行セールで、Appleのスマートウォッチ 「Apple Watch SE 3」 の40mm GPSモデルが、参考価格の税込41,800円から15％オフの税込35,400円で販売されている。対象はスターライトアルミニウムケースとサンドスポーツバンド（M/L）の組み合わせ。
+
+S10チップと常時表示Retinaディスプレイを搭載し、腕を持ち上げなくても時刻をさっと確認できる。ワークアウトや睡眠の記録に対応するほか、高速充電に対応するので、寝る前の身支度の間など、短い時間に充電を済ませやすい。
+
+文： 編集部 松枝 清顕 Apple Inc.： https://www.apple.com/
+
+【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲーミング…
+
+【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 …
+
+【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2…
+
+【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」…
+
+【ブラックフライデーセール】MSIの280Hz/0.5ms対応湾曲ゲーミングディ…
+
+【ブラックフライデーセール】RTX 5050搭載ゲーミングノートPC、MSI「C…
+
+2026年11月29日 【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲーミングモニターが税込22,800円
+
+2026年1…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/Apple_Watch_SE_3_001.jpg" alt="【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」、40mm GPSモデルが税込35,400円"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1128/662512">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/Apple_Watch_SE_3_001.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/11/28/Apple_Watch_SE_3_001.jpg"/></item>
+<item><title>iPhone 18 Pro Max、中国の大型セールで売れ筋1位。上位10機種のうち6つがiPhone</title><link>https://gori.me/iphone/iphone-news/173177</link><guid isPermaLink="true">https://gori.me/iphone/iphone-news/173177</guid><pubDate>Sat, 28 Nov 2026 09:40:49 +0000</pubDate><description><![CDATA[<p>iPhone 18 Pro Max、中国の大型セールで売れ筋1位。上位10機種のうち6つがiPhone
+
+中国の大型セール「Double 11」の期間中、スマホ市場は前年比17%減。そのなかでiPhoneは売れ筋の上位10機種のうち6つを占め、Appleの販売は8%減にとどまって首位を守った。折りたたみのiPhone Duoも9位に入っている。Counterpoint集計をもとに日本の買い替え事情も整理する。
+
+iPhone 18 Pro Max、中国の大型セールで売れ筋1位。上位10機種のうち6つがiPhone
+
+「Double 11」の期間中、スマホ市場は17%減。iPhone Duoも9位
+
+通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ 中国のDouble 11（集計期間10月12日〜11月13日）で、スマホ市場は前年比17%減。Appleの販売は8%減にとどまった
+
+売れ筋の上位10機種のうち6つがiPhone 17・18シリーズ。1位はiPhone 18 Pro Maxで、iPhone Duoは9位
+
+Counterpointは、価格の上昇で買い替えを先送りする動きが需要を冷やしているとみる。日本でも先送りは出ていると思う
+
+中国の大型セール「Double 11」（11月11日を中心にした買い物イベント）の期間中、 スマホ市場全体が前年比17%減るなか で、 iPhoneが販売の首位を守った 。売れ筋の上位10機種のうち6つが iPhone 17 ・18 Proシリーズで、折りたたみの「 iPhone Duo 」も9位に入っている。
+
+調査会社の Counterpoint Research の集計を、 MacRumors が米国時間11月26日に報じた。集計期間は10月12日〜11月13日（第42〜46週）で、Appleの…</p><p><img src="https://gori.me/uploads/2026/09/iPhoneDuo-iPhone18Pro-AppleWatch-Series12-Ultra4-AirPods5-SepEvent2026-Hands-On-38.jpg" alt="iPhone 18 Pro Max、中国の大型セールで売れ筋1位。上位10機種のうち6つがiPhone"></p>]]></description><source url="https://gori.me/iphone/iphone-news/173177">gori.me</source><media:content url="https://gori.me/uploads/2026/09/iPhoneDuo-iPhone18Pro-AppleWatch-Series12-Ultra4-AirPods5-SepEvent2026-Hands-On-38.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/09/iPhoneDuo-iPhone18Pro-AppleWatch-Series12-Ultra4-AirPods5-SepEvent2026-Hands-On-38.jpg"/></item>
+<item><title>【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」、512GBモデルが23％オフの税込172,900円</title><link>https://www.gdm.or.jp/pressrelease/2026/1128/662511</link><guid isPermaLink="true">https://www.gdm.or.jp/pressrelease/2026/1128/662511</guid><pubDate>Sat, 28 Nov 2026 09:38:04 +0000</pubDate><description><![CDATA[<p>【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」、512GBモデルが23％オフの税込172,900円
+
+Appleの「iPhone Air」512GBモデルが、Amazonのブラックフライデー先行セールで23％オフの税込172,900円。薄さ5.64mm、重量165gで6.5型有機ELを搭載する。
+
+【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」、512GBモデルが23％オフの税込172,900円
+
+6.5型の大画面で165g、写真や動画を本体に残したい人にも
+
+Amazon.co.jpのブラックフライデー先行セールで、AppleのSIMフリースマートフォン 「iPhone Air」 の512GBモデル（スカイブルー）が、参考価格の税込224,800円から23％オフの税込172,900円で販売されている。
+
+厚さ5.64mm、重量165gのチタニウム筐体に、最大120Hz駆動の6.5型有機ELディスプレイとA19 Proチップを搭載する。大画面は欲しいけれど持ち歩く端末は軽くしたい、写真や動画を保存する容量にも余裕が欲しいという人に向く1台だ。なお、SIMはeSIM専用で、物理SIMカードには対応しない。
+
+文： 編集部 松枝 清顕 Apple Inc.： https://www.apple.com/
+
+【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲーミング…
+
+【ブラックフライデーセール】ロジクールGの59gワイヤレスマウス「PRO X3 …
+
+【ブラックフライデーセール】クリックの深さを変えられるロジクールG「PRO X2…
+
+【ブラックフライデーセール】常時表示に対応したApple「Watch SE 3」…
+
+【ブラックフライデーセール】MSIの280Hz/0.5ms対応湾曲ゲーミングディ…
+
+【ブラックフライデーセール】RTX 5050搭載ゲーミングノートPC、MSI「C…
+
+2026年11月29日 【ブラックフライデーセール】WQHDで最大210Hz、ASUSの27型ゲ…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/10/13/iPhone_Air_05.jpg" alt="【ブラックフライデーセール】薄さ5.64mmのApple「iPhone Air」、512GBモデルが23％オフの税込172,900円"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1128/662511">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/10/13/iPhone_Air_05.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/10/13/iPhone_Air_05.jpg"/></item>
+<item><title>iPhoneが圧勝。スマホ米国市場シェア57%を突破</title><link>https://smhn.info/202611-counterpoint-us-smartphone-q3-2026-apple-share-57</link><guid isPermaLink="true">https://smhn.info/202611-counterpoint-us-smartphone-q3-2026-apple-share-57</guid><pubDate>Sat, 28 Nov 2026 09:08:38 +0000</pubDate><description><![CDATA[<p>iPhoneが圧勝。スマホ米国市場シェア57%を突破
+
+米国でもスマホ市場は低迷の傾向にありますが、あの「王者」は逆境にも負けずに拡大しているようです。調査会社のCounterpoint Researchは11月26日、2026年7〜9月期（第3四半期）の米国スマートフォン出荷に関する調査結果（US Market Monitor）を発...
+
+米国でもスマホ市場は低迷の傾向にありますが、あの「王者」は逆境にも負けずに拡大しているようです。
+
+調査会社のCounterpoint Researchは11月26日、2026年7〜9月期（第3四半期）の米国スマートフォン出荷に関する調査結果（US Market Monitor）を発表しました。これによると、米国のスマホ出荷台数は前年同期の2025年7〜9月期から 9%減少 しています。
+
+しかし、市場全体が縮小する中で Appleは好調を維持し、出荷台数ベースのシェアを前年同期の50%から57%へと伸ばしました 。
+
+主要メーカーの中で、出荷台数が前年同期より減らなかったのはAppleだけとなっています。
+
+市場全体が落ち込んだ背景には、御存知の通り、 メモリ価格の上昇 があります。というのも、 Androidメーカーの低価格帯は利幅が最も薄く、部品代の上昇を値上げや出荷減なしで吸収するのが難しいため です。
+
+Counterpoint ResearchのシニアアナリストEmily Herbert氏も「2026年7〜9月期は、部品コストの上昇が米国スマホ市場に大きく響いた四半期だった」と指摘しています。
+
+この影響を最も大きく受けたのがMotorolaです。低価格帯に偏った製品構成がメモリ価格の上昇に圧迫され、シェアは前年同期の12%から4ポイント下がって8%となりました。同社は4〜6月期（第2四半期）に出荷台数を前年同期より伸ばしていたものの、その伸びが打ち消される形になっています。
+
+一方、Samsungのシェアは25%となり、出荷台数絶対数こそ微減したものの、シェアは上昇。 前年同期の24%から1ポイント上昇しました 。フ…</p><p><img src="https://smhn.info/wp-content/uploads/2026/10/apple-iphone-17-color-lineup.webp" alt="iPhoneが圧勝。スマホ米国市場シェア57%を突破"></p>]]></description><source url="https://smhn.info/202611-counterpoint-us-smartphone-q3-2026-apple-share-57">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/10/apple-iphone-17-color-lineup.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/10/apple-iphone-17-color-lineup.webp"/></item>
 <item><title>ゲーミングデバイスが最大約63%オフ！「SteelSeries ブラックフライデーSALE 2026」</title><link>https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160167.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160167.html</guid><pubDate>Sat, 28 Nov 2026 03:30:00 +0000</pubDate><description><![CDATA[<p>ゲーミングデバイスが最大約63%オフ！「SteelSeries ブラックフライデーSALE 2026」
 
 SteelSeriesは、同社ゲーミングデバイスを最大約63%オフにて販売する「SteelSeriesブラックフライデーSALE 2026」を開催する。
@@ -1700,6 +2007,21 @@ LLMを動かすだけならOSの余計な機能は不要――それは理にか
 同氏は純粋なx86-64アセンブリで記述した3つのLLMプロジェクト「llm.asm」を公開している。フェーズ1として、NASMで記述したLinux向けのQwen3-0.6B用推論エンジン「01-qwen3-inference」を開発。これをベースに、Linuxへの依存をなくし、OS部分も含めてアセンブリで記述したのが、フェーズ2となるasm-llm-os.elfだ。C/C++やRustは使っておらず、libcやlibm、動的リンカーなど、一切のランタイムに依存しない。
 
 動作には、AVX2/FMA/F16Cに対応したx86-64 CPUが必要。メモリはモデルの消費分(FP16スケールで614MiB、FP32スケールで649MiB)…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2159/364/1.png" alt="LLMが動くだけのOS。24KBの全アセンブリ製Qwen3-0.6B専用"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2159364.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2159/364/1.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2159/364/1.png"/></item>
+<item><title>【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7</title><link>https://e-earphone.blog/?p=1562008</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562008</guid><pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7
+
+Bravoの受注は東京では初！！この機会をお見逃しなく！！ @eear_holy こんにちは！　e☆イヤホンのほーりーです。 今回のポタフェスでもSeeAudioの受注会を開催します！ SeeAudio オーダーメイドイ […]
+
+【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7
+
+※その他e☆イヤホン実店舗やオンラインストアからはオーダーができません。 ※セミカスタムのオーダーはできません。
+
+HAKUYA (TRUE SOUND Version) 商品詳細はコチラ↓
+
+SeeAudioのカスタムIEMはそのデザインの豊富さも魅力の一つです！ 螺鈿や複数色を選択できるマルチカラー・グラデーションなどもお選びいただけます！
+
+・フェイスプレートオプション（金額はすべて片側の値段となります） QHシリーズ ¥7,100- Micaシリーズ ¥7,100- Shellシリーズ ¥7,100- 炭素繊維シリーズ ¥7,100- 木目パターン ¥7,100- 貝殻の破片 ¥7,100- マルチカラー・グラデーション ¥7,100- 螺鈿細工パネル ¥16,500- オーロラ・フォイル ¥7,100- 金箔・銀箔 ¥7,100- ラメ ¥7,100- RINKO(キャラクター画像 透過) NT01 〜 NT09 ¥14,700- RINKO(キャラクター画像) YT01 〜 YT09 ¥10,500- 流紋 LY01 〜LY02 ¥10,500-
+
+・シェルオプション（金額はすべて片側の値段となります） マルチカラー・グラデーション ¥11,800- 螺鈿細工パネル ¥16,500- オーロラ・フォイル ¥16,500- 金箔・銀箔 ¥11,800-…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp" alt="【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7"></p>]]></description><source url="https://e-earphone.blog/?p=1562008">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp"/></item>
 <item><title>【#ポタフェス 2026冬 秋葉原 】インプレッション(耳型)採取の予約受付開始しました！</title><link>https://e-earphone.blog/?p=1562194</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562194</guid><pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【#ポタフェス 2026冬 秋葉原 】インプレッション(耳型)採取の予約受付開始しました！
 
 ポタフェスまであと2週間とちょっと！！ご予約はお早めに！！ @eear_holy どもですー。e☆イヤホンのほーりーです。 オーダーメイドイヤホン(カスタムIEM)のオーダーに必要なインプレッション(耳型)を、ポタフェス […]
@@ -1760,21 +2082,6 @@ JN-EiB27UおよびJN-IPSB27Uは、27型のIPSパネルを搭載した液晶モ�
 インターフェイスは、HDMI 2.0 2基、DisplayPort 1.2、オーディオ出力、2W×2スピーカーを備える。
 
 本体サイズは463×612×185mm、重量は約…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2159/309/01.jpg" alt="JAPANNEXT、3万円台で4K対応の27型IPS広色域モニターなど3製品"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2159309.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2159/309/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2159/309/01.jpg"/></item>
-<item><title>【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7</title><link>https://e-earphone.blog/?p=1562008</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562008</guid><pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7
-
-Bravoの受注は東京では初！！この機会をお見逃しなく！！ @eear_holy こんにちは！　e☆イヤホンのほーりーです。 今回のポタフェスでもSeeAudioの受注会を開催します！ SeeAudio オーダーメイドイ […]
-
-【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7
-
-※その他e☆イヤホン実店舗やオンラインストアからはオーダーができません。 ※セミカスタムのオーダーはできません。
-
-HAKUYA (TRUE SOUND Version) 商品詳細はコチラ↓
-
-SeeAudioのカスタムIEMはそのデザインの豊富さも魅力の一つです！ 螺鈿や複数色を選択できるマルチカラー・グラデーションなどもお選びいただけます！
-
-・フェイスプレートオプション（金額はすべて片側の値段となります） QHシリーズ ¥7,100- Micaシリーズ ¥7,100- Shellシリーズ ¥7,100- 炭素繊維シリーズ ¥7,100- 木目パターン ¥7,100- 貝殻の破片 ¥7,100- マルチカラー・グラデーション ¥7,100- 螺鈿細工パネル ¥16,500- オーロラ・フォイル ¥7,100- 金箔・銀箔 ¥7,100- ラメ ¥7,100- RINKO(キャラクター画像 透過) NT01 〜 NT09 ¥14,700- RINKO(キャラクター画像) YT01 〜 YT09 ¥10,500- 流紋 LY01 〜LY02 ¥10,500-
-
-・シェルオプション（金額はすべて片側の値段となります） マルチカラー・グラデーション ¥11,800- 螺鈿細工パネル ¥16,500- オーロラ・フォイル ¥16,500- 金箔・銀箔 ¥11,800-…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp" alt="【#ポタフェス 2026冬 秋葉原】SeeAudioオーダーメイドイヤホン受注会vol.7"></p>]]></description><source url="https://e-earphone.blog/?p=1562008">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/7c1bdec26f380b9c1d643e993823bbb8.webp"/></item>
 <item><title>「Core Ultra 5 245K」が初の3万円割れ、Ryzenは値上がりの動きが目立つ [11月後半のCPU価格]</title><link>https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2158919.html</guid><pubDate>Wed, 25 Nov 2026 23:05:00 +0000</pubDate><description><![CDATA[<p>「Core Ultra 5 245K」が初の3万円割れ、Ryzenは値上がりの動きが目立つ [11月後半のCPU価格]
 
 サハロフ佐藤(佐藤 純一)とAKIBA PC Hotline!編集部が、秋葉原各ショップのHDD、SSD、メモリ、CPUの店頭価格を独自に調査し、価格動向をお伝えするコーナーです。PCパーツ購入時などに参考としてご活用下さい。
@@ -1955,6 +2262,15 @@ CPUはM4比で約2～4割、Geekbench 6のGPUスコアは約7割向上
 iMacの2024年モデルと2026年モデルの違いは非常に少ない。スペックでの違いを挙げると、プロセッサ、ストレージの速度、ワイヤレス通信機能、有線LANの速度、初期OSのバージョンの5つだ。
 
 最大の進化点は、やはりプロセッサ…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/504/PH01.jpg" alt="【Hothotレビュー】1世代飛ばしたM6 iMac、4K書き出し時間がM4から4割減"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/hothot/2158504.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/504/PH01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/504/PH01.jpg"/></item>
+<item><title>ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」</title><link>https://pc.watch.impress.co.jp/docs/news/2159314.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2159314.html</guid><pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」
+
+※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
+
+ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」
+
+※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」を Twitch と YouTube で配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
+
+11月19日の配信では、スト6のカクつきとワイヤレスマウスに関する噂やEsports Nations Cup(ENC)などについてトーク。後半では、音声会話型おしゃべりAIアプリのCotomoを使って、ChatPGRことぷげらさんにAIと会話を繰り広げていただきました。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg" alt="ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2159314.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg"/></item>
 <item><title>【Mac Info】macOS 27「写真」が進化、撮影後にAIで画角や視点を変更可能に！</title><link>https://pc.watch.impress.co.jp/docs/column/macinfo/2159075.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/column/macinfo/2159075.html</guid><pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>【Mac Info】macOS 27「写真」が進化、撮影後にAIで画角や視点を変更可能に！
 
 撮影した写真を見返して、もう少し引いて撮ればよかった、違う角度から撮ればよかったと思った経験はありませんか。macOS 27 Golden Gateの「写真」アプリに新たに加わった「拡張」と「リフレーム」なら、そんな写真もApple Intelligenceの力で、あとから画角や視点を変更できます。今回は、この2つの新機能の使い方を、具体的な活用例とともに紹介します。
@@ -1974,15 +2290,6 @@ macOSの「写真」アプリには、写真の不要な部分を取り除く「
 一方の「リフレーム」は、写真を立体的に解析することで、まるで別の位置や角度から撮影したかのように視点を変更できます。
 
 どちらもApple Intelligenceを活…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2159/075/image11.png" alt="【Mac Info】macOS 27「写真」が進化、撮影後にAIで画角や視点を変更可能に！"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/macinfo/2159075.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2159/075/image11.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2159/075/image11.png"/></item>
-<item><title>ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」</title><link>https://pc.watch.impress.co.jp/docs/news/2159314.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2159314.html</guid><pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」
-
-※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
-
-ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」
-
-※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」を Twitch と YouTube で配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
-
-11月19日の配信では、スト6のカクつきとワイヤレスマウスに関する噂やEsports Nations Cup(ENC)などについてトーク。後半では、音声会話型おしゃべりAIアプリのCotomoを使って、ChatPGRことぷげらさんにAIと会話を繰り広げていただきました。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg" alt="ガチくんに! 第441回切り抜き「スト6のカクつきはマウスのせい？ENC代表どうなる？」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2159314.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2159/314/01.jpg"/></item>
 <item><title>1Password、バックエンドへの不正アクセスを公表。保管庫の中身は影響なし</title><link>https://gori.me/apps/iphone-app-news/173091</link><guid isPermaLink="true">https://gori.me/apps/iphone-app-news/173091</guid><pubDate>Wed, 25 Nov 2026 20:36:13 +0000</pubDate><description><![CDATA[<p>1Password、バックエンドへの不正アクセスを公表。保管庫の中身は影響なし
 
 1Passwordが2026年11月25日付の公式ブログで、バックエンドシステムへの不正アクセスを公表した。顧客のアカウント情報の一部がコピーされたが、同社によると保管庫の中身と鍵は影響を受けていない。利用者がアカウントで更新する必要はなく、1Passwordをかたる連絡には注意が必要だ。影響人数や地域は公表されていない。
@@ -2460,21 +2767,6 @@ ATH-TWX9MK3 BK (E)は、ワイヤレスのハイレゾオーディオに対応�
 Acerブランドのカナル型ワイヤレスイヤフォン「OHR628」が、11月18日頃の価格から6,002円引きとなる3,997円で購入が可能だ。価格は段階的に下げられており、11月20日以降は同じセール価格で販売されていたが、セール期限は本日23時59分までとなっている。
 
 Acer OHR628は、通話時に利用できるENCノイズキャンセリング機能を搭載するカナル型のワイヤ…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/989/03.jpg" alt="【本日みつけたお買い得品】オーテクのノイキャン搭載イヤフォンが3,800円引きで販売中"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/todays_sales/2158989.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/989/03.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/989/03.jpg"/></item>
-<item><title>【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！</title><link>https://e-earphone.blog/?p=1562285</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562285</guid><pubDate>Wed, 25 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！
-
-迫力の重低音とエアフロー制御により伸びやかな高音域と繊細なディテールと空気感！！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はaune audioからの新製品のご紹介です。 aune audio AR3000 2 […]
-
-【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！
-
-迫力の重低音とエアフロー制御により伸びやかな高音域と繊細なディテールと空気感！！
-
-高効率なドライバーシステムと最適化されたエアフロー制御により、AR3000は大きな音の変化にも余裕をもって対応します。深く伸びやかで、厚みと迫力のある低音を再現。音楽のリズムや感情豊かな表現を忠実に伝え、映画やゲームの世界にいっそう引き込まれる臨場感を生み出します。
-
-独自の傾斜型ドライバーバッフルと、専用設計の傾斜イヤーパッドを組み合わせることで、より自然な空間表現を実現します。AR3000は、奥行きのある音場と正確な音像定位を再現。さらに、オープンバックグリルの設計が、開放感と空気感をいっそう高めます。
-
-人間工学に基づく設計思想をさらに発展させ、AR3000ではヘッドバンドの寸法やカーブを細かく最適化。さまざまな頭の形にフィットしやすく、頭や頬に過度な圧迫感を与えません。イヤーパッドには通気性に優れた音響用メモリーフォームを採用し、耳をすっぽり包み込むサイズに設計。長時間のリスニングでも快適な装着感が続きます。
-
-27Ωの公称インピーダンスと115dB SPL（1kHz／1Vrms）の感度を備えたAR3000は、幅広い機器でお楽しみいただけます。付属ケーブルは、1.5mのOFC 3.5mm …</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp" alt="【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1562285">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp"/></item>
 <item><title>【11/28発売】LEPIC EQUIPから新たに設計開発を行ったポータブルDAC収納ケース DAC POCKET 2 が登場！</title><link>https://e-earphone.blog/?p=1562320</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562320</guid><pubDate>Wed, 25 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/28発売】LEPIC EQUIPから新たに設計開発を行ったポータブルDAC収納ケース DAC POCKET 2 が登場！
 
 ルーフラックから着想を得たシリコンバンド構造と専用開発高伸縮性シリコンバンド採用 こんにちは！e☆イヤホンのPRスタッフです！ 今回はLEPIC EQUIPからの新製品のご紹介です。 LEPIC EQUIP DAC PO […]
@@ -2490,6 +2782,21 @@ LEPIC は、人々の暮らしや趣味のための新しいアイデアを形�
 ルーフラックから着想を得たシリコンバンド構造で操作性と視認性向上
 
 使用するDACのサイズに柔軟に対応できるよう、DAC POCKET 2専用に開発した高伸縮性シリコン…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/LEPIC-EQUIP-DAC-POCKET-2.webp" alt="【11/28発売】LEPIC EQUIPから新たに設計開発を行ったポータブルDAC収納ケース DAC POCKET 2 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1562320">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/LEPIC-EQUIP-DAC-POCKET-2.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/LEPIC-EQUIP-DAC-POCKET-2.webp"/></item>
+<item><title>【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！</title><link>https://e-earphone.blog/?p=1562285</link><guid isPermaLink="true">https://e-earphone.blog/?p=1562285</guid><pubDate>Wed, 25 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！
+
+迫力の重低音とエアフロー制御により伸びやかな高音域と繊細なディテールと空気感！！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はaune audioからの新製品のご紹介です。 aune audio AR3000 2 […]
+
+【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！
+
+迫力の重低音とエアフロー制御により伸びやかな高音域と繊細なディテールと空気感！！
+
+高効率なドライバーシステムと最適化されたエアフロー制御により、AR3000は大きな音の変化にも余裕をもって対応します。深く伸びやかで、厚みと迫力のある低音を再現。音楽のリズムや感情豊かな表現を忠実に伝え、映画やゲームの世界にいっそう引き込まれる臨場感を生み出します。
+
+独自の傾斜型ドライバーバッフルと、専用設計の傾斜イヤーパッドを組み合わせることで、より自然な空間表現を実現します。AR3000は、奥行きのある音場と正確な音像定位を再現。さらに、オープンバックグリルの設計が、開放感と空気感をいっそう高めます。
+
+人間工学に基づく設計思想をさらに発展させ、AR3000ではヘッドバンドの寸法やカーブを細かく最適化。さまざまな頭の形にフィットしやすく、頭や頬に過度な圧迫感を与えません。イヤーパッドには通気性に優れた音響用メモリーフォームを採用し、耳をすっぽり包み込むサイズに設計。長時間のリスニングでも快適な装着感が続きます。
+
+27Ωの公称インピーダンスと115dB SPL（1kHz／1Vrms）の感度を備えたAR3000は、幅広い機器でお楽しみいただけます。付属ケーブルは、1.5mのOFC 3.5mm …</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp" alt="【11/28発売】aune audioからドライバー内部のエアフローが特徴のヘッドホン AR3000/AR5000 MK2 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1562285">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/654cb440c5fa95d112a8b6601112314e.webp"/></item>
 <item><title>腕時計風デザインのトイカメラ「スマートウォッチ型TOYカメラ2」が800円</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2158380.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2158380.html</guid><pubDate>Wed, 25 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>腕時計風デザインのトイカメラ「スマートウォッチ型TOYカメラ2」が800円
 
 腕時計風デザインのトイカメラ「スマートウォッチ型TOYカメラ2」が、あきばお～弐號店に入荷。
@@ -3342,6 +3649,15 @@ Apple福岡以外の店舗では店頭在庫がほぼ無く、49,800円への値
 日本でも同じ傾向が出ている。僕がApple Storeで確認したところ、注文しても届くのは最短で12月9日。近所で確認した店舗（Apple福岡を除く）では、店頭在庫がまったくない状態だった。
 
 Apple TV 4K （第4世代）は11月13日に発売された新モデルで、日本での価格は 税込49,800円 、ストレージは128GBの1種類のみ。A19チップと8GB…</p><p><img src="https://gori.me/uploads/2026/11/1795420897081-Apple-TV-4K-4th-Generation-Review-18-1795420897.jpg" alt="Apple TV 4K（第4世代）が品薄、日本の納期は最短12月9日。欧米でも入荷待ちが続く"></p>]]></description><source url="https://gori.me/appletv/172999">gori.me</source><media:content url="https://gori.me/uploads/2026/11/1795420897081-Apple-TV-4K-4th-Generation-Review-18-1795420897.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/11/1795420897081-Apple-TV-4K-4th-Generation-Review-18-1795420897.jpg"/></item>
+<item><title>Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html</guid><pubDate>Mon, 23 Nov 2026 22:00:00 +0000</pubDate><description><![CDATA[<p>Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中
+
+Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「PC-VKL21XZG7」の中古品が、パソコン工房の通販サイトで販売中。販売されているのは3か月保証が付いた中古品で、価格は34,980円となっています。
+
+Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中
+
+Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「PC-VKL21XZG7」の中古品が、 パソコン工房の通販サイト で販売中。販売されているのは3か月保証が付いた中古品で、価格は34,980円となっています。
+
+主な仕様は、ディスプレイ解像度が1,366×768ドット、メモリが8GB、ストレージが256GB SSD、OSがWindows 11 Home(MAR)。このほか、Webカメラや有線/無線LAN機能、DVD-ROMドライブなどを搭載しています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg" alt="Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg"/></item>
 <item><title>�������饤�����ΤƤ��ߥ꥿�꡼�ǥ��ե��󥹡�Gate of Gates�סʥ������ġˡ������ʥ������ǹ�ά�Ǥ�����ά���ȡ����줫�饢�ݥ����ץ��ظ�����ʪ���Ȥϡ�G-STAR 2026��</title><link>https://www.4gamer.net/games/059/G105911/20261121008/</link><guid isPermaLink="true">https://www.4gamer.net/games/059/G105911/20261121008/</guid><pubDate>Mon, 23 Nov 2026 22:00:00 +0000</pubDate><description><![CDATA[<p>�������饤�����ΤƤ��ߥ꥿�꡼�ǥ��ե��󥹡�Gate of Gates�סʥ������ġˡ������ʥ������ǹ�ά�Ǥ�����ά���ȡ����줫�饢�ݥ����ץ��ظ�����ʪ���Ȥϡ�G-STAR 2026��
 
 ディフェンスゲーム「Gate of Gates」（ゲオゲツ）の開発陣に，ローグライク育成を廃止した経緯やギミック重視の戦略，アポカリプスへ向かう物語，12月に実施されるCBTの内容をG-STAR 2…
@@ -3355,15 +3671,6 @@ Apple TV 4K （第4世代）は11月13日に発売された新モデルで、日
 ↓アイコン/タイトル↓ フレームレート至上主義者が「GTA6」に備えて目をデチューンしてみた話 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
 ↓アイコン/タイトル↓ 本日発売20周年を迎えたPS3は，“何でも再生できる”稀代のエンタテインメントコンピュータだった ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像…</p><p><img src="https://www.4gamer.net/games/059/G105911/20261121008/SS/008.jpg" alt="�������饤�����ΤƤ��ߥ꥿�꡼�ǥ��ե��󥹡�Gate of Gates�סʥ������ġˡ������ʥ������ǹ�ά�Ǥ�����ά���ȡ����줫�饢�ݥ����ץ��ظ�����ʪ���Ȥϡ�G-STAR 2026��"></p>]]></description><source url="https://www.4gamer.net/games/059/G105911/20261121008/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/059/G105911/20261121008/SS/008.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/059/G105911/20261121008/SS/008.jpg"/></item>
-<item><title>Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html</guid><pubDate>Mon, 23 Nov 2026 22:00:00 +0000</pubDate><description><![CDATA[<p>Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中
-
-Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「PC-VKL21XZG7」の中古品が、パソコン工房の通販サイトで販売中。販売されているのは3か月保証が付いた中古品で、価格は34,980円となっています。
-
-Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中
-
-Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「PC-VKL21XZG7」の中古品が、 パソコン工房の通販サイト で販売中。販売されているのは3か月保証が付いた中古品で、価格は34,980円となっています。
-
-主な仕様は、ディスプレイ解像度が1,366×768ドット、メモリが8GB、ストレージが256GB SSD、OSがWindows 11 Home(MAR)。このほか、Webカメラや有線/無線LAN機能、DVD-ROMドライブなどを搭載しています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg" alt="Core i3-10110UやDVD-ROMドライブ搭載のNEC製15.6型ノートPCが34,980円、パソコン工房で中古品が販売中"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2158459.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2158/459/a1.jpg"/></item>
 <item><title>HomePod mini 2とAirPods Max 2に(PRODUCT)RED版、約2年ぶり復活。12月1日前後に登場か</title><link>https://gori.me/apple/apple-news/173006</link><guid isPermaLink="true">https://gori.me/apple/apple-news/173006</guid><pubDate>Mon, 23 Nov 2026 21:40:05 +0000</pubDate><description><![CDATA[<p>HomePod mini 2とAirPods Max 2に(PRODUCT)RED版、約2年ぶり復活。12月1日前後に登場か
 
 Appleが、HomePod mini 2とAirPods Max 2に(PRODUCT)RED版を用意していると、Bloombergが報じた。配色はHomePod miniが赤いメッシュ、AirPods Maxはシルバー本体に白と赤を差し色にするとみられる。発売は12月1日前後になりそうだが、日本の価格・発売日は未発表。
@@ -5949,21 +6256,6 @@ NANDフラッシュ、ついに値下がりへ。2027年第1四半期に最大-5
 その一方で、中国のCSPはGPU不足、在庫水準の上昇、トークン価格の競争激化といった課題に直面している。このため、2027年の企業向けSSDの発注総数を大きく削減し、削減幅は米国の需要増加分を上回る。
 
 また、消費者市場では、低価格メモリの在庫が2027年に枯渇すると予測しており、完成品の価格が上昇するため、出荷量が減少。コス…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/129/1.jpg" alt="NANDフラッシュ、ついに値下がりへ。2027年第1四半期に最大-5%の予測"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2158129.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/129/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/129/1.jpg"/></item>
-<item><title>���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�</title><link>https://www.4gamer.net/games/023/G002336/20261119017/</link><guid isPermaLink="true">https://www.4gamer.net/games/023/G002336/20261119017/</guid><pubDate>Fri, 20 Nov 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�
-
-「Logicool G」から登場したゲーミングマウス「PRO X3 SUPERSTRIKE」は，2026年2月に発売となった「PRO X2 SUPERSTRIKE」の改良版だ。クリック感を調整できる…
-
-ラピトリ対応eスポーツ向けマウスの改良版「PRO X3 SUPERSTRIKE」レビュー。前モデルの個性はそのままでしっかり正統進化 ↓全体の横幅を指定↓ ↓コンテンツエリア↓ ↓ヘッダー↓ ↓Hottest Game Now（ロゴ横広告）↓ ↓ユーティリティ↓ ↓基本メニュー↓ RSS
-
-↓アイコン/タイトル↓ 俺，この仕事が終わったらGTA6するんだ……“発売されたけどまだ遊べない”現実社会のサバイバーに贈る「グランド・セフト・オートVI」これまでの歩み ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ 10年前の4Gamer人気記事を見よう【2016年・秋】。ついに次世代機Nintendo Switchが発表！ PlayStation 4 Proは分解されとる ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ フレームレート至上主義者が「GTA6」に備えて目をデチューンしてみた話 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ 本日発売20周年を迎えたPS3は，“何でも再生できる”稀代のエンタテインメントコンピュータだった ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ 「グランド・セフト・オートVI」をプレイする前に知っておきたい「GTA」ユニバースの…</p><p><img src="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg" alt="���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�"></p>]]></description><source url="https://www.4gamer.net/games/023/G002336/20261119017/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg"/></item>
 <item><title>【最強候補】Audio-Technicaから発売された待望の新作ワイヤレスイヤホン「ATH-TWX9MK3」の性能レビュー！</title><link>https://e-earphone.blog/?p=1560911</link><guid isPermaLink="true">https://e-earphone.blog/?p=1560911</guid><pubDate>Fri, 20 Nov 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>【最強候補】Audio-Technicaから発売された待望の新作ワイヤレスイヤホン「ATH-TWX9MK3」の性能レビュー！
 
 「サウンドナビゲーター」がかなーり良い機能！e☆イヤホン各店舗で試聴可能ですよ！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はAudio-Technicaからのワイヤレスイヤホン「ATH-TWX9MK3」のご紹介 […]
@@ -6002,6 +6294,21 @@ NANDフラッシュ、ついに値下がりへ。2027年第1四半期に最大-5
 ↓アイコン/タイトル↓ 本日発売20周年を迎えたPS3は，“何でも再生できる”稀代のエンタテインメントコンピュータだった ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
 ↓アイコン/タイトル↓ 「グランド・セフト・オートVI」をプレイする前に知っておきたい「GTA」ユニバースの話 ↑アイコ…</p><p><img src="https://www.4gamer.net/games/560/G056049/20261030025/SS/024.jpg" alt="���⤯�פ����äȳڤ�������Pikmin Bloom��5��ǯ����ȯ��Ǥ�Ԥλ�﨑ͧ�ɻ���ʹ����5ǯ�֤ǹ����ä�ͷ�ӤȤ��줫���Υ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/560/G056049/20261030025/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/560/G056049/20261030025/SS/024.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/560/G056049/20261030025/SS/024.jpg"/></item>
+<item><title>���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�</title><link>https://www.4gamer.net/games/023/G002336/20261119017/</link><guid isPermaLink="true">https://www.4gamer.net/games/023/G002336/20261119017/</guid><pubDate>Fri, 20 Nov 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�
+
+「Logicool G」から登場したゲーミングマウス「PRO X3 SUPERSTRIKE」は，2026年2月に発売となった「PRO X2 SUPERSTRIKE」の改良版だ。クリック感を調整できる…
+
+ラピトリ対応eスポーツ向けマウスの改良版「PRO X3 SUPERSTRIKE」レビュー。前モデルの個性はそのままでしっかり正統進化 ↓全体の横幅を指定↓ ↓コンテンツエリア↓ ↓ヘッダー↓ ↓Hottest Game Now（ロゴ横広告）↓ ↓ユーティリティ↓ ↓基本メニュー↓ RSS
+
+↓アイコン/タイトル↓ 俺，この仕事が終わったらGTA6するんだ……“発売されたけどまだ遊べない”現実社会のサバイバーに贈る「グランド・セフト・オートVI」これまでの歩み ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ 10年前の4Gamer人気記事を見よう【2016年・秋】。ついに次世代機Nintendo Switchが発表！ PlayStation 4 Proは分解されとる ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ フレームレート至上主義者が「GTA6」に備えて目をデチューンしてみた話 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ 本日発売20周年を迎えたPS3は，“何でも再生できる”稀代のエンタテインメントコンピュータだった ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ 「グランド・セフト・オートVI」をプレイする前に知っておきたい「GTA」ユニバースの…</p><p><img src="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg" alt="���ԥȥ��б�e���ݡ��ĸ����ޥ����β����ǡ�PRO X3 SUPERSTRIKE�ץ��ӥ塼�������ǥ��θ����Ϥ��ΤޤޤǤ��ä��������ʲ�"></p>]]></description><source url="https://www.4gamer.net/games/023/G002336/20261119017/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/023/G002336/20261119017/SS/006.jpg"/></item>
 <item><title>他社アプリで仕事用番号から発信？iPhoneのデュアルSIM連携が広がるか</title><link>https://iphone-mania.jp/apple-608906/</link><guid isPermaLink="true">https://iphone-mania.jp/apple-608906/</guid><pubDate>Fri, 20 Nov 2026 02:35:20 +0000</pubDate><description><![CDATA[<p>他社アプリで仕事用番号から発信？iPhoneのデュアルSIM連携が広がるか
 
 デュアルSIMで仕事用と個人用の番号を1台のiPhoneにまとめていると、標準の電話アプリ以外でも番号を見分けられるかが気になります。海外メディアの報道によると、Appleは他社の通話・連絡先アプリが回線名や優先回線、通 […]
@@ -6045,6 +6352,46 @@ DDR6は現在開発中の次世代メモリ規格で、帯域幅、容量、電�
 自作PCユーザーにとって何よりの注目点はモジュールの長さだ。DDR6のモジュール長は74mmで、ついにというべきか、SDRAM時代から約30年間続いた133.35mmから短縮される。この133.35mmは奇しくも5.25インチちょうどで、光学ドライブなどを収める5.25インチベイの呼び名と同じ数字だが、これが小型化されるわけだ。
 
 また、フォームファクタはRDIMM、UDIMM、CAMMの3種が定義される見込み。ここには、ノートPCに広く使われてきたSO-DIMMが並んでいない。そもそもモジュールが…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/081/1.jpg" alt="JEDEC、次世代メモリ「DDR6」プレビュー公開。モジュールは74mmに小型化"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2158081.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/081/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/081/1.jpg"/></item>
+<item><title>【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！</title><link>https://e-earphone.blog/?p=1561641</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561641</guid><pubDate>Fri, 20 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！
+
+滑らかで深みのあるサウンド体験を/Kunlun Pro新たなストリーミング体験を こんにちは！e☆イヤホンのPRスタッフです！ 今回はSHANLINGからの新製品のご紹介です。 SHANLING SCD1.3 R 202 […]
+
+【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！
+
+滑らかで深みのあるサウンド体験を/Kunlun Pro新たなストリーミング体験を
+
+R2R DACを採用したSACDプレーヤー 滑らかで、深みのあるサウンド体験を
+
+『SCD1.3R』は、SACDならではの繊細な音の変化や豊かな質感を、より滑らかで自然に描き出すため、従来モデルで採用していたAKM製DAC構成から、自社開発した第2世代24bit R2R DAC「Kunlun Pro」へと刷新しました。多彩な再生機能を支えるSoCには、Ingenic X2000プラットフォームを採用。USBドライブやネットワーク経由の再生でも、滑らかで深みのあるR2Rサウンドをお楽しみいただけます。
+
+SHANLINGが自社開発した 第2世代のR2R DAC「Kunlun Pro」
+
+新たに開発された「Kunlun Pro」は、24bit DACモジュールに、抵抗精度0.01%の高精度抵抗器212個で構成した抵抗ラダー回路を採用しています。 19bitのD/A変換を担う主変換セクションと、そこで生じる微細な誤差を調整する4bitの補正セクションを組み合わせ、繊細な音声信号まで正確に変換し、D/A変換の直線性と再現精度を高めます。 さらに、1bitの制御セ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp" alt="【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561641">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp"/></item>
+<item><title>JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！</title><link>https://e-earphone.blog/?p=1557007</link><guid isPermaLink="true">https://e-earphone.blog/?p=1557007</guid><pubDate>Fri, 20 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！
+
+ハイエンド製品を価格であきらめていたあなたに朗報です！ 「24回分割でもちょっとキツいかも…」 ――そんな理由で、憧れの製品を手にするのをためらっていた方にうれしいニュース🎉  なんと、日頃より […]
+
+JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！
+
+「24回分割でもちょっとキツいかも…」 ――そんな理由で、憧れの製品を手にするのをためらっていた方にうれしいニュース🎉
+
+なんと、日頃よりご利用いただいている 「JACCSショッピングクレジットサービス」 が、 期間限定でさらにおトクに！ 今だけ期間限定で特別なキャンペーンをご用意しました✨
+
+憧れのあの製品を手に入れる絶好のチャンス。この機会をお見逃しなく！
+
+JACCSショッピングクレジットが 24回 → 36回 まで無金利に！
+
+通常 24回まで金利0% でご案内している「JACCSショッピングクレジットサービス」が、〜2027年1月11日（月）までの 期間限定 で、さらにおトクに！
+
+今回は 36回払いまで金利手数料無料！ この機会にぜひご活用ください♪
+
+この機会に、気になっていた イヤホン・ヘッドホン・プレイヤー・アンプ・オーダーメイドイヤホン など、憧れのアイテムをぜひ手に入れてください♪
+
+対象ブランド36回無金利42回以降分離条件 お客様金利：36回迄無金利／42回以降実年2.6%〜3.2% アド0.21%体系 ※スキップ手数料：0.5%×最大6か月（金利上乗せ）
+
+対象外ブランドお客様金利負担条件（キャンペーン適用外） お客様金利：実年7.6%～18.0%/12回以降アド0.35%体系 ※スキップ手数料：0.5%×最大6か月（金利上乗せ）
+
+※ 弊社負担（金利0%）による特別条件はク…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp" alt="JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！"></p>]]></description><source url="https://e-earphone.blog/?p=1557007">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp"/></item>
 <item><title>【11/20発売】Jomo Audioからオーダーメイドイヤホン RAYA/LUMINA/SOLIS が登場！</title><link>https://e-earphone.blog/?p=1561787</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561787</guid><pubDate>Fri, 20 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/20発売】Jomo Audioからオーダーメイドイヤホン RAYA/LUMINA/SOLIS が登場！
 
 Jomo Audioからエントリー～ミドルレンジのカスタムIEM3製品が登場！！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はJomo Audioからの新製品のご紹介です。 Jomo Audio RAYA 202 […]
@@ -6071,46 +6418,6 @@ Knowlesと共同で最適化したT404ベースの4BA・4ウェイ構成
 本製品は、KnowlesのマルチウェイBAプラットフォーム「T404」をベースとしています。4基のBAドライバーとクロスオーバー回路による4ウェイ構成を基盤に、MADOOとKnowlesが共同でACT55の音響チャンバーに向けた最適化を行いました。 低域を担うデュアルダイアフラム方式は、1つの駆動機構で2枚の振動板を動かすKnowlesの技術です。コンパクトな構成で低域の出力を確保しながら、自動組立工程を用いたBAドライバーと高域側を担うスーパーツイーターを組み合わせ、各ドライバーの再生帯域をクロスオーバー回路で分担しています。また、周波数特性はハーマンIEターゲットカーブをベースにしながら、MADOOのアレンジを加えたチューニングを施しました。
 
 ACT55 の筐体デザインには、MADOOらしい多角形を取り入れた、三方向に面が交わる立体的なデザインを採用しました。筐体はアルミニウムをCNCによる切削加工により削り出され、MADOOのチタン筐体をイメージしたチタニウムグレーのアルマイトを施しています。AcoustuneのイヤホンをベースにMADOOのデザインコードを…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/MADOO-ACT55.webp" alt="【11/27発売】MADOOからMADOO×Acoustune 音響チャンバーモジュール『ACT55』 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561710">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/MADOO-ACT55.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/MADOO-ACT55.webp"/></item>
-<item><title>JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！</title><link>https://e-earphone.blog/?p=1557007</link><guid isPermaLink="true">https://e-earphone.blog/?p=1557007</guid><pubDate>Fri, 20 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！
-
-ハイエンド製品を価格であきらめていたあなたに朗報です！ 「24回分割でもちょっとキツいかも…」 ――そんな理由で、憧れの製品を手にするのをためらっていた方にうれしいニュース🎉  なんと、日頃より […]
-
-JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！
-
-「24回分割でもちょっとキツいかも…」 ――そんな理由で、憧れの製品を手にするのをためらっていた方にうれしいニュース🎉
-
-なんと、日頃よりご利用いただいている 「JACCSショッピングクレジットサービス」 が、 期間限定でさらにおトクに！ 今だけ期間限定で特別なキャンペーンをご用意しました✨
-
-憧れのあの製品を手に入れる絶好のチャンス。この機会をお見逃しなく！
-
-JACCSショッピングクレジットが 24回 → 36回 まで無金利に！
-
-通常 24回まで金利0% でご案内している「JACCSショッピングクレジットサービス」が、〜2027年1月11日（月）までの 期間限定 で、さらにおトクに！
-
-今回は 36回払いまで金利手数料無料！ この機会にぜひご活用ください♪
-
-この機会に、気になっていた イヤホン・ヘッドホン・プレイヤー・アンプ・オーダーメイドイヤホン など、憧れのアイテムをぜひ手に入れてください♪
-
-対象ブランド36回無金利42回以降分離条件 お客様金利：36回迄無金利／42回以降実年2.6%〜3.2% アド0.21%体系 ※スキップ手数料：0.5%×最大6か月（金利上乗せ）
-
-対象外ブランドお客様金利負担条件（キャンペーン適用外） お客様金利：実年7.6%～18.0%/12回以降アド0.35%体系 ※スキップ手数料：0.5%×最大6か月（金利上乗せ）
-
-※ 弊社負担（金利0%）による特別条件はク…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp" alt="JACCSショッピングクレジットが今だけ！最大36回まで無金利キャンペーン実施中！"></p>]]></description><source url="https://e-earphone.blog/?p=1557007">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/c872f43a89e7bb07b442b35ec69f3090.webp"/></item>
-<item><title>【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！</title><link>https://e-earphone.blog/?p=1561641</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561641</guid><pubDate>Fri, 20 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！
-
-滑らかで深みのあるサウンド体験を/Kunlun Pro新たなストリーミング体験を こんにちは！e☆イヤホンのPRスタッフです！ 今回はSHANLINGからの新製品のご紹介です。 SHANLING SCD1.3 R 202 […]
-
-【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！
-
-滑らかで深みのあるサウンド体験を/Kunlun Pro新たなストリーミング体験を
-
-R2R DACを採用したSACDプレーヤー 滑らかで、深みのあるサウンド体験を
-
-『SCD1.3R』は、SACDならではの繊細な音の変化や豊かな質感を、より滑らかで自然に描き出すため、従来モデルで採用していたAKM製DAC構成から、自社開発した第2世代24bit R2R DAC「Kunlun Pro」へと刷新しました。多彩な再生機能を支えるSoCには、Ingenic X2000プラットフォームを採用。USBドライブやネットワーク経由の再生でも、滑らかで深みのあるR2Rサウンドをお楽しみいただけます。
-
-SHANLINGが自社開発した 第2世代のR2R DAC「Kunlun Pro」
-
-新たに開発された「Kunlun Pro」は、24bit DACモジュールに、抵抗精度0.01%の高精度抵抗器212個で構成した抵抗ラダー回路を採用しています。 19bitのD/A変換を担う主変換セクションと、そこで生じる微細な誤差を調整する4bitの補正セクションを組み合わせ、繊細な音声信号まで正確に変換し、D/A変換の直線性と再現精度を高めます。 さらに、1bitの制御セ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp" alt="【11/27発売】SHANLINGからR2Rを使用したハイエンドSACDプレーヤー SCD1.3 Rとハイエンドストリーマー SM1.3R HD が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561641">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/SHANLING-SCD1.3-R-SM1.3-R-HD.webp"/></item>
 <item><title>【本日みつけたお買い得品】サントリーの烏龍茶ピーチティーが約800円オトク！Amazonセール</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2158078.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2158078.html</guid><pubDate>Fri, 20 Nov 2026 01:39:31 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】サントリーの烏龍茶ピーチティーが約800円オトク！Amazonセール
 
 Amazonにおいて、サントリーの桃果汁入り烏龍茶「サントリー 烏龍茶 ピーチティー」500mlが24本セットになった「サントリー 烏龍茶 ピーチティー 500ml×24本」が10月末頃の価格から774円引きとなる2,832円で販売されている。1本あたりの価格は約118円。
@@ -6170,6 +6477,36 @@ EBK-1206-ZRは、約120×60cmサイズの電気毛布で、ひざ掛けでの利
 BAYATAの掛け敷き兼用電気毛布「FY-HW-25」が直近価格より2,001円安い3,998円で購入できる。本体カラーはグレーで、白灰格子柄やグレーストライプ、ブラウンストライプも同じセール価格で販売中だ。
 
 B…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/074/04.jpg" alt="【本日みつけたお買い得品】寒さ対策にバッチリな電気毛布が1,500円オトク！Amazonセール"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/todays_sales/2158074.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/074/04.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/074/04.jpg"/></item>
+<item><title>【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！</title><link>https://e-earphone.blog/?p=1561755</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561755</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！
+
+高級機に匹敵する極上のサウンドを、驚きのコストパフォーマンスで実現したイヤホン！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はMEE audioからの新製品のご紹介です。 MEE audio CORE 2 202 […]
+
+【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！
+
+高級機に匹敵する極上のサウンドを、驚きのコストパフォーマンスで実現したイヤホン！
+
+大口径10mmのムービングコイル式ウーファーが、キックドラムなどの迫力ある低域を物理的な空気の振動とともにリアルに描写。さらに、レスポンスに優れたバランスドアーマチュア（BA）ツイーターが、中高域の解像度を極限まで高めます。プロのステージモニタリングからオーディオ愛好家の普段使いまで、あらゆるシーンで躍動感のあるサウンドを実現します。
+
+おすすめ：ドラマー、ベーシスト、ダイナミックなサウンドを好む方
+
+安定した接続性とスムーズな着脱を両立した、1.2mの0.78mm 2pinケーブルを採用。スリーブ付きコネクタにより、抜差しのしやすさと優れたホールド感を同時に実現しています。
+
+優れた遮音性は余計な音量を上げずに済むため、耳に優しい安全な音量でも必要な音をひとつも逃さずモニタリングが可能です。COREシリーズの密閉型インイヤー設計は周囲の雑音をしっかりカットし、ミックスをよりクリアに聴き取ることができます。
+
+COREシリーズの筐体は人間工学に基づいた設計により、安定したフィット感を提供します。柔軟なオーバーイヤー式のイヤーフックとスライド式ケーブルシンチでさらにイヤホンをしっかりと固定するため、長時間のリスニングやアク…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp" alt="【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561755">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp"/></item>
+<item><title>【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！</title><link>https://e-earphone.blog/?p=1561726</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561726</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！
+
+高度なオーディオ技術と熟練の職人技を注ぎ込んだヘッドホン愛好家のための特別な一本 こんにちは！e☆イヤホンのPRスタッフです！ 今回はMeze Audioからの新製品のご紹介です。 Meze Audio ULTRA CA […]
+
+【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！
+
+高度なオーディオ技術と熟練の職人技を注ぎ込んだヘッドホン愛好家のための特別な一本
+
+シルバーは、あらゆる金属の中で最高レベルの電気伝導率を誇ります。その優れた特性を生かして信号の伝送ロスを抑え、音の細部まで精緻に再現。色付けの少ない、自然でピュアなサウンドを追求しました。 伸びやかで開放感のある高域は、繊細なニュアンスまで鮮明に伝えます。一方、低域はタイトで輪郭が明瞭。音楽が持つ豊かな表情を余すところなく再現します。
+
+コネクターシェルと Y スプリッターは、機能性に加え、優れた耐久性も備えています。PVD コーティングを施した亜鉛合金ダイキャスト製で、流線型の美しい曲線と手になじむグリップ感を両立。滑らかな手触りと、扱いやすさを兼ね備えています。 スピード感を想起させるそのフォルムは、ノイズや電磁干渉を抑えるケーブル設計の思想を静かに象徴しています。
+
+各ケーブルには、16 芯から 8 芯へと連続的に編み込む独自のブレイド構造を採用。編み込み部にはハンダ付けを一切行わず、直径0.08mmの導体を40本使用しています。 ワイヤーを編み込むことで、各導体が生み出す磁界の影響を抑え、ノイズや信号干渉の低減を図っています。この技術には、ケーブルから外部へ放出されるノイズを抑えることと、外部…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp" alt="【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561726">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp"/></item>
 <item><title>【11/27発売】MEE audioからマルチカラーLEDライト付きType-Cヘッドホン KidJamz KJ65U が登場！</title><link>https://e-earphone.blog/?p=1561736</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561736</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】MEE audioからマルチカラーLEDライト付きType-Cヘッドホン KidJamz KJ65U が登場！
 
 イヤーカップのグラフィックが11種類のカラーパターンで鮮やかに光る楽しいデザイン こんにちは！e☆イヤホンのPRスタッフです！ 今回はMEE audioからの新製品のご紹介です。 MEE audio KidJamz KJ […]
@@ -6189,19 +6526,6 @@ B…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/074/04.jpg
 通話やオンライン学習、ビデオチャットに便利なマイク付きリモコンを搭載。フラットに折りたためる軽量設計で、持ち運びや収納も簡単です。
 
 パッド入りのヘッドバンドと柔らかなクッションが耳全体を包み込み、長時間の使用でも快適。曲げに強い柔軟なヘッドバンドやナイロン被覆の絡みにくいケーブルを採用し、優れた耐久性…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-KidJamz-KJ65U.webp" alt="【11/27発売】MEE audioからマルチカラーLEDライト付きType-Cヘッドホン KidJamz KJ65U が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561736">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-KidJamz-KJ65U.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-KidJamz-KJ65U.webp"/></item>
-<item><title>【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！</title><link>https://e-earphone.blog/?p=1561726</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561726</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！
-
-高度なオーディオ技術と熟練の職人技を注ぎ込んだヘッドホン愛好家のための特別な一本 こんにちは！e☆イヤホンのPRスタッフです！ 今回はMeze Audioからの新製品のご紹介です。 Meze Audio ULTRA CA […]
-
-【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！
-
-高度なオーディオ技術と熟練の職人技を注ぎ込んだヘッドホン愛好家のための特別な一本
-
-シルバーは、あらゆる金属の中で最高レベルの電気伝導率を誇ります。その優れた特性を生かして信号の伝送ロスを抑え、音の細部まで精緻に再現。色付けの少ない、自然でピュアなサウンドを追求しました。 伸びやかで開放感のある高域は、繊細なニュアンスまで鮮明に伝えます。一方、低域はタイトで輪郭が明瞭。音楽が持つ豊かな表情を余すところなく再現します。
-
-コネクターシェルと Y スプリッターは、機能性に加え、優れた耐久性も備えています。PVD コーティングを施した亜鉛合金ダイキャスト製で、流線型の美しい曲線と手になじむグリップ感を両立。滑らかな手触りと、扱いやすさを兼ね備えています。 スピード感を想起させるそのフォルムは、ノイズや電磁干渉を抑えるケーブル設計の思想を静かに象徴しています。
-
-各ケーブルには、16 芯から 8 芯へと連続的に編み込む独自のブレイド構造を採用。編み込み部にはハンダ付けを一切行わず、直径0.08mmの導体を40本使用しています。 ワイヤーを編み込むことで、各導体が生み出す磁界の影響を抑え、ノイズや信号干渉の低減を図っています。この技術には、ケーブルから外部へ放出されるノイズを抑えることと、外部…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp" alt="【11/20発売】Meze Audioからハイエンド・ヘッドホンケーブルの新たな可能性を切り拓く ULTRA CABLE が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561726">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/Meze-Audio-ULTRA-CABLE.webp"/></item>
 <item><title>【11/27発売】MEE audioから。デバイスに接続するだけで、いつでもすぐに使える有線ヘッドホン HALO が登場！</title><link>https://e-earphone.blog/?p=1561824</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561824</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】MEE audioから。デバイスに接続するだけで、いつでもすぐに使える有線ヘッドホン HALO が登場！
 
 バッテリー切れや遅延を気にせず音楽鑑賞からオンライン会議ゲームまでストレスフリー こんにちは！e☆イヤホンのPRスタッフです！ 今回はMEE audioからの新製品のご紹介です。 MEE audio HALO 2026年 […]
@@ -6219,23 +6543,6 @@ B…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/074/04.jpg
 大きめでふっくらとした厚手のイヤーパッドが耳全体を優しく包み込み、周囲の騒音をしっかりと低減します。さらに、クッション付きの調節可能なヘッドバンドにより、長時間の使用や一日中のリスニングでも快適な装着感が続きます。
 
 手元のインラインリモコンにより、端末を手に取ることなく音量調整、通話の…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-HALO.webp" alt="【11/27発売】MEE audioから。デバイスに接続するだけで、いつでもすぐに使える有線ヘッドホン HALO が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561824">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-HALO.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/MEE-audio-HALO.webp"/></item>
-<item><title>【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！</title><link>https://e-earphone.blog/?p=1561755</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561755</guid><pubDate>Fri, 20 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！
-
-高級機に匹敵する極上のサウンドを、驚きのコストパフォーマンスで実現したイヤホン！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はMEE audioからの新製品のご紹介です。 MEE audio CORE 2 202 […]
-
-【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！
-
-高級機に匹敵する極上のサウンドを、驚きのコストパフォーマンスで実現したイヤホン！
-
-大口径10mmのムービングコイル式ウーファーが、キックドラムなどの迫力ある低域を物理的な空気の振動とともにリアルに描写。さらに、レスポンスに優れたバランスドアーマチュア（BA）ツイーターが、中高域の解像度を極限まで高めます。プロのステージモニタリングからオーディオ愛好家の普段使いまで、あらゆるシーンで躍動感のあるサウンドを実現します。
-
-おすすめ：ドラマー、ベーシスト、ダイナミックなサウンドを好む方
-
-安定した接続性とスムーズな着脱を両立した、1.2mの0.78mm 2pinケーブルを採用。スリーブ付きコネクタにより、抜差しのしやすさと優れたホールド感を同時に実現しています。
-
-優れた遮音性は余計な音量を上げずに済むため、耳に優しい安全な音量でも必要な音をひとつも逃さずモニタリングが可能です。COREシリーズの密閉型インイヤー設計は周囲の雑音をしっかりカットし、ミックスをよりクリアに聴き取ることができます。
-
-COREシリーズの筐体は人間工学に基づいた設計により、安定したフィット感を提供します。柔軟なオーバーイヤー式のイヤーフックとスライド式ケーブルシンチでさらにイヤホンをしっかりと固定するため、長時間のリスニングやアク…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp" alt="【11/27発売】MEE audioから不要な機能を排除し音の本質だけを追求した有線イヤホン CORE 2/3 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561755">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/74f3d6e4e110b3ab00dcc3b3a902043f.webp"/></item>
 <item><title>【本日みつけたお買い得品】FOSSiBOTのタフネスAndroidスマホが約7千円引き、Amazonセール中</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2158069.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2158069.html</guid><pubDate>Fri, 20 Nov 2026 01:25:58 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】FOSSiBOTのタフネスAndroidスマホが約7千円引き、Amazonセール中
 
 Amazonにおいて、FOSSiBOTのスマートフォン「FOSSiBOT F117」が、直近価格から7,001円引きの3万2,899円で販売されている。
@@ -6281,6 +6588,19 @@ ASUS TUF Gaming F16 FX608JMI(FX608JMI-I7R5060321T)は、GPUにVRAM容量8GBのGe
 インターフェイスはUSB PD/DisplayPort(DP)出力対応のUSB 3.2 Gen 2 Type-C、USB 3.2 Gen 2 Type-A 3基、HDMI、専用電源端子、Gigabit Ethernet、Wi-Fi 6E、Bluetooth 5.4などを備える。音声機能は3.5mmオーディオ・コンボジャックのほか、2W×2のステレオスピーカーも内蔵している。
 
 ASUS TUF Gaming F16 F…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2158/066/01.jpg" alt="【本日みつけたお買い得品】約4万円引き！ASUSの頑強ゲーミングノートがAmazonセール中"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/todays_sales/2158066.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2158/066/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2158/066/01.jpg"/></item>
+<item><title>【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！</title><link>https://e-earphone.blog/?p=1561836</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561836</guid><pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！
+
+航空機グレードのアルミニウム合金を、5軸CNCで一体成型した有線イヤホンが登場！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はAgasoundからの新製品のご紹介です。 Agasound Sublimation […]
+
+【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！
+
+航空機グレードのアルミニウム合金を、5軸CNCで一体成型した有線イヤホンが登場！
+
+Agasoundの全ての製品は、自社内にある音響研究所『XYLAB』にて音の開発が行われています。 Sublimation 2.0は、N52スーパーリニアデュアル磁気回路を採用した、自社開発‧自社生産のφ10mmシングルダイナミックドライバー構成です。 ドライバーの機構本体には真鍮を採用しました。機械系の共振周波数を最適化し、より自然で聴き疲れしにくいサウンドに仕上げています。 ダイアフラムには、ダイヤモンドライクセラミック振動板を採用しました。ベースフィルムの剛性を高めながら、高調波歪みも低減しています。 ボイスコイルには、極細‧超高張力のCCAWボイスコイルを採用しています。純銅製のアウターチャンバーには、高精度なパッケージング技術が採用されています。
+
+ハウジングには、航空機グレードのアルミニウム合金が採用されています。アジア人の外耳道スキャンデータに基づき、ハウジングの形状とノズルの傾斜角度を最適化しました。 ユーザーごとに異なる外耳道の直径や湾曲度に、柔軟に対応します。異物感や耳内の圧力上昇を軽減し、装着時の圧迫感を低減します。長時間の装着でも蒸れにくく、痛くなりにくい快適な着け心地です。
+
+高純度銅と銀…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp" alt="【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561836">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp"/></item>
 <item><title>【11/27発売】iFi-Audioから3台買って重ねたくなる ZEN Air Phono 2 / ZEN Air DAC 2 /ZEN Air Blue 2 が登場！</title><link>https://e-earphone.blog/?p=1561855</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561855</guid><pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】iFi-Audioから3台買って重ねたくなる ZEN Air Phono 2 / ZEN Air DAC 2 /ZEN Air Blue 2 が登場！
 
 eイヤTVで以前紹介されていたiFi-Audio期待の3製品がついに登場します！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はiFi-Audioからの新製品のご紹介です。 iFi-Audio ZEN Air DA […]
@@ -6298,19 +6618,6 @@ ZEN Air DAC 2は、ご自宅での音楽リスニングをより没入感のあ�
 ZEN Air DAC 2は、iFi audioが高く評価するCirrus Logic製のビットパーフェクトDACをベースとして設計されています。
 
 iFi audioのほかの製品でも効果的に用いられてきたこのDACは、特にダイナミクスの表現に優れています。加えて、不自然さや分析的過ぎる印象を与えること…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/iFi-Audio-ZEN-Air-Phono-2-.webp" alt="【11/27発売】iFi-Audioから3台買って重ねたくなる ZEN Air Phono 2 / ZEN Air DAC 2 /ZEN Air Blue 2 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561855">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/iFi-Audio-ZEN-Air-Phono-2-.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/iFi-Audio-ZEN-Air-Phono-2-.webp"/></item>
-<item><title>【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！</title><link>https://e-earphone.blog/?p=1561836</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561836</guid><pubDate>Fri, 20 Nov 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！
-
-航空機グレードのアルミニウム合金を、5軸CNCで一体成型した有線イヤホンが登場！ こんにちは！e☆イヤホンのPRスタッフです！ 今回はAgasoundからの新製品のご紹介です。 Agasound Sublimation […]
-
-【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！
-
-航空機グレードのアルミニウム合金を、5軸CNCで一体成型した有線イヤホンが登場！
-
-Agasoundの全ての製品は、自社内にある音響研究所『XYLAB』にて音の開発が行われています。 Sublimation 2.0は、N52スーパーリニアデュアル磁気回路を採用した、自社開発‧自社生産のφ10mmシングルダイナミックドライバー構成です。 ドライバーの機構本体には真鍮を採用しました。機械系の共振周波数を最適化し、より自然で聴き疲れしにくいサウンドに仕上げています。 ダイアフラムには、ダイヤモンドライクセラミック振動板を採用しました。ベースフィルムの剛性を高めながら、高調波歪みも低減しています。 ボイスコイルには、極細‧超高張力のCCAWボイスコイルを採用しています。純銅製のアウターチャンバーには、高精度なパッケージング技術が採用されています。
-
-ハウジングには、航空機グレードのアルミニウム合金が採用されています。アジア人の外耳道スキャンデータに基づき、ハウジングの形状とノズルの傾斜角度を最適化しました。 ユーザーごとに異なる外耳道の直径や湾曲度に、柔軟に対応します。異物感や耳内の圧力上昇を軽減し、装着時の圧迫感を低減します。長時間の装着でも蒸れにくく、痛くなりにくい快適な着け心地です。
-
-高純度銅と銀…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp" alt="【11/27発売】AgasoundからSublimationのリニューアルモデル『Sublimation 2.0』 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561836">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/Agasound-Sublimation-2.webp"/></item>
 <item><title>iOS 27.3やmacOS 27.3など、Public Beta 2を配信開始</title><link>https://gori.me/ios/ios-news/172838</link><guid isPermaLink="true">https://gori.me/ios/ios-news/172838</guid><pubDate>Thu, 19 Nov 2026 23:17:20 +0000</pubDate><description><![CDATA[<p>iOS 27.3やmacOS 27.3など、Public Beta 2を配信開始
 
 Appleは日本時間11月20日、iOS 27.3やmacOS 27.3などの2回目のパブリックベータを配信した。開発者向けベータ2に続くもので、閉じたiPhone Duoを外側カメラで顔認証してロック解除する「簡易Face ID」機能も一般のユーザーが試せるようになった。正式版は2026年12月を予定している。
@@ -7678,6 +7985,70 @@ GPD WIN Miniシリーズが、ついにIntel搭載で大画面化する。GPD Te
 Arc G3 ExtremeはIntel 18Aプロセスで製造されたPanther Lake世代のプロセッサ。Pコア2基、Eコア8基、LPEコア4基の計14コア/14スレッド構成。GPUはXe3コアを12基備えたArc B390で、XeSS 3のマルチフレーム生成もサポートする。
 
 GPDによれば、3DMark Time Spyのスコアが7,399となり、Core …</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/343/1.jpg" alt="クラムシェルの夢は滅びぬ。Arc G3 Extreme搭載の8型「GPD WIN Mini Ultra」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157343.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/343/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/343/1.jpg"/></item>
+<item><title>ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも</title><link>https://pc.watch.impress.co.jp/docs/news/2157285.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2157285.html</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも
+
+Dynabookは、個人向けノートPCとして、14型の「dynabook M6」を12月上旬に、16型の「dynabook C9」、「dynabook C8」を11月20日より順次発売する。価格はオープンプライスで、実売予想価格は順に28万円台半ば、34万円前後、31万円台後半の見込み。
+
+ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも
+
+Dynabookは、個人向けノートPCとして、14型の「dynabook M6」を12月上旬に、16型の「dynabook C9」、「dynabook C8」を11月20日より順次発売する。価格はオープンプライスで、実売予想価格は順に28万円台半ば、34万円前後、31万円台後半の見込み。
+
+dynabook M6は、約1,199gの軽量ボディにミニマルデザインを採用したモバイルノートPC。一方のdynabook C9/C8は、16型の大画面液晶を備えたスタンダードノートPCとなる。
+
+dynabook M6は、丸みを帯びたデザインの筐体に、かな表記のないキーボードとボタンを排したクリックパッドを採用。重量を約1,199gに抑えているほか、自社品質試験をクリアしており、米国防総省制定のMIL規格に準拠したテストも実施予定としている。
+
+主な仕様として、CPUにCore 5 320、メモリにLPDDR5X-7467 16GB、ストレージに512GB PCIe 4.0 SSD、OSにWindows 11 Homeを搭載。ディスプレイは1,920×1,200ドット表示対応の14型非光沢液晶で、画面比率は16:10。
+
+インターフェイスはUSB 3.2 Gen 2 Type-C 2基、USB 3.2 Gen 1 2基、HDMI出力、Gi…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg" alt="ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157285.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg"/></item>
+<item><title>PC 2台対応、Bluetooth接続の指紋リーダー</title><link>https://pc.watch.impress.co.jp/docs/news/2157001.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2157001.html</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>PC 2台対応、Bluetooth接続の指紋リーダー
+
+エレコムは11月18日、Bluetooth LE接続で2台のPCに対応できる指紋リーダー「CR-FI50BBK」を発売した。直販価格は9,980円。
+
+エレコムは11月18日、Bluetooth LE接続で2台のPCに対応できる指紋リーダー「CR-FI50BBK」を発売した。直販価格は9,980円。
+
+CR-FI50BBKは、6月に発売した指紋リーダー「CR-FI50UBK」および「CR-FI01UBK」のBluetooth LE対応版として位置付けられるモデル。Windows Helloに対応し、Windowsのログインや、Webサイトにおけるパスキーのログインなどをサポート。指紋の照合をデバイス内で完結させるMoC(Match-on-Chip)認証方式を採用しているため、指紋データがPCに送られることがなく不正読み取りを防げ、セキュリティ性が高いとしている。
+
+バッテリを内蔵し、満充電で約1カ月間利用できる。Bluetoothでは2台までの接続に対応し、ボタンで接続先のPCを切り替えられる。また、磁石を内蔵しており、鉄製の場所に固定することが可能。
+
+他人受入率は0.001%以下、本人拒否率は1.7%以下。指紋は360度どの角度からでも読み取れ、指の向きを気にせず利用可能。指紋データは最大10件まで登録できる。
+
+対応プロファイルはHOGPで、通信距離は最長約10m。USB Type-A→Type-Cケーブル、および鉄製の固定補助プレートが付属。本体サイズは約37×37×15mm、重量は約50g。対応OSはWindows 11。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg" alt="PC 2台対応、Bluetooth接続の指紋リーダー"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157001.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg"/></item>
+<item><title>【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！</title><link>https://e-earphone.blog/?p=1560978</link><guid isPermaLink="true">https://e-earphone.blog/?p=1560978</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！
+
+TRINITYベースに鮮烈なレッドカラーを採用した限定生産リミテッドエディション こんにちは！e☆イヤホンのPRスタッフです！ 今回はAZLAからの新製品のご紹介です。 AZLA TRINITY USB-C Red 20 […]
+
+【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！
+
+TRINITYベースに鮮烈なレッドカラーを採用した限定生産リミテッドエディション
+
+『TRINITY Red』は、フィッティング・サウンドクオリティ・コストパフォーマンスの三位一体をコンセプ トとして、より多くの方に高価なHi-Fi有線イヤホンの世界と音質の片鱗を体感して頂くためにクラス最高 音質を目指して新開発したスーパーエントリーモデル「TRINITY」をベースに、記憶に刻まれる鮮烈なレッ ドカラーを採用した、洗練された大人のための限定生産リミテッドエディションです。
+
+日常やビジネスシーンにアクセントを加えるエグゼクティブなレッドカラー
+
+TRINITY のハウジングには共振を抑制するアルミニウム筐体が採用されています。リミテッドモデルとなる TRINITY Red には、そのアルミ筐体とTPE被膜4芯OFCリッツケーブルに鮮烈なレッドカラーを採用。 全体のレッド基調にブラックのアクセントを入れることによって、深みのあるエグゼクティブな赤が際立 ち、所有する喜びとステータスを演出します。日常からビジネスシーンまで、限られた方だけが手にでき る、妥協のない美しさをご堪能ください。
+
+分割振動を抑制する3層レイヤー構造振動板採用「発展型ARDドライバー」
+
+音質の要となる心臓部のドライバーには、8mm径の「発展型ARDドライバー」を搭載。発…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp" alt="【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1560978">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp"/></item>
+<item><title>【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！</title><link>https://e-earphone.blog/?p=1561613</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561613</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！
+
+スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向けのマイクキット こんにちは！e☆イヤホンのPRスタッフです！ 今回はSHUREからの新製品のご紹介です。 SHURE MV360 空間オーディオマイクロホ […]
+
+【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！
+
+スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向けのマイクキット
+
+MV360 Spatial Audio Microphone Kit は、コンパクトな USB-C 接続マイクロホン「MV360」と、さまざまな収録シーンに対応するためのアクセサリーを同梱したキット製品です。
+
+MV360 は、モノラル、ステレオ、バイノーラル、オートトラッキング、360°空間オーディオ録⾳に対応し、スマートフォンやPCと組み合わせて⼿軽に⾼品質な⾳声収録を⾏うことができます。コンテンツ制作、ポッドキャスト、ASMR、フィールドレコーディングなど、幅広い⽤途に対応します。
+
+スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向け ・コンテンツ制作 ・ASMR ・モバイル映像制作 ・オートトラッキングを活⽤したポッドキャスト収録 ・フィールドレコーディング ・⾳楽収録
+
+こちらの製品は、e☆イヤホンの店舗ではお試しいただけません。
+
+大阪日本橋本店、秋葉原店およびオンラインストアにて在庫をご用意しております。 ※展示開始時期は予定です。詳しくはオンラインストアの店舗別在庫状況または、各店舗に問い合わせをお願いいたします。
+
+【12月上旬発売予定】Hi-Unitから日常使いにちょうどいいワイヤ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp" alt="【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561613">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp"/></item>
 <item><title>【12月上旬発売予定】Hi-Unitから日常使いにちょうどいいワイヤレスイヤホンン「ノイズキャンセリングワイヤレスイヤホン」が登場！</title><link>https://e-earphone.blog/?p=1561604</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561604</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【12月上旬発売予定】Hi-Unitから日常使いにちょうどいいワイヤレスイヤホンン「ノイズキャンセリングワイヤレスイヤホン」が登場！
 
 Hi-Unitとe☆イヤホンとの共同開発によって磨き上げた完全ワイヤレスイヤホン こんにちは！e☆イヤホンのPRスタッフです！ 今回はHi-Unitからの新製品のご紹介です。 Hi-Unit ノイズキャンセリングワイヤレ […]
@@ -7708,70 +8079,6 @@ Hi-Unitとe☆イヤホンとの共同開発によって磨き上げた完全ワ
 こちらの製品は、e☆イヤホンの以下の店舗にてご試聴いただけます。
 
 展示機は11月18日より展示開始予定です。各店および…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/PHILIPS-TAE1000-TAE1100.webp" alt="【11/20発売】PHILIPSからシンプルかつ手頃な有線イヤホン TAE1000/TAE1100 が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1560790">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/PHILIPS-TAE1000-TAE1100.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/PHILIPS-TAE1000-TAE1100.webp"/></item>
-<item><title>PC 2台対応、Bluetooth接続の指紋リーダー</title><link>https://pc.watch.impress.co.jp/docs/news/2157001.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2157001.html</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>PC 2台対応、Bluetooth接続の指紋リーダー
-
-エレコムは11月18日、Bluetooth LE接続で2台のPCに対応できる指紋リーダー「CR-FI50BBK」を発売した。直販価格は9,980円。
-
-エレコムは11月18日、Bluetooth LE接続で2台のPCに対応できる指紋リーダー「CR-FI50BBK」を発売した。直販価格は9,980円。
-
-CR-FI50BBKは、6月に発売した指紋リーダー「CR-FI50UBK」および「CR-FI01UBK」のBluetooth LE対応版として位置付けられるモデル。Windows Helloに対応し、Windowsのログインや、Webサイトにおけるパスキーのログインなどをサポート。指紋の照合をデバイス内で完結させるMoC(Match-on-Chip)認証方式を採用しているため、指紋データがPCに送られることがなく不正読み取りを防げ、セキュリティ性が高いとしている。
-
-バッテリを内蔵し、満充電で約1カ月間利用できる。Bluetoothでは2台までの接続に対応し、ボタンで接続先のPCを切り替えられる。また、磁石を内蔵しており、鉄製の場所に固定することが可能。
-
-他人受入率は0.001%以下、本人拒否率は1.7%以下。指紋は360度どの角度からでも読み取れ、指の向きを気にせず利用可能。指紋データは最大10件まで登録できる。
-
-対応プロファイルはHOGPで、通信距離は最長約10m。USB Type-A→Type-Cケーブル、および鉄製の固定補助プレートが付属。本体サイズは約37×37×15mm、重量は約50g。対応OSはWindows 11。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg" alt="PC 2台対応、Bluetooth接続の指紋リーダー"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157001.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/001/1.jpg"/></item>
-<item><title>【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！</title><link>https://e-earphone.blog/?p=1561613</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561613</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！
-
-スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向けのマイクキット こんにちは！e☆イヤホンのPRスタッフです！ 今回はSHUREからの新製品のご紹介です。 SHURE MV360 空間オーディオマイクロホ […]
-
-【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！
-
-スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向けのマイクキット
-
-MV360 Spatial Audio Microphone Kit は、コンパクトな USB-C 接続マイクロホン「MV360」と、さまざまな収録シーンに対応するためのアクセサリーを同梱したキット製品です。
-
-MV360 は、モノラル、ステレオ、バイノーラル、オートトラッキング、360°空間オーディオ録⾳に対応し、スマートフォンやPCと組み合わせて⼿軽に⾼品質な⾳声収録を⾏うことができます。コンテンツ制作、ポッドキャスト、ASMR、フィールドレコーディングなど、幅広い⽤途に対応します。
-
-スマートフォンやPCを使⽤してコンテンツ制作を⾏うクリエイター向け ・コンテンツ制作 ・ASMR ・モバイル映像制作 ・オートトラッキングを活⽤したポッドキャスト収録 ・フィールドレコーディング ・⾳楽収録
-
-こちらの製品は、e☆イヤホンの店舗ではお試しいただけません。
-
-大阪日本橋本店、秋葉原店およびオンラインストアにて在庫をご用意しております。 ※展示開始時期は予定です。詳しくはオンラインストアの店舗別在庫状況または、各店舗に問い合わせをお願いいたします。
-
-【12月上旬発売予定】Hi-Unitから日常使いにちょうどいいワイヤ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp" alt="【11/26発売】SHUREからMV360とアクセサリーを同梱した MV360 空間オーディオマイクロホンキット が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1561613">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/07f33a7a909c209cdc8c3f990ca40ca8.webp"/></item>
-<item><title>【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！</title><link>https://e-earphone.blog/?p=1560978</link><guid isPermaLink="true">https://e-earphone.blog/?p=1560978</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！
-
-TRINITYベースに鮮烈なレッドカラーを採用した限定生産リミテッドエディション こんにちは！e☆イヤホンのPRスタッフです！ 今回はAZLAからの新製品のご紹介です。 AZLA TRINITY USB-C Red 20 […]
-
-【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！
-
-TRINITYベースに鮮烈なレッドカラーを採用した限定生産リミテッドエディション
-
-『TRINITY Red』は、フィッティング・サウンドクオリティ・コストパフォーマンスの三位一体をコンセプ トとして、より多くの方に高価なHi-Fi有線イヤホンの世界と音質の片鱗を体感して頂くためにクラス最高 音質を目指して新開発したスーパーエントリーモデル「TRINITY」をベースに、記憶に刻まれる鮮烈なレッ ドカラーを採用した、洗練された大人のための限定生産リミテッドエディションです。
-
-日常やビジネスシーンにアクセントを加えるエグゼクティブなレッドカラー
-
-TRINITY のハウジングには共振を抑制するアルミニウム筐体が採用されています。リミテッドモデルとなる TRINITY Red には、そのアルミ筐体とTPE被膜4芯OFCリッツケーブルに鮮烈なレッドカラーを採用。 全体のレッド基調にブラックのアクセントを入れることによって、深みのあるエグゼクティブな赤が際立 ち、所有する喜びとステータスを演出します。日常からビジネスシーンまで、限られた方だけが手にでき る、妥協のない美しさをご堪能ください。
-
-分割振動を抑制する3層レイヤー構造振動板採用「発展型ARDドライバー」
-
-音質の要となる心臓部のドライバーには、8mm径の「発展型ARDドライバー」を搭載。発…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp" alt="【11/21発売】AZLAから限定カラーの有線イヤホン TRINITY USB-C Red が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1560978">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/AZLA-TRINITY-USB-C-Red-1.webp"/></item>
-<item><title>ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも</title><link>https://pc.watch.impress.co.jp/docs/news/2157285.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2157285.html</guid><pubDate>Wed, 18 Nov 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも
-
-Dynabookは、個人向けノートPCとして、14型の「dynabook M6」を12月上旬に、16型の「dynabook C9」、「dynabook C8」を11月20日より順次発売する。価格はオープンプライスで、実売予想価格は順に28万円台半ば、34万円前後、31万円台後半の見込み。
-
-ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも
-
-Dynabookは、個人向けノートPCとして、14型の「dynabook M6」を12月上旬に、16型の「dynabook C9」、「dynabook C8」を11月20日より順次発売する。価格はオープンプライスで、実売予想価格は順に28万円台半ば、34万円前後、31万円台後半の見込み。
-
-dynabook M6は、約1,199gの軽量ボディにミニマルデザインを採用したモバイルノートPC。一方のdynabook C9/C8は、16型の大画面液晶を備えたスタンダードノートPCとなる。
-
-dynabook M6は、丸みを帯びたデザインの筐体に、かな表記のないキーボードとボタンを排したクリックパッドを採用。重量を約1,199gに抑えているほか、自社品質試験をクリアしており、米国防総省制定のMIL規格に準拠したテストも実施予定としている。
-
-主な仕様として、CPUにCore 5 320、メモリにLPDDR5X-7467 16GB、ストレージに512GB PCIe 4.0 SSD、OSにWindows 11 Homeを搭載。ディスプレイは1,920×1,200ドット表示対応の14型非光沢液晶で、画面比率は16:10。
-
-インターフェイスはUSB 3.2 Gen 2 Type-C 2基、USB 3.2 Gen 1 2基、HDMI出力、Gi…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg" alt="ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157285.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/285/001.jpg"/></item>
 <item><title>薬指がくぼみにフィット、幅76mmの静音ワイヤレスマウス</title><link>https://pc.watch.impress.co.jp/docs/news/2157331.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2157331.html</guid><pubDate>Wed, 18 Nov 2026 01:52:09 +0000</pubDate><description><![CDATA[<p>薬指がくぼみにフィット、幅76mmの静音ワイヤレスマウス
 
 薬指を添えるくぼみで指の位置が自然に定まる、幅76mmの幅広ボディを採用したワイヤレスマウスが登場した。サンワサプライは11月17日、USB Type-A/Type-C対応のワイヤレスマウス「MA-WBIRS539」シリーズを発売した。直販価格は5,280円。
@@ -8183,245 +8490,4 @@ Artist 16 3rd 2.5K版は、WQHD(2,560×1,440ドット)表示に対応する15.8�
 インターフェイスはフル機能のUSB Type-Cと3-in-1 USB Type-Cを各1基搭載する。付属のフル機能USB Type-Cケーブル1本で映像/データ転送/給電に対応するが、接続機器によっては外部電源が必要となる。対応OSはWindows 7以降、macOS 10.13以降、Android 10.0以降、ChromeOS 88以降、Linux。
 
 本体サイズは…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2157/099/001.jpg" alt="2.5K表示の15.8型液タブ、XPPen「Artist 16 3rd 2.5K版」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2157099.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2157/099/001.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2157/099/001.jpg"/></item>
-<item><title>iPhone18 Proは中国で783万台〜日本の販売減と対照的な人気の理由</title><link>https://iphone-mania.jp/iphone18-608816/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-608816/</guid><pubDate>Tue, 17 Nov 2026 06:22:45 +0000</pubDate><description><![CDATA[<p>iPhone18 Proは中国で783万台〜日本の販売減と対照的な人気の理由
-
-中国のブロガーによると、iPhone18 Pro系列の中国販売は11月7日までに累計782.87万台でした。調査会社Counterpoint
-
-iPhone18 Proは中国で783万台〜日本の販売減と対照的な人気の理由
-
-中国のブロガーによると、iPhone18 Pro系列の中国販売は11月7日までに累計782.87万台でした。調査会社Counterpoint Researchの発売3週間の集計では、前年同期との比較とみられる形で中国が29%増、日本が27%減でした。理由は中国が供給と競合機の値上がり、日本が値上げと為替とされます。直近2週は1週平均で約90万台と、第43週の約106万台より少なめです。
-
-日本時間9月10日の発表から2カ月足らずで、中国だけで 800万台に迫る規模 です。
-
-このブロガーが11月15日に伝えた第45週（11月1日〜11月7日）までの数字で、対象はProとPro Maxの2機種です。
-
-782.87万台は ブロガーの報告 で、Appleの発表ではありません。世界全体の数字でもなく、出荷か実売かといった集計方法も分からないため、週ごとの動きを見る目安として扱うのが無難です。
-
-第43週の約106万台に対し、続く2週は1週あたりの平均が約90万台で、増え方はやや小さくなっています。
-
-※累計と週の期間はブロガーの報告の表記どおりです。第45週の増加は累計の差から筆者が計算しました。第43週の累計は約602万台に丸められているため、差には0.5万台ほどの幅があります。
-
-2週分の約181万台を2で割ると、 1週あたりの平均は約90万台 です。第43週の約106万台より少ないものの、平均と1週分の比較なので、どちらの週で伸びが落ちたかまでは分かりません。
-
-第42週から…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.webp" alt="iPhone18 Proは中国で783万台〜日本の販売減と対照的な人気の理由"></p>]]></description><source url="https://iphone-mania.jp/iphone18-608816/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.webp" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.webp"/></item>
-<item><title>iPhoneのサブスクは3つでも年約8万円？見直しで分かった判断基準</title><link>https://iphone-mania.jp/tech-608815/</link><guid isPermaLink="true">https://iphone-mania.jp/tech-608815/</guid><pubDate>Tue, 17 Nov 2026 06:20:33 +0000</pubDate><description><![CDATA[<p>iPhoneのサブスクは3つでも年約8万円？見直しで分かった判断基準
-
-約半年前にサブスクを3つに絞った筆者でも、公式料金をもとに試算すると年換算で約8万円になり、その約9割は生成AIでした。実際の請求額ではありませんが、年額や1回あたりの単価、解約した場合の影響を比べることで、残す契約と手放す契約を判断しやすくなります。
-
-iPhoneのサブスクは3つでも年約8万円？見直しで分かった判断基準
-
-約半年前にサブスクを3つに絞った筆者でも、公式料金をもとに試算すると年換算で約8万円になり、その約9割は生成AIでした。実際の請求額ではありませんが、年額や1回あたりの単価、解約した場合の影響を比べることで、残す契約と手放す契約を判断しやすくなります。
-
-iPhoneでの洗い出しから仕分けまで、すぐに試せる手順をまとめました。
-
-個人事業の開始を前に契約を整理し、残ったのがこの3つです。生成AIの2サービスは、それぞれ公式の月払い料金20ドルを1ドル150円で換算しました。税金や決済手数料、契約経路による価格差は含めていません。
-
-約7万8,000円のうち、生成AIの2つが約7万2,000円と 約9割 を占めました。契約数が少なくても、単価が高ければ年額はふくらみます。月額1,000円でも1年続ければ 12,000円 に達するため、最初は月額ではなく年額で比べるのが近道でしょう。
-
-次に確かめたいのが利用頻度です。月額1,000円の契約を月1回しか使わなければ1回1,000円、月20回なら 1回50円 まで下がります。同じ料金でも、使い方しだいで割高にも割安にも変わるわけです。
-
-ただし、iCloud+のようにデータの同期やバックアップを目的とする契約は、利用回数だけでは評価できません。この種のものは「使った回数」より「なくなったら何を失うか」で考えるのが妥当です。
-
-筆者の契約を…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/11/17/1e6cbab37f9def50b9df333e1070c88b.png" alt="iPhoneのサブスクは3つでも年約8万円？見直しで分かった判断基準"></p>]]></description><source url="https://iphone-mania.jp/tech-608815/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/1e6cbab37f9def50b9df333e1070c88b.png" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/1e6cbab37f9def50b9df333e1070c88b.png"/></item>
-<item><title>『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布スタート</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2156498.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2156498.html</guid><pubDate>Tue, 17 Nov 2026 06:05:00 +0000</pubDate><description><![CDATA[<p>『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布スタート
-
-秋葉原のPCパーツショップ店頭で、AKIBA PC Hotline!編集の冊子『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布がスタート。
-
-『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布スタート
-
-秋葉原のPCパーツショップ店頭で、AKIBA PC Hotline!編集の冊子『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布がスタート。
-
-冊子には、リンクスインターナショナルが取り扱うミニPC「LC7530」と「LC3501」の解説が掲載されています。テキストはテクニカルライターの竹内亮介氏。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/498/a1.jpg" alt="『リンクスのミニPC「LC7530」＆「LC3501」で作る超小型デスクトップPC環境』の無料配布スタート"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2156498.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/498/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/498/a1.jpg"/></item>
-<item><title>【全店イベント】Skullcandy Day！！【11/21.22】</title><link>https://e-earphone.blog/?p=1561546</link><guid isPermaLink="true">https://e-earphone.blog/?p=1561546</guid><pubDate>Tue, 17 Nov 2026 05:40:59 +0000</pubDate><description><![CDATA[<p>【全店イベント】Skullcandy Day！！【11/21.22】
-
-どくろのモチーフが特徴的なSkullcandyがe☆イヤホンリアルショップをジャック！？ あ、どうも。奈良県民ゆーきゃんです。 寒くなると、おでんが食べたくなりますよね。 ハイ本題。本日はタイトルの通りカジュアルさと本格 […]
-
-【全店イベント】Skullcandy Day！！【11/21.22】
-
-どくろのモチーフが特徴的なSkullcandyがe☆イヤホンリアルショップをジャック！？
-
-あ、どうも。 奈良県民ゆーきゃんです。 寒くなると、おでんが食べたくなりますよね。
-
-ハイ本題。 本日はタイトルの通り カジュアルさと本格的な音作りが人気なSkullcandyがe☆イヤホンリアルショップ全店を～～～～ Jack！ ハイドン！！
-
-ジャック！言いましても展示機全てがSkullcandyになりまっせーというものではありませんのでご安心ください。新製品の試聴会の実施や、店舗装飾がSkullcandyに染められちまうぜ～といったたぐいのイベントです。
-
-Crusher 1080 ANCは、Skullcandy独自の特許技術「Crusher Bass」と、Sound by Boseテクノロジーを初めて融合したCrusherシリーズの最新かつ最高峰モデルです。パワフルな重低音、クリアでバランスの取れたサウンド、高性能なノイズキャンセリング、豊かな音場表現、そしてクリアな通話品質。そのすべてを磨き上げることで、これまでにない没入感と満足感を実現し、ヘッドホン体験を新たな次元へと導きます。
-
-重低音を愛するすべての人へ。Crusher 720は、特許技術「Crusher® Bass」による調整可能な体感型重低音、THX® Spatial Audioによる臨場感あふれるサウンド、そして快適な装着感を実現。最大65時…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/11/2026_Skullcandy-Day_1000570.webp" alt="【全店イベント】Skullcandy Day！！【11/21.22】"></p>]]></description><source url="https://e-earphone.blog/?p=1561546">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/11/2026_Skullcandy-Day_1000570.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/11/2026_Skullcandy-Day_1000570.webp"/></item>
-<item><title>Core i5-1035G1やWindows 11 Proを搭載した14型「VAIO Pro PJ」が37,980円、パソコン工房で中古品が販売中</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2157068.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2157068.html</guid><pubDate>Tue, 17 Nov 2026 05:30:00 +0000</pubDate><description><![CDATA[<p>Core i5-1035G1やWindows 11 Proを搭載した14型「VAIO Pro PJ」が37,980円、パソコン工房で中古品が販売中
-
-Core i5-1035G1(4コア/8スレッド)を搭載した14型ノートPC「VAIO Pro PJ」の中古品が、パソコン工房の通販サイトで販売中。販売されているのは3か月保証が付いた中古品で、価格は37,980円となっています。
-
-Core i5-1035G1やWindows 11 Proを搭載した14型「VAIO Pro PJ」が37,980円、パソコン工房で中古品が販売中
-
-Core i5-1035G1(4コア/8スレッド)を搭載した14型ノートPC「VAIO Pro PJ」の中古品が、 パソコン工房の通販サイト で販売中。販売されているのは3か月保証が付いた中古品で、価格は37,980円となっています。
-
-主な仕様は、ディスプレイ解像度が1,920×1,080ドット、メモリが8GB、ストレージが256GB SSD、OSがWindows 11 Pro(MAR)。このほか、Webカメラや無線LAN機能などを搭載しています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2157/068/a1.jpg" alt="Core i5-1035G1やWindows 11 Proを搭載した14型「VAIO Pro PJ」が37,980円、パソコン工房で中古品が販売中"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2157068.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2157/068/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2157/068/a1.jpg"/></item>
-<item><title>「AQUOS sense11」は楽天モバイルが最安。一括9万1920円</title><link>https://smhn.info/202611-rakuten-mobile-aquos-sense11-cheapest-preorder</link><guid isPermaLink="true">https://smhn.info/202611-rakuten-mobile-aquos-sense11-cheapest-preorder</guid><pubDate>Tue, 17 Nov 2026 05:21:27 +0000</pubDate><description><![CDATA[<p>「AQUOS sense11」は楽天モバイルが最安。一括9万1920円
-
-シャープは11月17日、スタンダードモデル「AQUOS sense11」を発表しました。直販サイト「COCORO STORE」での価格は9万4600円（税込）からで、前モデルから大きく値上がりしています。そして楽天モバイルは同日、AQUOS sense11の予約受け付けを開始しま...
-
-「AQUOS sense11」は楽天モバイルが最安。一括9万1920円
-
-シャープは11月17日、スタンダードモデル「AQUOS sense11」を発表しました。直販サイト「COCORO STORE」での価格は 9万4600円（税込）から で、前モデルから大きく値上がりしています。
-
-そして 楽天モバイル は同日、AQUOS sense11の予約受け付けを開始しました。同日時点で価格が出ている販売先の割引前の一括価格では、同社の設定が最も安くなっています。
-
-楽天モバイルが扱うのは、実行メモリ8GB・ストレージ128GBの構成。製品価格は一括9万1920円（税込）です。分割払いは24回払いで月3830円（楽天カード以外は分割手数料別）、楽天カードでの48回払いなら月1915円となります。
-
-ほかの販売先の一括価格（同じ8GB・128GBの構成、税込）と比べると、COCORO STOREのSIMフリー版は9万4600円、J:COM MOBILEは9万5040円、ソフトバンクは9万9360円。auのオンラインショップは9万9800円、ドコモは10万9780円です。
-
-楽天モバイルは直販より2680円、auより7880円、ドコモより1万7860円安い設定となっています。
-
-他社からの乗り換え（MNP）では、auは19歳以上で「スマホミニプラン＋」以外を契約する場合、オンラインショップ限定の「au Online Shop お…</p><p><img src="https://smhn.info/wp-content/uploads/2026/11/aquos-sense11-rakuten-mobile-colors.webp" alt="「AQUOS sense11」は楽天モバイルが最安。一括9万1920円"></p>]]></description><source url="https://smhn.info/202611-rakuten-mobile-aquos-sense11-cheapest-preorder">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/11/aquos-sense11-rakuten-mobile-colors.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/11/aquos-sense11-rakuten-mobile-colors.webp"/></item>
-<item><title>��5120�ɥåȤ�180Hzɽ���Ȳ�2560�ɥåȤ�360Hzɽ�����ڤ��ؤ�������34�������Ѷʥ����ߥ󥰥ǥ����ץ쥤��Acer����</title><link>https://www.4gamer.net/games/127/G012747/20261117019/</link><guid isPermaLink="true">https://www.4gamer.net/games/127/G012747/20261117019/</guid><pubDate>Tue, 17 Nov 2026 05:17:49 +0000</pubDate><description><![CDATA[<p>��5120�ɥåȤ�180Hzɽ���Ȳ�2560�ɥåȤ�360Hzɽ�����ڤ��ؤ�������34�������Ѷʥ����ߥ󥰥ǥ����ץ쥤��Acer����
-
-2026年11月17日，Acerは，解像度5120×2160ドットの34インチ湾曲型ゲーミングディスプレイ「NITRO ED340CKR」シリーズ2製品を発売した。いずれも，アスペクト比21：9のウ…
-
-横5120ドットの180Hz表示と横2560ドットの360Hz表示を切り替えられる34インチ湾曲ゲーミングディスプレイがAcerから ↓全体の横幅を指定↓ ↓コンテンツエリア↓ ↓ヘッダー↓ ↓Hottest Game Now（ロゴ横広告）↓ ↓ユーティリティ↓ ↓基本メニュー↓ RSS
-
-↓アイコン/タイトル↓ 10年前の4Gamer人気記事を見よう【2016年・秋】。ついに次世代機Nintendo Switchが発表！ PlayStation 4 Proは分解されとる ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ フレームレート至上主義者が「GTA6」に備えて目をデチューンしてみた話 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ 本日発売20周年を迎えたPS3は，“何でも再生できる”稀代のエンタテインメントコンピュータだった ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ 「グランド・セフト・オートVI」をプレイする前に知っておきたい「GTA」ユニバースの話 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
-
-↓アイコン/タイトル↓ TGS 2026 コンパニオン＆コスプレイヤー写真集（ZIPファイルなし）をお届け。10年に1度の豊潤なみずみずしさに恵まれた258枚！ ↑アイコン/タイ…</p><p><img src="https://www.4gamer.net/games/127/G012747/20261117019/SS/002.jpg" alt="��5120�ɥåȤ�180Hzɽ���Ȳ�2560�ɥåȤ�360Hzɽ�����ڤ��ؤ�������34�������Ѷʥ����ߥ󥰥ǥ����ץ쥤��Acer����"></p>]]></description><source url="https://www.4gamer.net/games/127/G012747/20261117019/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/127/G012747/20261117019/SS/002.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/127/G012747/20261117019/SS/002.jpg"/></item>
-<item><title>RGB配列有機ELパネル採用の31.5インチ4Kモニター「ROG Swift OLED PG32UCWM」がASUSから</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2156334.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2156334.html</guid><pubDate>Tue, 17 Nov 2026 05:05:00 +0000</pubDate><description><![CDATA[<p>RGB配列有機ELパネル採用の31.5インチ4Kモニター「ROG Swift OLED PG32UCWM」がASUSから
-
-タンデムRGB有機ELパネル、デュアルモードなどが特徴の31.5インチゲーミングモニター「ROG Swift OLED PG32UCWM」がASUSから登場した。
-
-RGB配列有機ELパネル採用の31.5インチ4Kモニター「ROG Swift OLED PG32UCWM」がASUSから
-
-タンデムRGB有機ELパネル、デュアルモードなどが特徴の31.5インチゲーミングモニター「ROG Swift OLED PG32UCWM」がASUSから登場した。
-
-店頭価格は232,920円。 ツクモパソコン本店II では実機展示もスタートしている。
-
-4K/240HzとFHD/480Hzのデュアルモードを搭載したゲーミングモニター
-
-ROG Swift OLED PG32UCWMは、タンデムRGB有機ELパネルを採用した4K（3,840×2,160ドット）解像度の31.5インチゲーミングモニター。
-
-従来のWOLEDパネルで使われていた白色サブピクセルをなくし、True RGBストライプ配列を採用。従来パネルと比べて特に高輝度時の色域容積が最大27%広がり、文字もくっきり表示できるとする。また、ゼロヘイズ光学層を採用したTrueBlack Glossyパネルは、従来の光沢白色有機ELに比べて周囲の映り込みを38%抑える。
-
-4K/240HzとFHD/480Hzのデュアルモードを搭載。ホットキーを押すだけで、高精細な4K/240Hzと、eスポーツタイトル向けのFHD/480Hzを切り替えることができる。
-
-有機ELパネルの長寿命化も特徴。GaNFET技術によって廃熱を約35%、排気口温度を約10%減らし、また、画面保護機能のASUS OLED CARE PROを搭載…</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/334/s1.jpg" alt="RGB配列有機ELパネル採用の31.5インチ4Kモニター「ROG Swift OLED PG32UCWM」がASUSから"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2156334.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/334/s1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/334/s1.jpg"/></item>
-<item><title>HPのノートPCが台数限定でアウトレット販売中</title><link>https://komameblog.jp/sale/hp-outlet-20261117/</link><guid isPermaLink="true">https://komameblog.jp/sale/hp-outlet-20261117/</guid><pubDate>Tue, 17 Nov 2026 04:52:55 +0000</pubDate><description><![CDATA[<p>HPのノートPCが台数限定でアウトレット販売中
-
-HP公式サイトにて、新品ノートPCのアウトレットモデルが追加されました。3機種ラインナップされていますが、注目したいのはコチラの2機種です。HP OmniBook 7 14-fs0016TUCore 5 210H / 16GBメモリー / ...
-
-HP公式サイトにて、新品ノートPCのアウトレットモデルが追加されました。3機種ラインナップされていますが、注目したいのはコチラの2機種です。
-
-Core 5 210H / 16GBメモリー / 512GB SSD / 14インチWUXGA（1920×1200ドット）の構成で11万9800円。CPU性能は比較的高く、普段使いやビジネス作業には問題なく使えます。そしてなにより、本体品質の高さがポイント。「OmniBook 7」は「上中下」で言えば「上」ランクのブランドで、見た目も質感もほかの機種よりは一段上ではないかなと思います。
-
-自然な配列の日本語キーボード ※写真はピンクですが、対象モデルのカラーはメテオシルバーです
-
-こちらは中身のわからないシークレット機種とされていますが、購入手続きを進めると、「ベースモデル」は「HP 14-ep1109TU」と出てきます。エントリー向け「HP 14-ep」シリーズのなかでも、上位CPUを搭載した店頭販売向けのモデルです。
-
-CPUとして使われているCore Ultra 7 155Hは旧世代ですが、前述のHP OmniBook 7 14-fs0016TUよりも高性能です。スペック面だけで見ると、こちらのほうが高コスパのように感じます。
-
-しかしHP 14-epシリーズはエントリー向けの機種で、全体的な品質がややチープです。筐体はプラスチック製で日本語キーボードにはややクセがあり、ディスプレイの映像品質も必要最低限である点に注意してください。…</p><p><img src="https://komameblog.jp/wp-content/uploads/2026/11/HP-OmniBook-7-14-fs.jpg" alt="HPのノートPCが台数限定でアウトレット販売中"></p>]]></description><source url="https://komameblog.jp/sale/hp-outlet-20261117/">こまめブログ</source><media:content url="https://komameblog.jp/wp-content/uploads/2026/11/HP-OmniBook-7-14-fs.jpg" medium="image"/><media:thumbnail url="https://komameblog.jp/wp-content/uploads/2026/11/HP-OmniBook-7-14-fs.jpg"/></item>
-<item><title>iPhone Duoの納期短縮【11/17】〜公式・キャリア・家電量販店の最新状況</title><link>https://iphone-mania.jp/iphone18-608812/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-608812/</guid><pubDate>Tue, 17 Nov 2026 04:48:30 +0000</pubDate><description><![CDATA[<p>iPhone Duoの納期短縮【11/17】〜公式・キャリア・家電量販店の最新状況
-
-iPhone Duoについて、Appleオンラインストアの納期、家電量販店におけるSIMフリーモデルの販売状況、各キャリアの予約受付状況を確認しました。
-
-iPhone Duoの納期短縮【11/17】〜公式・キャリア・家電量販店の最新状況
-
-iPhone Duo について、 Appleオンラインストア の納期、 家電量販店 におけるSIMフリーモデルの販売状況、 各キャリア の 予約受付状況 を確認しました。
-
-Appleオンラインストアにおける配送日が1カ月以上早くなり、全モデルが2026年12月17日〜12月24日 と案内されています。
-
-楽天モバイル では引き続き、 2TBのスターホワイトとナイトスカイ の2モデルが「 在庫あり 」と案内されています。
-
-本記事は、2026年11月17日午後1時45分時点での状況をもとにしています。
-
-Appleオンラインストアでは、予約注文開始直後に お届け予定日が2027年1月23日 まで延び、 2日前の11月15日時点でも変化がありませんでした が、本日になって大幅に早くなりました。
-
-ヨドバシ・ドット・コムでは、 発売日配送分を含む抽選販売を実施 し当選者には発売日以降順次発送すると案内していました。
-
-現在も抽選販売分の在庫確保と配送を進めているためか、iPhone Duoの個別販売ページによる在庫状況の案内自体がなされていません。
-
-ビックカメラ.comは一昨日から変化はなく、全モデルが 「予定数の販売を終了しました」 と案内されています。
-
-ヤマダウェブコムも変化はなく、全モデルが 「好評につき売り切れました」 と案内されています。
-
-エディオン公式通販サイトは現在、「システムメンテナンスによる一時停止中」です。
-
-ケーズデンキでは全モ…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iphone-duo-inv-1117.jpg" alt="iPhone Duoの納期短縮【11/17】〜公式・キャリア・家電量販店の最新状況"></p>]]></description><source url="https://iphone-mania.jp/iphone18-608812/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iphone-duo-inv-1117.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/11/17/iphone-duo-inv-1117.jpg"/></item>
-<item><title>【本日みつけたお買い得品】Xiaomiの純正ケース付きタブレットセットが割引価格で販売中</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2156932.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2156932.html</guid><pubDate>Tue, 17 Nov 2026 01:34:52 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】Xiaomiの純正ケース付きタブレットセットが割引価格で販売中
-
-Amazonにおいて、XiaomiのAndroidタブレット「Xiaomi Redmi Pad 2 4GB+128GB」と専用の「Redmi Pad 2 純正ケース」のセット「【純正グレーケース付属】Xiaomi Redmi Pad 2 4GB+128GB」が、現在の単品価格の合計から3,100円引きとなる2万9,284円で販売されている。
-
-Xiaomiの純正ケース付きタブレットセットが割引価格で販売中
-
-Amazonにおいて、XiaomiのAndroidタブレット「Xiaomi Redmi Pad 2 4GB+128GB」と専用の「Redmi Pad 2 純正ケース」のセット「【純正グレーケース付属】Xiaomi Redmi Pad 2 4GB+128GB」が、現在の単品価格の合計から3,100円引きとなる2万9,284円で販売されている。
-
-Xiaomi Redmi Pad 2 4GB+128GBは、11型/2,560×1,600ドットの液晶ディスプレイを搭載するAndroidタブレットで、リフレッシュレートは最大90Hz、OSはAndroid 15ベースのXiaomi HyperOS 2。SoCはMediaTek Helio G100-Ultraで、メモリは4GB、ストレージ容量は128GBで、最大容量2TBのmicroSDカードスロットも備える。
-
-バッテリ容量は9,000mAhで、Wi-FiやBluetoothなどの無線機能も備える。同社製スタイラス「Redmi Smart Pen」での利用も可能で、Dolby Atmos対応のクアッドスピーカーも内蔵する。本体カラーはミントグリーン。
-
-セットの純正ケースは、装着して画面を保護するほか、三つ折りでスタンドしても利用が可能…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2156/932/02.jpg" alt="【本日みつけたお買い得品】Xiaomiの純正ケース付きタブレットセットが割引価格で販売中"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/todays_sales/2156932.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2156/932/02.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2156/932/02.jpg"/></item>
-<item><title>3.5インチHDDと同じコネクタ位置を持つアイネックスの2.5インチ変換マウンタに新モデル</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2156486.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2156486.html</guid><pubDate>Tue, 17 Nov 2026 01:30:00 +0000</pubDate><description><![CDATA[<p>3.5インチHDDと同じコネクタ位置を持つアイネックスの2.5インチ変換マウンタに新モデル
-
-2.5インチHDDやSSDを3.5インチベイに固定するための変換アダプタ「HDM-46C」がアイネックスから登場。Amazon.co.jpの価格は1,409円。
-
-3.5インチHDDと同じコネクタ位置を持つアイネックスの2.5インチ変換マウンタに新モデル
-
-2.5インチHDDやSSDを3.5インチベイに固定するための変換アダプタ「HDM-46C」がアイネックスから登場。Amazon.co.jpの価格は1,409円。
-
-3.5インチHDDと同じネジ穴位置、SATAコネクタ位置を備えた変換アダプタ。底面に固定穴がある15mm厚までの2.5インチSATA SSD/HDDを1台搭載でき、リムーバブルラックなどにも使用できるという。
-
-ベイ固定用のネジ穴は側面と中央に設けられており、側面のみで固定する方法にも対応。前後には通気性を高めるスリットを備えるほか、上面カバーにはスライド式を採用している。
-
-本体サイズは101.5×146×25.5mmで、材質はプラスチック。デバイス固定用ミリネジ×4、ベイ固定用インチネジ×4が付属する。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/486/a1.jpg" alt="3.5インチHDDと同じコネクタ位置を持つアイネックスの2.5インチ変換マウンタに新モデル"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2156486.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/486/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/486/a1.jpg"/></item>
-<item><title>NVIDIA、CUDAコア5万超の科学計算向けGPU「Rubin HPC」</title><link>https://pc.watch.impress.co.jp/docs/news/2156918.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2156918.html</guid><pubDate>Tue, 17 Nov 2026 01:28:46 +0000</pubDate><description><![CDATA[<p>NVIDIA、CUDAコア5万超の科学計算向けGPU「Rubin HPC」
-
-AIエージェントがシミュレーションを回す時代を見据えたGPUが登場する。NVIDIAは11月16日(現地時間)、HPC向けの新GPU「Rubin HPC」を発表した。Vera Rubinプラットフォームに属する製品で、2028年の提供開始を予定している。
-
-NVIDIA、CUDAコア5万超の科学計算向けGPU「Rubin HPC」
-
-AIエージェントがシミュレーションを回す時代を見据えたGPUが登場する。NVIDIAは11月16日(現地時間)、HPC向けの新GPU「Rubin HPC」を発表した。Vera Rubinプラットフォームに属する製品で、2028年の提供開始を予定している。
-
-Rubin HPCは、科学、工学、分析の各ワークフローにおけるシミュレーションやデータ処理の高速化を主眼に置いたGPU。単一GPUに5万を超えるCUDAコアを搭載するほか、CUDAコアへデータを途切れなく供給するスパースデータアクセラレーション機能を備える。また、GPU間のインターコネクトには第7世代NVLinkを採用する。
-
-アプリケーションが膨大なデータセットにアクセスし、散在する少数の値を収集して結果を計算する処理を大規模に繰り返す用途を想定。こうした処理に向けて、Rubin HPCは計算能力だけでなくデータ転送も同時に拡張する。
-
-なお、メモリの種類や容量、FP64などの演算性能、搭載システムといった詳細は現時点で明らかにされていない。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2156/918/1.jpg" alt="NVIDIA、CUDAコア5万超の科学計算向けGPU「Rubin HPC」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2156918.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2156/918/1.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2156/918/1.jpg"/></item>
-<item><title>KBDfansの人気キーボードケース「Tofu60 Redux V2」の新色が入荷</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2156484.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2156484.html</guid><pubDate>Tue, 17 Nov 2026 01:05:00 +0000</pubDate><description><![CDATA[<p>KBDfansの人気キーボードケース「Tofu60 Redux V2」の新色が入荷
-
-KBDfansの人気シリーズ「TOFU」の60%キーボードケース「Tofu60 Redux V2」の新色が、遊舎工房に入荷。
-
-KBDfansの人気キーボードケース「Tofu60 Redux V2」の新色が入荷
-
-KBDfansの人気シリーズ「TOFU」の60%キーボードケース「Tofu60 Redux V2」の新色が、 遊舎工房 に入荷。
-
-ラインアップと価格は、光沢のあるブラックカラーが特徴の「Raw Anodized Black with Texture」が15,950円。ざらざらとした質感が特徴でグレーカラーの「E-coating Meteorite Gray」が11,990円。
-
-いずれもケース単体のため、PCB、プレート、キーキャップ、キースイッチ、スタビライザーは別途用意が必要。
-
-Tofu60 Redux V2は、60%キーボード用のケースキット。「Tofu60 Redux」の後継モデルにあたる製品で、Tofuシリーズのミニマルなデザインはそのままに、構造が全面的にアップグレードされているという。
-
-トレイマウント/OGマウント/Oリングマウントの3つのマウント方式から選択できるカスタマイズ性も特徴。標準的なGH60レイアウトのPCBのほか、Venom 60 HEやWooting 60HE（V1/V2）、Rakkaなどの磁気スイッチPCBの搭載にも対応する。位置調整可能なUSBポートやドーターボード用のマウントホールも備える。
-
-なお、Raw（未塗装・未陽極酸化）フィニッシュについては、切削痕などを活かした仕様で、微細な擦り傷などは保証対象外としている。
-
-サイズ（幅×奥行き×厚み）は294.8×112.26×19.7～32.82mm。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/484/a2.jpg" alt="KBDfansの人気キーボードケース「Tofu60 Redux V2」の新色が入荷"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2156484.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/484/a2.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2156/484/a2.jpg"/></item>
-<item><title>【本日みつけたお買い得品】約2万6千円引き！Core i5搭載ミニPCが7万円台で販売中！</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2156914.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2156914.html</guid><pubDate>Tue, 17 Nov 2026 01:03:50 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】約2万6千円引き！Core i5搭載ミニPCが7万円台で販売中！
-
-Amazonにおいて、GMKtecのミニPC「NucBox M3 Pro」が、11月26日まで利用可能なクーポン適用により、現在価格から2万6,353円引きとなる7万5,999円で販売されている。
-
-約2万6千円引き！Core i5搭載ミニPCが7万円台で販売中！
-
-Amazonにおいて、GMKtecのミニPC「NucBox M3 Pro」が、11月26日まで利用可能なクーポン適用により、現在価格から2万6,353円引きとなる7万5,999円で販売されている。
-
-GMKtec NucBox M3 Proは、CPUにCore i5-13500Hを搭載するミニPCで、OSはWindows 11 Pro。メモリは16GB DDR4 SO-DIMMで最大64GBまで換装が可能、ストレージは容量512GBのM.2 SSDを搭載するほか、空きのM.2 SATAスロットなども備え、最大16TBまで拡張できる。
-
-インターフェイスはDisplayPort出力対応のUSB Type-C、USB 3.2 Gen 2 Type-A 3基、USB 2.0、HDMI 2.0 2基、2.5Gigabit Ethernet、Wi-Fi 6、Bluetooth 5.2、3.5mmオーディオ・コンボジャック、専用電源入力などを備える。
-
-MINISFORUMのミニPC「M2 Pro 358H」が、11月26日まで利用可能なクーポン適用で、現在価格から1万3,300円引きとなる25万1,999円で販売中だ。
-
-MINISFORUM M2 Pro 358Hは、CPUにCore Ultra X7 358Hを搭載するミニPCで、OSはWindows 11 Pro。メモリはオンボードの32GB LPDDR5Xで、ストレージは…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2156/914/01.jpg" alt="【本日みつけたお買い得品】約2万6千円引き！Core i5搭載ミニPCが7万円台で販売中！"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/todays_sales/2156914.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2156/914/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2156/914/01.jpg"/></item>
 </channel></rss>
