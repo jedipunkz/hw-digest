@@ -1,6 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-<title>世界のハードウェア情報</title><description>PC自作・コンポーネント・モバイルの海外ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sun, 06 Dec 2026 17:06:35 +0000</lastBuildDate>
+<title>世界のハードウェア情報</title><description>PC自作・コンポーネント・モバイルの海外ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sun, 06 Dec 2026 23:20:26 +0000</lastBuildDate>
+<item><title>Graphics card shipments fall 9.9% in Q3 2026 as AMD gains market share from NVIDIA</title><link>https://www.tweaktown.com/rss/click/news/115123/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115123/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 06:23:15 +0000</pubDate><description><![CDATA[<p>Graphics card shipments fall 9.9% in Q3 2026 as AMD gains market share from NVIDIA</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115123/?c=news-mf">TweakTown</source></item>
+<item><title>Linux のメモリ バグを修正してネットワークを高速化する</title><link>https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/</link><guid isPermaLink="true">https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/</guid><pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate><description><![CDATA[<p>Linux のメモリ バグを修正してネットワークを高速化する
+
+コンテンツ配信ネットワークは、複雑で扱いにくいシステムであることで知られています。そのため、顧客がエッジ サーバーのパフォーマンスの低下について苦情を言い始めたとき、CDN77 の誰もそれほど驚かなかったのです。
+
+コンテンツ配信ネットワークは、複雑で扱いにくいシステムであることで知られています。そのため、顧客がエッジ サーバーのパフォーマンスの低下について苦情を言い始めたとき、CDN77 では誰もそれほど驚きませんでした。数時間の間、彼らは速度が遅いことに気づきましたが、バグは自動的に修復され、通常の速度に戻りました。しかし、その単純な不満が、Linux カーネルのバグにパッチを適用することへの道につながりました。
+
+ある意味、CDN77 のエッジ ネットワークは、地理的に分散された多数の高メモリ CPU サーバーで構成されており、ちょっとした魔法で nginx を提供します。これらは、ビデオなどのコンテンツをエンドユーザーに提供するために、プロキシのチェーンの最後のポイントとして使用されます。通常の容疑者はプロセスの早い段階で排除される可能性があります。問題は地理的に分散しており、ISP の問題は解消されました。サーバーも同様に構成されました。 CPU 使用率も正常に戻り、メモリ負荷も報告されませんでした。
+
+さらに奇妙なのは、nginx のみがこのバグの影響を受け、HTTP キャッシュ ミスの場合にのみ発生したことです。ただし、nginx は期待どおりに実行されているように見えました。システムコールやその他の異常での遅延はありません。最後に、Linux カーネルの TCP スタックで、あるパターンが現れ始めました。カーネルはウィンドウを最大の 4 分の 1 に固定していました。これは、ネットワークの輻輳を防ぐために設計された機能です。カーネルは、TCP スタックに重大な負荷がかかっていると考え、接続のスロットリングを開始しました。これは、システム全体のメモリ負荷がない場合には奇妙な動作でした。
+
+最終…</p><p><img src="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg" alt="Linux のメモリ バグを修正してネットワークを高速化する"></p>]]></description><source url="https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg"/></item>
+<item><title>Intel &#39;Nova Lake&#39; Core Ultra X Series 4 badges leak alongside new non-Ultra Core Series 4 branding</title><link>https://www.tweaktown.com/rss/click/news/115124/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115124/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 05:53:14 +0000</pubDate><description><![CDATA[<p>Intel &#39;Nova Lake&#39; Core Ultra X Series 4 badges leak alongside new non-Ultra Core Series 4 branding</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115124/?c=news-mf">TweakTown</source></item>
+<item><title>Horde&#39;s worst enemy is gravity, not the Alliance: WoW Forever&#39;s HP scaling leads to major uptick in fall deaths</title><link>https://www.tweaktown.com/rss/click/news/115116/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115116/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 05:11:14 +0000</pubDate><description><![CDATA[<p>Horde&#39;s worst enemy is gravity, not the Alliance: WoW Forever&#39;s HP scaling leads to major uptick in fall deaths</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115116/?c=news-mf">TweakTown</source></item>
+<item><title>Bethesda lets fan battling cancer play The Elder Scrolls VI: Sentinel early</title><link>https://www.tweaktown.com/rss/click/news/115127/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115127/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 04:40:05 +0000</pubDate><description><![CDATA[<p>Bethesda lets fan battling cancer play The Elder Scrolls VI: Sentinel early</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115127/?c=news-mf">TweakTown</source></item>
+<item><title>New Mortal Kombat confirmed not to be a reboot by creator Ed Boon</title><link>https://www.tweaktown.com/rss/click/news/115126/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115126/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 03:39:02 +0000</pubDate><description><![CDATA[<p>New Mortal Kombat confirmed not to be a reboot by creator Ed Boon</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115126/?c=news-mf">TweakTown</source></item>
+<item><title>Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards</title><link>https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/</link><guid isPermaLink="true">https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/</guid><pubDate>Sun, 06 Dec 2026 03:02:15 +0000</pubDate><description><![CDATA[<p>Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards</p>]]></description><source url="https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/">CNX Software</source></item>
+<item><title>古いスマートフォンのメインボードで制御された RC 飛行機を飛行させる</title><link>https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/</link><guid isPermaLink="true">https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/</guid><pubDate>Sun, 06 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>古いスマートフォンのメインボードで制御された RC 飛行機を飛行させる
+
+最近、[Mountain DS Lab] はついに、以前に通常のフライト コントローラー ソリューションと組み合わせた古いスマートフォンのメインボードによって制御される RC 飛行機を飛行させる機会を得ました。これは…
+
+最近、[Mountain DS Lab] はついに、以前に通常のフライト コントローラー ソリューションと組み合わせた古いスマートフォンのメインボードによって制御される RC 飛行機を飛行させる機会を得ました。これは、スマートフォン上のカスタム Android アプリケーションを使用して、LTE 経由のビデオ リンクと、LTE セル タワー ネットワークの範囲内にある限り RC 飛行機を制御する方法を提供します。
+
+ラジコン飛行機にすべてを詰め込んで地元の滑走路に向かう前に、信号強度や全体的な遅延などのいくつかの特性をテストしようと考えました。通常、スマートフォンの金属面はアンテナとして使用されるため、ここでは交換用アンテナが良いアイデアであることがわかりました。たとえ信号の遅延が約 400 ～ 500 ミリ秒であったとしても、これはかなり安定した RC 飛行機にとっては問題ありませんが、初心者にとっては簡単ではありません。
+
+可能性を高めるために、彼は RC フライト シミュレーターで練習しましたが、それにもかかわらず、最初のテスト飛行で飛行機が大破してしまいました。 2 回目の試行では、メインボードも 5G モデムを搭載したものに交換されました。これにより、スタブ アンテナが接続されていない場合でも良好な信号強度があることが証明されました。
+
+ラジコン飛行機の着陸はまだ彼の得意分野ではありませんが、この時点での FPV フィードはそれほどひどいものではないようで、この時点で彼を妨げている唯一のものが彼自身のラジコン操縦スキルであることを示しています。</p><p><img src="https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg" alt="古いスマートフォンのメインボードで制御された RC 飛行機を飛行させる"></p>]]></description><source url="https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg"/></item>
+<item><title>Supernote が Nomad と Manta の新しいアップデートをリリース</title><link>https://goodereader.com/blog/electronic-readers/supernote-releases-new-update-for-the-nomad-and-manta</link><guid isPermaLink="true">https://goodereader.com/blog/electronic-readers/supernote-releases-new-update-for-the-nomad-and-manta</guid><pubDate>Sun, 06 Dec 2026 02:49:50 +0000</pubDate><description><![CDATA[<p>Supernote が Nomad と Manta の新しいアップデートをリリース
+
+Supernote は、Supernote Manta と Supernote Nomad のファームウェア アップデートをリリースしました。これにより、エクスポートされた PDF のクリック可能な目次、リアルタイムのピンチズーム、およびサードパーティ アプリの戻るジェスチャが導入されました。
+
+Supernote Chauvet 3.32.46 (2026 年 12 月 3 日にリリース) は、Supernote Manta および Supernote Nomad のファームウェア アップデートで、エクスポートされた PDF のクリック可能な目次、リアルタイムのピンチズーム、およびサードパーティ アプリの戻るジェスチャを導入します。
+
+• サードパーティの「戻る」ジェスチャ。画面の左下端または右下端から 1 本の指で内側にスワイプすると、サードパーティ アプリ内に戻ります。
+
+• デフォルトの Word 形式。新しく作成された Word ドキュメントは、デフォルトで .doc ではなく .docx に設定されるようになりました。 • ページ内パン。横向きのページを縦向きモードで表示する (またはその逆) 場合、半ページめくりではなく 2 本指のパンが使用されるようになり、ページ番号バーから半ページ インジケーターが削除されました。
+
+• PDF エクスポートの改善。エクスポートされた PDF では、表紙のエクスポート、メモの見出しからクリック可能な目次の生成、グループ化されたブックマーク (表紙、見出し、キーワード、スターによる) の作成がサポートされるようになりました。 • リアルタイムズーム。ドキュメントでは、2 本指でのスムーズなリアルタイムのピンチ ズームがサポートされるようになりました。 • Bluetooth 管理。設定により、すでにペアリングされている Bluetooth デバイスを切断して再接続できるようになりました。
+
+• システムとライティング。古いファームウェア…</p><p><img src="https://media.goodereader.com/blog/uploads/images/2026/12/05214704/MantanNomad-100-copy.png" alt="Supernote が Nomad と Manta の新しいアップデートをリリース"></p>]]></description><source url="https://goodereader.com/blog/electronic-readers/supernote-releases-new-update-for-the-nomad-and-manta">Good e-Reader</source><media:content url="https://media.goodereader.com/blog/uploads/images/2026/12/05214704/MantanNomad-100-copy.png" medium="image"/><media:thumbnail url="https://media.goodereader.com/blog/uploads/images/2026/12/05214704/MantanNomad-100-copy.png"/></item>
+<item><title>Fortnite&#39;s new Drake concert reaches 19 million people with record-breaking Out of Time finale</title><link>https://www.tweaktown.com/rss/click/news/115125/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115125/?c=news-mf</guid><pubDate>Sun, 06 Dec 2026 02:38:14 +0000</pubDate><description><![CDATA[<p>Fortnite&#39;s new Drake concert reaches 19 million people with record-breaking Out of Time finale</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115125/?c=news-mf">TweakTown</source></item>
+<item><title>このホリデーシーズンに新しい Kindle を返品する方法</title><link>https://goodereader.com/blog/kindle/how-to-return-a-new-kindle-this-holiday-season</link><guid isPermaLink="true">https://goodereader.com/blog/kindle/how-to-return-a-new-kindle-this-holiday-season</guid><pubDate>Sun, 06 Dec 2026 02:01:42 +0000</pubDate><description><![CDATA[<p>このホリデーシーズンに新しい Kindle を返品する方法
+
+新しい Kindle を購入または受け取った場合、Amazon は返品期間を 2027 年 1 月まで延長しました。知っておくべきことはすべてここにあります。
+
+2026 Kindle のラインナップは、モデルに応じてさまざまな世代番号にまたがります。標準の 6 インチ Kindle は第 12 世代、Kindle Paperwhite、Kindle Paperwhite Signature Edition は第 13 世代、Kindle Colorsoft および Kindle Colorsoft Signature Edition は第 2 世代です。これらのデバイスを自分用に購入した場合、または贈り物として受け取った場合、返品ポリシーは何ですか?
+
+11 月 1 日から 12 月 31 日までに購入した 2026 年の Kindle はすべて、2027 年 1 月 31 日まで返品できます。無料返品は 10,000 以上の場所で利用でき、ほとんどの商品は箱やラベルが必要ありません。ギフトの受取人は、ギフトレシートに記載されている 17 桁の注文番号を使用して返品を開始できます。返品を開始するには、Amazon.com または Amazon アプリの「注文」にアクセスし、返品する商品を選択し、指示に従ってください。返却場所またはその他の返却方法のオプションが表示されます。
+
+Amazon が返品を受け取ると、通常は数日以内に返金が処理されます。 Amazon が返金を行った後、資金を受け取るまでの時間は元の支払い方法によって異なります。Amazon ギフトカード: 2 ～ 3 時間、クレジット カード: 3 ～ 5 営業日、デビットカード: 最大 10 営業日です。
+
+ホリデーシーズン中の返品にストレスを感じる必要はありません。 Amazon の延長された返品期間と便利なドロップオフ オプションにより、必要に応じて返品が簡単であるため、安心して買い物をすることができます。
+
+Michael Kozlows…</p><p><img src="https://media.goodereader.com/blog/uploads/images/2026/12/05205848/dex-holiday-hero-1-copy.png" alt="このホリデーシーズンに新しい Kindle を返品する方法"></p>]]></description><source url="https://goodereader.com/blog/kindle/how-to-return-a-new-kindle-this-holiday-season">Good e-Reader</source><media:content url="https://media.goodereader.com/blog/uploads/images/2026/12/05205848/dex-holiday-hero-1-copy.png" medium="image"/><media:thumbnail url="https://media.goodereader.com/blog/uploads/images/2026/12/05205848/dex-holiday-hero-1-copy.png"/></item>
+<item><title>Valveの連続リークは続き、Left 4 Dead 2のソースコードが表面化</title><link>https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces</link><guid isPermaLink="true">https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces</guid><pubDate>Sun, 06 Dec 2026 01:23:36 +0000</pubDate><description><![CDATA[<p>Valveの連続リークは続き、Left 4 Dead 2のソースコードが表面化
+
+最近バルブは漏れに悩まされているようです。 Portal 2 のソース コードが漏洩してから 1 週間も経たないうちに、Left 4 Dead 2 のソース コードもオンラインに漏洩しました。この情報は、Valve のデータマイナーである Gabe Follower によって X で伝えられ、漏洩にはファイルも含まれていると指摘しました...
+
+Valveの連続リークは続き、Left 4 Dead 2のソースコードが表面化
+
+2026 年 5 月 27 日 リーカーが天文学的な蒸気機械の価格を示唆 (74)
+
+2026 年 11 月 30 日 ポータル 2 のソースコードがオンラインに流出、ハーフライフ 2: エピソード 3 (2) の残骸が含まれる
+
+2026 年 8 月 30 日 12 TB Valve アーカイブがオンラインでリーク、ファンは初期の Portal 2 と半減期の手がかりを掘り下げる (3)
+
+2026 年 9 月 12 日 Steam フレームのファーストルックビデオが Linus Tech Tips によって誤って流出 (31)
+
+2026 年 8 月 24 日 Valve、PC ゲーム革命の 30 周年を祝う (65)
+
+2026 年 11 月 1 日 ファンが Valve の廃棄された Portal 前編「F-Stop」を 3 つの個別のリークから再構築 (8)
+
+2025 年 12 月 17 日 Half-Life 3 は 2026 年初頭に Steam Machine と並行して発売される可能性があります (78)
+
+2025 年 12 月 8 日 Valve が Steam Machine でのオープンソース HDMI 2.1 サポートのブロックを解除しようとしている (37)
+
+2026 年 9 月 4 日 ストアのアップデートで Steam フレームの発売が近づく (7)
+
+2026 年 8 月 29 日 今後のアイアンマンのゲーム映像がリーク、EA …</p><p><img src="https://www.techpowerup.com/img/AcbE5ykorxj3zAs5.jpg" alt="Valveの連続リークは続き、Left 4 Dead 2のソースコードが表面化"></p>]]></description><source url="https://www.techpowerup.com/355524/valves-leak-streak-continues-as-left-4-dead-2-source-code-surfaces">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/AcbE5ykorxj3zAs5.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/AcbE5ykorxj3zAs5.jpg"/></item>
+<item><title>NVIDIA、輸出コンプライアンスの再検査のためすべてのサーバーの出荷を停止すると報じられている</title><link>https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks</link><guid isPermaLink="true">https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks</guid><pubDate>Sun, 06 Dec 2026 00:55:59 +0000</pubDate><description><![CDATA[<p>NVIDIA、輸出コンプライアンスの再検査のためすべてのサーバーの出荷を停止すると報じられている
+
+NVIDIA は、サーバーのサプライヤーと製造パートナーに対し、すべてのサーバーの出荷を直ちに停止するよう指示したと伝えられています。この報道は日経アジアが文書と電子メールを引用して伝えたもので、どうやらこの指示はジェンセン・フアン氏がCEOに復帰した直後の先月下旬に行われたようだ。それを使って...
+
+NVIDIA、輸出コンプライアンスの再検査のためすべてのサーバーの出荷を停止すると報じられている
+
+2026 年 11 月 13 日 NVIDIA が AI スタートアップに資金を提供して GPU を購入することで、希少性を操作したとされる (84)
+
+2026 年 11 月 3 日 NVIDIA GeForce RTX 50 シリーズ、今週最大 500 ドルの値上げが予定 (89)
+
+2026年10月1日 マイクロンCEO、2027年と2028年のメモリ供給は2026年よりもかなり逼迫すると語る (67)
+
+2026 年 3 月 30 日 NVIDIA が、RT パフォーマンスを大幅に向上させた Rubin ベースの GeForce RTX 60 シリーズをリリース (164)
+
+2026 年 1 月 16 日 NVIDIA が GeForce RTX 5070 Ti の生産を終了、RTX 5060 Ti 16 GB Next (210) と伝えられる
+
+2026 年 10 月 25 日 GeForce のロック解除: 改造者が RTX 20、RTX 30、および RTX 40 のコンピューティング パフォーマンスを最大 2 倍に向上 (59)
+
+2026 年 10 月 10 日 NVIDIA が RTX 5090 を終了、ワークステーション GPU 用に GB202 シリコンを確保 (228)
+
+2026 年 7 月 10 日 NVIDIA が GeForce RTX 5090 SE グラフィックス カードを準備 (184)
+
+2026 年 11 月 23 日 ジェン…</p><p><img src="https://www.techpowerup.com/img/GzGQocrToRHSbpmx.jpg" alt="NVIDIA、輸出コンプライアンスの再検査のためすべてのサーバーの出荷を停止すると報じられている"></p>]]></description><source url="https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/GzGQocrToRHSbpmx.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/GzGQocrToRHSbpmx.jpg"/></item>
+<item><title>GeForce 621.47 ユーザーが黒い画面と Unreal Engine 5 のクラッシュを報告</title><link>https://www.techpowerup.com/355522/geforce-621-47-users-report-black-screens-and-unreal-engine-5-crashes</link><guid isPermaLink="true">https://www.techpowerup.com/355522/geforce-621-47-users-report-black-screens-and-unreal-engine-5-crashes</guid><pubDate>Sat, 05 Dec 2026 23:59:38 +0000</pubDate><description><![CDATA[<p>GeForce 621.47 ユーザーが黒い画面と Unreal Engine 5 のクラッシュを報告
+
+NVIDIA の GeForce 621.47 WHQL ドライバーは、NVIDIA ドライバーにとって厳しい 11 月を経て、事態が収束するはずでしたが、これにも多くの苦情が集まっています。ドライバーのリリース ノートには大量の修正が含まれておらず、いくつかのゲームのバグのみが対処されていました。唯一の大きな修正は...
+
+GeForce 621.47 ユーザーが黒い画面と Unreal Engine 5 のクラッシュを報告
+
+2026 年 11 月 13 日 NVIDIA が AI スタートアップに資金を提供して GPU を購入することで、希少性を操作したとされる (84)
+
+2026 年 11 月 3 日 NVIDIA GeForce RTX 50 シリーズ、今週最大 500 ドルの値上げが予定 (89)
+
+2026 年 3 月 30 日 NVIDIA が、RT パフォーマンスを大幅に向上させた Rubin ベースの GeForce RTX 60 シリーズをリリース (164)
+
+2026 年 10 月 25 日 GeForce のロック解除: 改造者が RTX 20、RTX 30、および RTX 40 のコンピューティング パフォーマンスを最大 2 倍に向上 (59)
+
+2026 年 1 月 16 日 NVIDIA が GeForce RTX 5070 Ti の生産を終了、RTX 5060 Ti 16 GB Next (210) と伝えられる
+
+2026 年 7 月 10 日 NVIDIA が GeForce RTX 5090 SE グラフィックス カードを準備 (184)
+
+2026 年 10 月 10 日 NVIDIA が RTX 5090 を終了、ワークステーション GPU 用に GB202 シリコンを確保 (228)
+
+2025 年 12 月 31 日 AI 業界の需要のおかげで、2026 年に 5000 ドルの RTX 5090 GPU が登場する…</p><p><img src="https://www.techpowerup.com/img/Hli4RuR1e66EkEwu.jpg" alt="GeForce 621.47 ユーザーが黒い画面と Unreal Engine 5 のクラッシュを報告"></p>]]></description><source url="https://www.techpowerup.com/355522/geforce-621-47-users-report-black-screens-and-unreal-engine-5-crashes">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/Hli4RuR1e66EkEwu.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/Hli4RuR1e66EkEwu.jpg"/></item>
+<item><title>Wearing Your Touchpad on Your Sleeve</title><link>https://www.hackster.io/news/wearing-your-touchpad-on-your-sleeve-18d319bf3775</link><guid isPermaLink="true">https://www.hackster.io/news/wearing-your-touchpad-on-your-sleeve-18d319bf3775</guid><pubDate>Sat, 05 Dec 2026 23:41:55 +0000</pubDate><description><![CDATA[<p>Wearing Your Touchpad on Your Sleeve</p>]]></description><source url="https://www.hackster.io/news/wearing-your-touchpad-on-your-sleeve-18d319bf3775">Hackster.io</source></item>
 <item><title>Report: NAND Costs Are Pushing the Switch 2 Toward Game-Key Cards</title><link>https://www.techpowerup.com/355520/report-nand-costs-are-pushing-the-switch-2-toward-game-key-cards</link><guid isPermaLink="true">https://www.techpowerup.com/355520/report-nand-costs-are-pushing-the-switch-2-toward-game-key-cards</guid><pubDate>Sat, 05 Dec 2026 23:08:19 +0000</pubDate><description><![CDATA[<p>Report: NAND Costs Are Pushing the Switch 2 Toward Game-Key Cards</p>]]></description><source url="https://www.techpowerup.com/355520/report-nand-costs-are-pushing-the-switch-2-toward-game-key-cards">TechPowerUp</source></item>
 <item><title>GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026</title><link>https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026</link><guid isPermaLink="true">https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026</guid><pubDate>Sat, 05 Dec 2026 22:41:53 +0000</pubDate><description><![CDATA[<p>GIGABYTE Showcases AI Solutions for Military Simulation and Training at IITSEC 2026</p>]]></description><source url="https://www.techpowerup.com/355375/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026">TechPowerUp</source></item>
 <item><title>NVIDIA RTX 30 シリーズ カードは、無料の INT8 Mod により DLSS レイ再構築が高速化</title><link>https://www.techpowerup.com/355519/nvidia-rtx-30-series-cards-get-faster-dlss-ray-reconstruction-through-a-free-int8-mod</link><guid isPermaLink="true">https://www.techpowerup.com/355519/nvidia-rtx-30-series-cards-get-faster-dlss-ray-reconstruction-through-a-free-int8-mod</guid><pubDate>Sat, 05 Dec 2026 22:15:27 +0000</pubDate><description><![CDATA[<p>NVIDIA RTX 30 シリーズ カードは、無料の INT8 Mod により DLSS レイ再構築が高速化
@@ -3353,17 +3478,6 @@ Save money on a new 3D printer.
 (Image credit: Future) Jump To: Amazon Deals
 
 {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; analytics-label=&#34;utility-bar-social-share-copy-link&#34; analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; Copy lin…</p><p><img src="https://cdn.mos.cms.futurecdn.net/gtA4L8AgreNnEb9XFRicAP-1920-80.jpg" alt="Black Friday is the perfect time to pick up a new 3D Printer"></p>]]></description><source url="https://www.tomshardware.com/gift-guides-seasonal-sales/black-friday-is-the-perfect-time-to-pick-up-a-new-3d-printer-these-are-the-best-deals-weve-spotted-so-far">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/gtA4L8AgreNnEb9XFRicAP-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/gtA4L8AgreNnEb9XFRicAP-1920-80.jpg"/></item>
-<item><title>TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない</title><link>https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031</guid><pubDate>Thu, 26 Nov 2026 10:30:00 +0000</pubDate><description><![CDATA[<p>TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない
-
-申請書には工場内マスクショップと140億ドルの工具と設備が記載されており、そのほとんどが2030年に予算化されている。
-
-TSMC、マスク氏のテラファブからわずか1郡向こうに地方税優遇措置付きで226億ドルのテキサスファブキャンパスを申請 - 提案されているブラゾス郡の工場では2031年まで2nmクラスのチップを製造しない
-
-申請書には工場内マスクショップと140億ドルの工具と設備が記載されており、そのほとんどが2030年に予算化されている。
-
-(画像クレジット: Getty Images / Anadolu) Share {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline block Cursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-フォローしてください Google ニュースレターの優先ソースとして追加してください ニュースレターを購読してください TSMC は、テキサス州ブラゾス郡カレッ…</p><p><img src="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg" alt="TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg"/></item>
 <item><title>この RTX 5090 搭載 16 インチ Lenovo Legion Pro 7i ゲーミング ラップトップが $1300 オフ</title><link>https://www.tomshardware.com/laptops/gaming-laptops/save-usd1300-on-this-rtx-5090-equipped-16-inch-lenovo-legion-pro-7i-gaming-laptop-core-ultra-9-system-with-1tb-storage-and-32gb-of-ddr5-drops-to-usd3999</link><guid isPermaLink="true">https://www.tomshardware.com/laptops/gaming-laptops/save-usd1300-on-this-rtx-5090-equipped-16-inch-lenovo-legion-pro-7i-gaming-laptop-core-ultra-9-system-with-1tb-storage-and-32gb-of-ddr5-drops-to-usd3999</guid><pubDate>Thu, 26 Nov 2026 10:30:00 +0000</pubDate><description><![CDATA[<p>この RTX 5090 搭載 16 インチ Lenovo Legion Pro 7i ゲーミング ラップトップが $1300 オフ
 
 5090 ベースのシステムを低価格でご利用いただけます。
@@ -3375,6 +3489,17 @@ Save $1300 on this RTX 5090-equipped 16-inch Lenovo Legion Pro 7i gaming laptop 
 (Image credit: Tom&#39;s Hardware) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
 
 0 Join the conversation Follow us Add us as a preferred source on Google Ne…</p><p><img src="https://cdn.mos.cms.futurecdn.net/g2t9uSVsG8dCSmdLjpixLo-1920-80.jpg" alt="この RTX 5090 搭載 16 インチ Lenovo Legion Pro 7i ゲーミング ラップトップが $1300 オフ"></p>]]></description><source url="https://www.tomshardware.com/laptops/gaming-laptops/save-usd1300-on-this-rtx-5090-equipped-16-inch-lenovo-legion-pro-7i-gaming-laptop-core-ultra-9-system-with-1tb-storage-and-32gb-of-ddr5-drops-to-usd3999">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/g2t9uSVsG8dCSmdLjpixLo-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/g2t9uSVsG8dCSmdLjpixLo-1920-80.jpg"/></item>
+<item><title>TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない</title><link>https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031</guid><pubDate>Thu, 26 Nov 2026 10:30:00 +0000</pubDate><description><![CDATA[<p>TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない
+
+申請書には工場内マスクショップと140億ドルの工具と設備が記載されており、そのほとんどが2030年に予算化されている。
+
+TSMC、マスク氏のテラファブからわずか1郡向こうに地方税優遇措置付きで226億ドルのテキサスファブキャンパスを申請 - 提案されているブラゾス郡の工場では2031年まで2nmクラスのチップを製造しない
+
+申請書には工場内マスクショップと140億ドルの工具と設備が記載されており、そのほとんどが2030年に予算化されている。
+
+(画像クレジット: Getty Images / Anadolu) Share {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline block Cursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+フォローしてください Google ニュースレターの優先ソースとして追加してください ニュースレターを購読してください TSMC は、テキサス州ブラゾス郡カレッ…</p><p><img src="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg" alt="TSMCの226億ドルのテキサス計画では2nm以上のチップは2031年まで製造できない"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/xPVAVkLgv5xCxXmyTAXzVX-1920-80.jpg"/></item>
 <item><title>HP の RTX 5080 ゲーミング PC が 1,700 ドルの大幅割引となり、現在 2,699.99 ドルです</title><link>https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd1-700-discount-on-an-rtx-5080-gaming-pc-from-hp-now-usd2-699-99-massive-deal-on-a-hyperx-omen-rig-with-a-24-core-intel-cpu-and-1tb-ssd</link><guid isPermaLink="true">https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd1-700-discount-on-an-rtx-5080-gaming-pc-from-hp-now-usd2-699-99-massive-deal-on-a-hyperx-omen-rig-with-a-24-core-intel-cpu-and-1tb-ssd</guid><pubDate>Thu, 26 Nov 2026 10:15:00 +0000</pubDate><description><![CDATA[<p>HP の RTX 5080 ゲーミング PC が 1,700 ドルの大幅割引となり、現在 2,699.99 ドルです
 
 素晴らしい価格で本格的なパフォーマンスを実現
@@ -4927,135 +5052,4 @@ Creditors want to ensure they could still sell the AI chips in case SpaceX defau
 
 (Image credit: Getty Images ) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 tr…</p><p><img src="https://cdn.mos.cms.futurecdn.net/kpcmv7uS8rMeQdJP4KMMfG-1920-80.png" alt="Lenders back SpaceX&#39;s $43 billion Nvidia GPU deal but worry the collateral could end up in orbit, making them impossible to reclaim if Musk defaults"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/data-centers/lenders-back-spacexs-usd43-billion-nvidia-gpu-deal-but-worry-the-collateral-could-end-up-in-orbit-making-it-impossible-to-reclaim-if-musk-defaults-five-year-hell-or-high-water-lease-may-lack-a-written-earth-only-guarantee">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/kpcmv7uS8rMeQdJP4KMMfG-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/kpcmv7uS8rMeQdJP4KMMfG-1920-80.png"/></item>
 <item><title>Samsung’s 2026 HW-Q800H soundbar and subwoofer are $400 off</title><link>https://www.androidauthority.com/samsung-hw-q800h-soundbar-deal-3737816/</link><guid isPermaLink="true">https://www.androidauthority.com/samsung-hw-q800h-soundbar-deal-3737816/</guid><pubDate>Sun, 22 Nov 2026 11:54:10 +0000</pubDate><description><![CDATA[<p>Samsung’s 2026 HW-Q800H soundbar and subwoofer are $400 off</p>]]></description><source url="https://www.androidauthority.com/samsung-hw-q800h-soundbar-deal-3737816/">Android Authority</source></item>
-<item><title>Energy companies deploy drones that can be recharged by straddling power lines</title><link>https://www.tomshardware.com/tech-industry/drones/energy-companies-deploy-drones-that-can-be-recharged-by-straddling-power-lines-nomad-quadcopter-drones-can-monitor-the-grid-without-ever-returning-home</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/drones/energy-companies-deploy-drones-that-can-be-recharged-by-straddling-power-lines-nomad-quadcopter-drones-can-monitor-the-grid-without-ever-returning-home</guid><pubDate>Sun, 22 Nov 2026 11:30:00 +0000</pubDate><description><![CDATA[<p>Energy companies deploy drones that can be recharged by straddling power lines
-
-Hopping around the electricity grid, recharging on power lines, NOMADs don’t need to come home.
-
-Energy companies deploy drones that can recharge by straddling power lines — NOMAD quadcopter drones can monitor the grid without ever returning home, log over 20,000 hours, and monitor 25km of grid each
-
-Hopping around the electricity grid, recharging on power lines, NOMADs don’t need to come home.
-
-(Image credit: Nomadic ) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-c…</p><p><img src="https://cdn.mos.cms.futurecdn.net/KyriqDvmWdzN5yCApwoGSg-1920-80.jpg" alt="Energy companies deploy drones that can be recharged by straddling power lines"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/drones/energy-companies-deploy-drones-that-can-be-recharged-by-straddling-power-lines-nomad-quadcopter-drones-can-monitor-the-grid-without-ever-returning-home">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/KyriqDvmWdzN5yCApwoGSg-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/KyriqDvmWdzN5yCApwoGSg-1920-80.jpg"/></item>
-<item><title>KitGuru Games: History Will Vindicate Black Ops 7</title><link>https://www.kitguru.net/tech-news/mustafa-mahmoud/kitguru-games-history-will-vindicate-black-ops-7/</link><guid isPermaLink="true">https://www.kitguru.net/tech-news/mustafa-mahmoud/kitguru-games-history-will-vindicate-black-ops-7/</guid><pubDate>Sun, 22 Nov 2026 11:00:37 +0000</pubDate><description><![CDATA[<p>KitGuru Games: History Will Vindicate Black Ops 7
-
-In time, I believe history will look back and vindicate Call of Duty: Black Ops 7 as one of the best entries in the entire franchise, particularly when it comes to Zombies.
-
-KitGuru Games: History Will Vindicate Black Ops 7
-
-Mustafa Mahmoud 14 hours ago Featured Announcement , Software &amp; Gaming , Tech News
-
-Call of Duty Black Ops 7 came out at the exact wrong time. Being the second game in a back-to-back release for Treyarch’s Black Ops series, 2025’s COD entry was carrying a couple suitcases worth of baggage from Black Ops 6 while bumping into its own roadblocks in the form of Battlefield 6 – a supposed return to its roots for COD’s long-standing rival. Combine this with general fatigue, a wealth of other games to play and a heavy focus o…</p><p><img src="https://www.kitguru.net/wp-content/uploads/2026/11/goat.png" alt="KitGuru Games: History Will Vindicate Black Ops 7"></p>]]></description><source url="https://www.kitguru.net/tech-news/mustafa-mahmoud/kitguru-games-history-will-vindicate-black-ops-7/">KitGuru</source><media:content url="https://www.kitguru.net/wp-content/uploads/2026/11/goat.png" medium="image"/><media:thumbnail url="https://www.kitguru.net/wp-content/uploads/2026/11/goat.png"/></item>
-<item><title>Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts</title><link>https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters</guid><pubDate>Sun, 22 Nov 2026 11:00:00 +0000</pubDate><description><![CDATA[<p>Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts
-
-If you are still running on a 486SX maybe it is time to upgrade.
-
-Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts — Tiny 2.1 needs 540KB of memory and speaks via PC speaker, is a question-answering transformer with 367K parameters
-
-If you are still running on a 486SX maybe it is time to upgrade.
-
-(Image credit: Future) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;a…</p><p><img src="https://cdn.mos.cms.futurecdn.net/wqXY5fMoARr5jLvxdawrNS-1920-80.jpg" alt="Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/wqXY5fMoARr5jLvxdawrNS-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/wqXY5fMoARr5jLvxdawrNS-1920-80.jpg"/></item>
-<item><title>This Week in Gaming (Week 48)</title><link>https://www.techpowerup.com/355091/this-week-in-gaming-week-48</link><guid isPermaLink="true">https://www.techpowerup.com/355091/this-week-in-gaming-week-48</guid><pubDate>Sun, 22 Nov 2026 10:43:31 +0000</pubDate><description><![CDATA[<p>This Week in Gaming (Week 48)
-
-Welcome to the second of last week of November and this week is another fairly slow week for new games. This week&#39;s major release is an isometric, team-based hack and slash game set in a tower. We start off the week on a Wednesday in the arctic with a little drive, then we do some cleaning of old...
-
-Apr 13th 2026 Epic Games Store Employees: People Only Came for Free Games, Then Returned to Steam (91)
-
-Nov 20th 2026 GTA 6 Glitch Enables First-Person POV and Open-Source App Adds 120 FPS with DLSS 5 (17)
-
-Nov 2nd 2026 RPCS3 Emulator is Making Progress: &#34;Loadable&#34; Category is Fully Cleared Now (11)
-
-Mar 6th 2026 PlayStation 6 Leak Tips 4K 120 FPS &#34;In Most Games&#34; With 6-12× RT Performance of PS5 (116)
-
-Sep 7th 2026 Rockstar May Move GTA 6 PC Launch in Response to…</p><p><img src="https://www.techpowerup.com/img/JszsmxfCwTCVbkJp.jpg" alt="This Week in Gaming (Week 48)"></p>]]></description><source url="https://www.techpowerup.com/355091/this-week-in-gaming-week-48">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/JszsmxfCwTCVbkJp.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/JszsmxfCwTCVbkJp.jpg"/></item>
-<item><title>How I got Samsung’s best multitasking feature on my Pixel for free</title><link>https://www.androidauthority.com/how-i-got-samsungs-best-multitasking-feature-on-my-pixel-for-free-3736624/</link><guid isPermaLink="true">https://www.androidauthority.com/how-i-got-samsungs-best-multitasking-feature-on-my-pixel-for-free-3736624/</guid><pubDate>Sun, 22 Nov 2026 10:30:21 +0000</pubDate><description><![CDATA[<p>How I got Samsung’s best multitasking feature on my Pixel for free</p>]]></description><source url="https://www.androidauthority.com/how-i-got-samsungs-best-multitasking-feature-on-my-pixel-for-free-3736624/">Android Authority</source></item>
-<item><title>Ditch cloud subscriptions with a $132 discount on a 4-Bay NAS enclosure in Amazon Black Friday deal</title><link>https://www.tomshardware.com/pc-components/nas/ditch-cloud-subscriptions-with-a-usd132-discount-on-a-4-bay-ugreen-dxp4800-gt-nas-enclosure-in-amazon-black-friday-deal-offers-dual-10gbe-ports-and-supports-up-to-144tb-of-storage</link><guid isPermaLink="true">https://www.tomshardware.com/pc-components/nas/ditch-cloud-subscriptions-with-a-usd132-discount-on-a-4-bay-ugreen-dxp4800-gt-nas-enclosure-in-amazon-black-friday-deal-offers-dual-10gbe-ports-and-supports-up-to-144tb-of-storage</guid><pubDate>Sun, 22 Nov 2026 09:45:44 +0000</pubDate><description><![CDATA[<p>Ditch cloud subscriptions with a $132 discount on a 4-Bay NAS enclosure in Amazon Black Friday deal
-
-Free yourself from cloud storage subscriptions this holiday season.
-
-Ditch cloud subscriptions with a $132 discount on a 4-Bay UGreen NAS enclosure in Amazon Black Friday deal — offers dual 10GbE ports and supports up to 144TB of storage
-
-Free yourself from cloud storage subscriptions this holiday season.
-
-(Image credit: Future / Ugreen) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;…</p><p><img src="https://cdn.mos.cms.futurecdn.net/i8rwB8URaczwLpZfHZafV9-1920-80.jpg" alt="Ditch cloud subscriptions with a $132 discount on a 4-Bay NAS enclosure in Amazon Black Friday deal"></p>]]></description><source url="https://www.tomshardware.com/pc-components/nas/ditch-cloud-subscriptions-with-a-usd132-discount-on-a-4-bay-ugreen-dxp4800-gt-nas-enclosure-in-amazon-black-friday-deal-offers-dual-10gbe-ports-and-supports-up-to-144tb-of-storage">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/i8rwB8URaczwLpZfHZafV9-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/i8rwB8URaczwLpZfHZafV9-1920-80.jpg"/></item>
-<item><title>XMG Neo 16 (M26) review: One of the best gaming laptops finally gets G-Sync</title><link>https://www.notebookcheck.net/XMG-Neo-16-M26-review-One-of-the-best-gaming-laptops-finally-gets-G-Sync.1456012.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/XMG-Neo-16-M26-review-One-of-the-best-gaming-laptops-finally-gets-G-Sync.1456012.0.html</guid><pubDate>Sun, 22 Nov 2026 09:20:00 +0000</pubDate><description><![CDATA[<p>XMG Neo 16 (M26) review: One of the best gaming laptops finally gets G-Sync
-
-Notebookcheck reviews the new XMG Neo 16 M26 with a mini-LED panel, a Core Ultra 9 290HX processor, and an Nvidia GeForce RTX 5090.
-
-XMG Neo 16 (M26) review: One of the best gaming laptops finally gets G-Sync - Notebookcheck Review ▼
-
-Verdict: An excellent laptop for gaming and content creation
-
-The XMG Neo 16 remains an excellent gaming laptop for 2026. Performance is very strong, and the optional Oasis liquid cooling system is still available and can improve CPU performance further. The excellent mini-LED panel again delivers excellent image quality and finally supports G-Sync, addressing one of our criticisms of the previous model. The local dimming controls are particularly well implemented. It’s easy to switc…</p><p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/Schenker/XMG_Neo_16_M26_Mini_LED/neo_16_m26_01.jpg" alt="XMG Neo 16 (M26) review: One of the best gaming laptops finally gets G-Sync"></p>]]></description><source url="https://www.notebookcheck.net/XMG-Neo-16-M26-review-One-of-the-best-gaming-laptops-finally-gets-G-Sync.1456012.0.html">Notebookcheck</source><media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/Schenker/XMG_Neo_16_M26_Mini_LED/neo_16_m26_01.jpg" medium="image"/><media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/Schenker/XMG_Neo_16_M26_Mini_LED/neo_16_m26_01.jpg"/></item>
-<item><title>MSI&#39;s magnificent 32-inch 4K QD-OLED gaming monitor tumbles to just $569</title><link>https://www.tomshardware.com/monitors/gaming-monitors/msis-magnificent-32-inch-4k-qd-oled-gaming-monitor-tumbles-to-just-usd569-save-usd130-at-b-and-h-photo-with-this-black-friday-mag-321up-deal-the-perfect-gaming-upgrade-for-your-pc</link><guid isPermaLink="true">https://www.tomshardware.com/monitors/gaming-monitors/msis-magnificent-32-inch-4k-qd-oled-gaming-monitor-tumbles-to-just-usd569-save-usd130-at-b-and-h-photo-with-this-black-friday-mag-321up-deal-the-perfect-gaming-upgrade-for-your-pc</guid><pubDate>Sun, 22 Nov 2026 09:14:51 +0000</pubDate><description><![CDATA[<p>MSI&#39;s magnificent 32-inch 4K QD-OLED gaming monitor tumbles to just $569
-
-Black Friday is the best time to grab a new OLED gaming monitor
-
-MSI&#39;s magnificent 32-inch 4K QD-OLED gaming monitor tumbles to just $569 — save $130 at B&amp;H Photo with this Black Friday MAG 321UP deal, the perfect gaming upgrade for your PC
-
-Black Friday is the best time to grab a new OLED gaming monitor
-
-(Image credit: Future) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; analytics-label=&#34;util…</p><p><img src="https://cdn.mos.cms.futurecdn.net/7hki2krtRZm5yV8JJwiB4n-1920-80.jpg" alt="MSI&#39;s magnificent 32-inch 4K QD-OLED gaming monitor tumbles to just $569"></p>]]></description><source url="https://www.tomshardware.com/monitors/gaming-monitors/msis-magnificent-32-inch-4k-qd-oled-gaming-monitor-tumbles-to-just-usd569-save-usd130-at-b-and-h-photo-with-this-black-friday-mag-321up-deal-the-perfect-gaming-upgrade-for-your-pc">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/7hki2krtRZm5yV8JJwiB4n-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/7hki2krtRZm5yV8JJwiB4n-1920-80.jpg"/></item>
-<item><title>OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer</title><link>https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h</link><guid isPermaLink="true">https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h</guid><pubDate>Sun, 22 Nov 2026 09:05:40 +0000</pubDate><description><![CDATA[<p>OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer
-
-Entry-level gaming laptop gets 33% discount.
-
-OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer — Lenovo Legion 5i laptop drops to $1,349 with free games at B&amp;H
-
-Entry-level gaming laptop gets 33% discount.
-
-(Image credit: Lenovo) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; analytics-label=&#34;utility-bar-social…</p><p><img src="https://cdn.mos.cms.futurecdn.net/cTh3nz3Ucy6S4o2GLZ38Mb-1920-80.jpg" alt="OLED gaming laptop with RTX 5060 and Intel Core Ultra 7 CPU price crashes by $650 in Black Friday offer"></p>]]></description><source url="https://www.tomshardware.com/laptops/gaming-laptops/oled-gaming-laptop-with-rtx-5060-and-intel-core-ultra-7-cpu-price-crashes-by-usd650-in-black-friday-offer-lenovo-legion-5i-laptop-drops-to-usd1-349-with-free-games-at-b-and-h">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/cTh3nz3Ucy6S4o2GLZ38Mb-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/cTh3nz3Ucy6S4o2GLZ38Mb-1920-80.jpg"/></item>
-<item><title>Quick WIFI Adapter Through USB</title><link>https://hackaday.com/2026/11/22/quick-wifi-adapter-through-usb/</link><guid isPermaLink="true">https://hackaday.com/2026/11/22/quick-wifi-adapter-through-usb/</guid><pubDate>Sun, 22 Nov 2026 09:00:44 +0000</pubDate><description><![CDATA[<p>Quick WIFI Adapter Through USB
-
-There’s breaking news! Quick, check your computer and look it up! What? Your computer doesn’t have internet right now because its WiFi chip fried itself? Well, it’s a good thing that [Phil Schatzma…
-
-There’s breaking news! Quick, check your computer and look it up! What? Your computer doesn’t have internet right now because its WiFi chip fried itself? Well, it’s a good thing that [Phil Schatzmann] made a quick 4-line upload to make a makeshift internet adapter called TinyWifiDongle !
-
-TinyWifiDongle is literally 4 lines of C++ (though the inclusions are doing some heavy lifting). The simple Arduino based project is not meant to browse through your streaming services at 4K, but can provide simple browsing capabilities by plugging into a USB port. The codebase…</p><p><img src="https://hackaday.com/wp-content/uploads/2026/11/esp32_e51860.jpg" alt="Quick WIFI Adapter Through USB"></p>]]></description><source url="https://hackaday.com/2026/11/22/quick-wifi-adapter-through-usb/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/11/esp32_e51860.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/11/esp32_e51860.jpg"/></item>
-<item><title>A Replacement PCB for the Echo Dot</title><link>https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/</link><guid isPermaLink="true">https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/</guid><pubDate>Sun, 22 Nov 2026 09:00:03 +0000</pubDate><description><![CDATA[<p>A Replacement PCB for the Echo Dot
-
-The Amazon Echo and other voice-controlled home assistants provide so much promise of a Jetsons style future of machines at your service. They would be a must-have accessory, were it not that they …
-
-The Amazon Echo and other voice-controlled home assistants provide so much promise of a Jetsons style future of machines at your service. They would be a must-have accessory, were it not that they rely on the data centres of a large corporation that does not necessarily have your best interests at heart. But what if you like the Echo, but not the cloud? If you’re [ale1800], you take a 3rd generation Echo Dot, gut it, and put your own PCB inside to offer a local service .
-
-The device keeps the Dot interface and microphone array, and connects to a Home Assista…</p><p><img src="https://hackaday.com/wp-content/uploads/2026/11/dot-local-featured.jpg" alt="A Replacement PCB for the Echo Dot"></p>]]></description><source url="https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/11/dot-local-featured.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/11/dot-local-featured.jpg"/></item>
-<item><title>Alienware Aurora PC with RTX 5070, 32GB of RAM drops to $1,899 in Amazon Black Friday offer</title><link>https://www.tomshardware.com/desktops/gaming-pcs/alienware-aurora-pc-with-rtx-5070-32gb-of-ram-drops-to-usd1-899-in-amazon-black-friday-offer-core-ultra-7-equipped-pc-is-one-of-the-best-value-prebuilt-deals-weve-seen-so-far</link><guid isPermaLink="true">https://www.tomshardware.com/desktops/gaming-pcs/alienware-aurora-pc-with-rtx-5070-32gb-of-ram-drops-to-usd1-899-in-amazon-black-friday-offer-core-ultra-7-equipped-pc-is-one-of-the-best-value-prebuilt-deals-weve-seen-so-far</guid><pubDate>Sun, 22 Nov 2026 08:08:15 +0000</pubDate><description><![CDATA[<p>Alienware Aurora PC with RTX 5070, 32GB of RAM drops to $1,899 in Amazon Black Friday offer
-
-A superb 1440p prebuilt gaming PC with RTX 5070 and 32GB of DDR5 memory
-
-Alienware Aurora PC with RTX 5070, 32GB of RAM drops to $1,899 in Amazon Black Friday offer — Core Ultra 7 equipped PC is one of the best value prebuilt deals we’ve seen so far
-
-A superb 1440p prebuilt gaming PC with RTX 5070 and 32GB of DDR5 memory
-
-(Image credit: Future) {alert(&#39;Link copied&#39;)}).catch(err =&gt; {console.error(&#39;Failed to copy: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case&#34; aria-label=&#34;Copy link&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;a…</p><p><img src="https://cdn.mos.cms.futurecdn.net/ufYQsPFUJ5uDE2gai7nKYk-1920-80.jpg" alt="Alienware Aurora PC with RTX 5070, 32GB of RAM drops to $1,899 in Amazon Black Friday offer"></p>]]></description><source url="https://www.tomshardware.com/desktops/gaming-pcs/alienware-aurora-pc-with-rtx-5070-32gb-of-ram-drops-to-usd1-899-in-amazon-black-friday-offer-core-ultra-7-equipped-pc-is-one-of-the-best-value-prebuilt-deals-weve-seen-so-far">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/ufYQsPFUJ5uDE2gai7nKYk-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/ufYQsPFUJ5uDE2gai7nKYk-1920-80.jpg"/></item>
-<item><title>A versatile 14-in-1 dock with one notable compromise: Baseus Spacemate RD1 Plus review</title><link>https://www.notebookcheck.net/A-versatile-14-in-1-dock-with-one-notable-compromise-Baseus-Spacemate-RD1-Plus-review.1456714.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/A-versatile-14-in-1-dock-with-one-notable-compromise-Baseus-Spacemate-RD1-Plus-review.1456714.0.html</guid><pubDate>Sun, 22 Nov 2026 07:50:00 +0000</pubDate><description><![CDATA[<p>A versatile 14-in-1 dock with one notable compromise: Baseus Spacemate RD1 Plus review
-
-The Baseus Spacemate RD1 Plus is a proper step-up from the non-Plus model, and while it&#39;s not as feature-rich as the Pro docking station, its price point makes it a good pick for those who want to declutter their workspace while having access to some fast ports. There&#39;s one big caveat, though.
-
-Verdict – this mid-range dock does a lot right but falls short in some aspects
-
-The Baseus Spacemate RD1 Plus is a solid 14-in-1 dock with enough data ports and three power output ports. It has what it takes to declutter most productivity-focused workspaces, and the 100W host charging option should be good enough for most setups.
-
-However, the lack of USB-C ports with DP Alt Mode is a major catch for me, as my QH…</p><p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Baseus-SpaceMate-RD1-Plus-docking-station-review.jpg" alt="A versatile 14-in-1 dock with one notable compromise: Baseus Spacemate RD1 Plus review"></p>]]></description><source url="https://www.notebookcheck.net/A-versatile-14-in-1-dock-with-one-notable-compromise-Baseus-Spacemate-RD1-Plus-review.1456714.0.html">Notebookcheck</source><media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Baseus-SpaceMate-RD1-Plus-docking-station-review.jpg" medium="image"/><media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Baseus-SpaceMate-RD1-Plus-docking-station-review.jpg"/></item>
-<item><title>Which Water Filter Is Right for You? Waterdrop Filter&#39;s Black Friday Picks for Different Needs</title><link>https://www.techpowerup.com/354429/which-water-filter-is-right-for-you-waterdrop-filters-black-friday-picks-for-different-needs</link><guid isPermaLink="true">https://www.techpowerup.com/354429/which-water-filter-is-right-for-you-waterdrop-filters-black-friday-picks-for-different-needs</guid><pubDate>Sun, 22 Nov 2026 06:03:45 +0000</pubDate><description><![CDATA[<p>Which Water Filter Is Right for You? Waterdrop Filter&#39;s Black Friday Picks for Different Needs
-
-Clean, great-tasting water is part of everyday life, from the first glass in the morning to coffee, tea, and meals shared with family. A water filtration system that fits your home can make those daily moments more enjoyable.
-
-Waterdrop Filter offers under-sink and countertop solutions for...
-
-Which Water Filter Is Right for You? Waterdrop Filter&#39;s Black Friday Picks for Different Needs
-
-Waterdrop X12 Reverse Osmosis System: High-Capacity Filtration for Busy Family Kitchens
-
-Waterdrop G3P800 Tankless Reverse Osmosis Water Filter System: Filtration for Everyday Family Use
-
-Waterdrop M6CG Hot &amp; Cold Reverse Osmosis System: Mineralized Water Without Installation
-
-Waterdrop CT01 Countertop Water F…</p><p><img src="https://www.techpowerup.com/img/R0nRKD5OZ2cSOQ4l.jpg" alt="Which Water Filter Is Right for You? Waterdrop Filter&#39;s Black Friday Picks for Different Needs"></p>]]></description><source url="https://www.techpowerup.com/354429/which-water-filter-is-right-for-you-waterdrop-filters-black-friday-picks-for-different-needs">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/R0nRKD5OZ2cSOQ4l.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/R0nRKD5OZ2cSOQ4l.jpg"/></item>
-<item><title>Building a Robotic Hand on a Budget</title><link>https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/</link><guid isPermaLink="true">https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/</guid><pubDate>Sun, 22 Nov 2026 06:00:20 +0000</pubDate><description><![CDATA[<p>Building a Robotic Hand on a Budget
-
-For all the recent advances in robot control enabled by machine learning, there are still a few problems which remain stubbornly difficult: locomotion, for example, or whole-body balance for humano…
-
-For all the recent advances in robot control enabled by machine learning, there are still a few problems which remain stubbornly difficult: locomotion, for example, or whole-body balance for humanoids. Dexterity, in particular, has emerged as a particularly hard problem, requiring both software and hardware sophistication; hardware capable of useful fine motor movement is often quite expensive. [Mahdi]’s been working on that problem, though, with an eighteen-degree-of-freedom robot hand that costs less than $300 in parts.
-
-Although the hand is the main poin…</p><p><img src="https://hackaday.com/wp-content/uploads/2026/11/robot_hand.png" alt="Building a Robotic Hand on a Budget"></p>]]></description><source url="https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/11/robot_hand.png" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/11/robot_hand.png"/></item>
 </channel></rss>
