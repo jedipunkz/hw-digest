@@ -1,6 +1,141 @@
 {
   "akiba": [
     {
+      "Title": "わずか5週間で交代。新高速AI「Gemini Helium」発表",
+      "Link": "https://smhn.info/202612-google-gemini-helium-fast-model",
+      "Published": "2026-12-19T00:36:06Z",
+      "Source": "すまほん!!",
+      "Category": "生成AI",
+      "Summary": "わずか5週間で交代。新高速AI「Gemini Helium」発表\n\nGoogleは12月18日（米国時間）、速さと効率を重視した新しいAIモデル「Gemini Helium」を発表しました。11月12日（米国時間）に登場したばかりの「Gemini 4 Hydrogen」を早くも置き換える後継モデルです。New model just dropped...\n\nわずか5週間で交代。新高速AI「Gemini Helium」発表\n\nGoogleは12月18日（米国時間）、速さと効率を重視した新しいAIモデル「Gemini Helium」を発表しました。11月12日（米国時間）に 登場 したばかりの 「Gemini 4 Hydrogen」を早くも置き換える後継モデル です。\n\nNew model just dropped…He He He 🤓 Meet Gemini Helium, built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. At its default thinking setting, it matches Gemini Hydrogen’s top intelligence score while using over 40% fewer output\n\n— Google for Developers (@googledevs) December 18, 2026\n\nわずか5週間ほどでの世代交代で、AIの世界はもう追いかけるだけで息が切れそうになります。\n\n今回のHeliumは世界で順次提供されており、日本語のGeminiアプリヘルプもすでにHeliumへ更新済みです。\n\n無料ユーザーでも、チャットでモデルの自動選択がHeliumを適していると判断すれば利用できます。さらに日本でも11月17日から無料で使える「 Gemini Task 機能 」では、 プランなしでもHeliumが動く 仕様です。普段使っているGemin…",
+      "ImageURL": "https://smhn.info/wp-content/uploads/2026/12/gemini-helium-cover.webp"
+    },
+    {
+      "Title": "「第8世代iPad」が15,800円！Wi-Fiモデルの中古Cランク品の期間限定セール",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166240.html",
+      "Published": "2026-12-19T00:30:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "「第8世代iPad」が15,800円！Wi-Fiモデルの中古Cランク品の期間限定セール\n\nApple製10.2インチタブレット「（第8世代）iPad 2020 Wi-Fi（MYLA2J/A）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。\n\n「第8世代iPad」が15,800円！Wi-Fiモデルの中古Cランク品の期間限定セール\n\nApple製10.2インチタブレット「（第8世代）iPad 2020 Wi-Fi（MYLA2J/A）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。\n\n今回入荷したのは「経年劣化に該当しない傷、汚れなどのある」Cランク中古品で、ストレージ容量は32GB。店頭価格は15,800円。保証期間は3か月となっています。\n\n主な仕様は、解像度が2,160×1,620ピクセル、搭載チップはA12 Bionicチップ、対応OSはiPadOS 26まで。Lightningコネクタ採用モデルで、Apple Pencil（第1世代）にも対応しています。",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/240/a1.jpg"
+    },
+    {
+      "Title": "macOSの「システム」キーチェーンの合鍵を抜き取れる。重大脆弱性が発覚、直ちにアプデを",
+      "Link": "https://smhn.info/202612-macos-system-keychain-master-key-flaw-fixed",
+      "Published": "2026-12-19T00:29:58Z",
+      "Source": "すまほん!!",
+      "Category": "脆弱性",
+      "Summary": "macOSの「システム」キーチェーンの合鍵を抜き取れる。重大脆弱性が発覚、直ちにアプデを\n\nセキュリティ研究者のNicolas Seriot氏は、macOSの「システム」キーチェーンの合鍵を、どのアプリからでも抜き取れた脆弱性の詳細を自身のサイトで公開しました。キーチェーンはMacのパスワード保管庫で、そのうちMac全体で使う側にあたります。同氏によると、影響を受けたの...\n\nmacOSの「システム」キーチェーンの合鍵を抜き取れる。重大脆弱性が発覚、直ちにアプデを\n\nセキュリティ研究者のNicolas Seriot氏は、macOSの「システム」キーチェーンの合鍵を、 どのアプリからでも抜き取れた脆弱性 の詳細を自身のサイトで公開しました。キーチェーンはMacのパスワード保管庫で、そのうちMac全体で使う側にあたります。\n\n同氏によると、影響を受けたのはmacOS 15.7.4からmacOS 27.3 beta 2までで、12月14日（米国時間）配信のmacOS 27.3で修正されています。\n\n普段Macを使っていると、アプリが大事な情報に触ろうとすると「許可しますか？」と確認画面が出ることがありますよね。ところが今回の不具合では、 確認画面が出ない そうです。管理者権限のない普通のプログラムでも、できることを制限された「サンドボックス」のアプリからでも、素通りで合鍵を手にできたのです。\n\nその原因は、合鍵を取り出す処理が、呼び出し側の資格情報を受け取っているのに、 中身をまったく確かめていなかった のです。さらに「システム」キーチェーンかどうかの判定も、呼び出し側が名乗った保存場所の文字列だけで行い、そのまま自動で鍵を開けていました。\n\n玄関で身分証を受け取ったのに見もせず、「システムです」という自己申告だけで合鍵を手渡すようなものです。\n\n念のため補足すると、遠隔から勝手に盗まれるわけではなく、悪意あるアプリをMac上で動かしてしまった場合が前提です。とはいえ、ひとたび合鍵を抜かれれば、システムキーチェーンのファイルを、キーチェーンを管理する仕組み（security…",
+      "ImageURL": "https://smhn.info/wp-content/uploads/2026/12/macos-27-cover.webp"
+    },
+    {
+      "Title": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール",
+      "Link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166282.html",
+      "Published": "2026-12-19T00:14:46Z",
+      "Source": "PC Watch",
+      "Category": "",
+      "Summary": "【本日みつけたお買い得品】1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール\n\nAmazonにおいて、Philipsの電動シェーバー「9000シリーズ S9696/31」が、直近価格から1万3,500円引きとなる2万2,800円で購入できる。\n\n1万3,500円引き！Philipsの72枚刃シェーバーがAmazonでセール\n\nAmazonにおいて、Philipsの電動シェーバー「9000シリーズ S9696/31」が、直近価格から1万3,500円引きとなる2万2,800円で購入できる。\n\n9000シリーズ S9696/31は、360-Dフレックスヘッドを搭載し、顔の輪郭の凹凸に密着して剃り残しを低減する回転刃の電動シェーバー。髭の濃さに応じて自動でパワーを調整する「SkinIQ」テクノロジーを採用し、毎分15万回カットする72枚刃で効率的に髭を取り込んで深剃りする。ヘッドにはマイクロビーズコーティングが施され、肌への負担を低減するとしている。バッテリ駆動時間は約50分。\n\nPhilipsの電動シェーバー「5000Xシリーズ X5007/05」は、直近価格から7,510円引きの8,990円で購入できる。\n\n5000Xシリーズ X5007/05は、360-Dフレックスヘッドを搭載する回転刃の電動シェーバー。IPX7の防水仕様で、お風呂場での使用や、水ですすいでの本体丸洗いにも対応する。外刃には刺激性が少なく、肌荒れを起こしにくいとする低アレルギー性サージカルステンレス刃を採用している。\n\nブラウンの電動シェーバー「シリーズ5 53-A12000s」は、直近価格から6,820円引きの9,900円で購入できる。\n\nシリーズ5 53-A12000sは、独立して浮き沈みする3連密着ブレードを搭載する電動シェーバー。ヘッドを外さずに洗浄できるクイック洗浄システムを採用し、手軽にお手入れができるとしている。防水設計で、お風呂場での使用にも対応する。",
+      "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2166/282/01.jpg"
+    },
+    {
+      "Title": "【本日みつけたお買い得品】Jackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス",
+      "Link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166250.html",
+      "Published": "2026-12-19T00:05:25Z",
+      "Source": "PC Watch",
+      "Category": "",
+      "Summary": "【本日みつけたお買い得品】Jackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス\n\nAmazonにて、Jackeryのポータブル電源がセール中となっており、「ポータブル電源 1000 New V2」が 直近価格から5万316円引きの6万9,484円 で購入できる。\n\nJackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス\n\nAmazonにて、Jackeryのポータブル電源がセール中となっており、「ポータブル電源 1000 New V2」が 直近価格から5万316円引きの6万9,484円 で購入できる。\n\nポータブル電源 1000 New V2は、容量1,024Whのポータブル電源。バッテリには高耐久リン酸鉄リチウムイオン電池を採用し、4,000回の充放電サイクル後も70%のバッテリ容量を維持可能とする。切り替え時間10ms以下のUPS機能を搭載し、常時接続可能なパススルー機能と併用することで非常用電源として使用できる。\n\n出力ポートは、コンセント3基(100V/15A、合計1,500W、最大3,000W)、USB Type-C 2基(最大100W、最大30W)、USB Type-A(最大18W)、シガーソケット(12V/10A)の計7基を備える。\n\nまた、ソーラーパネル「SolarSaga 100」とのセットである「Solar Generator 1000 New 100W」は、 直近価格から6万4,933円引きの8万9,667円 で購入できる。SolarSaga 100の最大出力は100Wで、IP68準拠の防塵防水に対応する。\n\nポータブル電源 1000 New V2 ソーラーパネルセット\n\n「ポータブル電源 1500 New」は、 直近価格から4万9,434円引きの10万366円 で購入できる。容量は1,536Whで、出力ポートはコンセント3基(100V/20A、合計2,000W、最大4,000W)、USB Type-C 2基(最大100W、最大30W)、USB Type-A(最大18W)、シガーソケット(12V/10…",
+      "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2166/250/01.jpg"
+    },
+    {
+      "Title": "【プロダクトレビュー・ショーケース】ASRock×OZgaming×ソフマップのゲーミングPCが登場、Ryzen 7 9800X3D/ Radeon RX 9070 XT搭載モデルをテストASRock SPIRITS認証の美しく高性能な1台 text by 坂本はじめ",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2165847.html",
+      "Published": "2026-12-19T00:00:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "【プロダクトレビュー・ショーケース】ASRock×OZgaming×ソフマップのゲーミングPCが登場、Ryzen 7 9800X3D/ Radeon RX 9070 XT搭載モデルをテストASRock SPIRITS認証の美しく高性能な1台 text by 坂本はじめ\n\n「ASRock SPIRITS」認証を取得したOZgamingブランドのゲーミングPCが登場した。ラインアップは、Socket AM4プラットフォームの「ASRock Proモデル」が2種、Socket AM5プラットフォームの「ASRock Steel Legendモデル」が1種。ソフマップ専売モデルで、ソフマップの対象店舗およびソフマップ・ドットコムで販売中だ。\n\nASRock×OZgaming×ソフマップのゲーミングPCが登場、Ryzen 7 9800X3D/ Radeon RX 9070 XT搭載モデルをテスト\n\nASRock SPIRITS認証の美しく高性能な1台 text by 坂本はじめ\n\n「ASRock SPIRITS」認証を取得したOZgamingブランドのゲーミングPCが登場した。ラインアップは、Socket AM4プラットフォームの「ASRock Proモデル」が2種、Socket AM5プラットフォームの「ASRock Steel Legendモデル」が1種。ソフマップ専売モデルで、ソフマップの対象店舗およびソフマップ・ドットコムで販売中だ。\n\n本記事では、3機種の中からASRock Steel Legendモデルの「40D-ST-98X3D-9070X16」を用いて、ソフマップのASRockマスターとOZgamingの協業によって完成したASRock SPIRITS認証ゲーミングPCの実力を紹介しよう。\n\nソフマップとOZgamingによるASRock SPIRITS認証ゲーミング…",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/847/a01.jpg"
+    },
+    {
+      "Title": "macOS 27.3、必ずアップデートせよ。Macのパスワード保管庫の親鍵が確認なしで抜ける穴を修正",
+      "Link": "https://gori.me/macosx/macosx-news/174010",
+      "Published": "2026-12-18T23:20:42Z",
+      "Source": "gori.me",
+      "Category": "セキュリティ",
+      "Summary": "macOS 27.3、必ずアップデートせよ。Macのパスワード保管庫の親鍵が確認なしで抜ける穴を修正\n\nmacOS 27.3で、システムキーチェーンの親鍵が確認画面なしで取り出せる穴が修正された。研究者のNicolas Seriot氏が公開し、管理者権限のないアプリやサンドボックス内でも成功した。Wi-FiやVPNのパスワードなどが解読できた。更新は「システム設定」の「ソフトウェアアップデート」から。古いMacにも触れる。\n\nmacOS 27.3、必ずアップデートせよ。Macのパスワード保管庫の親鍵が確認なしで抜ける穴を修正\n\nWi-FiやVPNのパスワードも解読できた。確認画面は出ず、更新で対策できる\n\n通知を受け取る ゴリミーをGoogleの お気に入りに追加 この記事で話していること\n\nmacOS 27.3で、システムキーチェーンの親鍵が確認画面なしで取り出せる穴が修正された\n\n管理者権限のないアプリやサンドボックス内でも成功し、Wi-FiやVPNのパスワードなどを解読できた\n\n報告は2026年8月6日、修正は12月14日。対策はmacOSの更新だ\n\n管理者でもない普通のアプリが、確認画面を一度も出さずに、Macのパスワード保管庫の「鍵」を持ち出せた。macOSの内部にあったこの穴は、 macOS Golden Gate 27 .3で塞がれている。\n\n見つけたのはセキュリティ研究者のNicolas Seriot氏で、 自身のサイトで技術的な詳細を公開した 。対象はmacOS 15.7.4から27.3ベータ2までで、 27.3の正式配信 で直っている。\n\n抜かれるのは、Mac全体で使うシステムキーチェーンの鍵だ。Safariのパスワードなど、個人のキーチェーンとは別の保管庫の話になる。対策は、macOSを更新することだ。\n\nGoogleのお気に入りにゴリミーを追加 検索…",
+      "ImageURL": "https://gori.me/uploads/2026/12/1797635716565-rc-xyz-nft-gallery-o90yRQoXAM-unsplash.jpg"
+    },
+    {
+      "Title": "インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2165816.html",
+      "Published": "2026-12-18T23:05:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円\n\nスマートフォンと連携する手のひらサイズの感熱式ラベルプリンタがHIDISCから登場した。\n\nインク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円\n\nスマートフォンと連携する手のひらサイズの感熱式ラベルプリンタがHIDISCから登場した。\n\nカラーはホワイト（HD-LBLPW）とブラック（HD-LBLPBK）の2色で、店頭価格は3,400円。\n\nキッチンや収納スペースの整理用ラベル、ネームシール向けの感熱式ラベルプリンタ\n\n本製品はインク不要で自分だけのラベルを印刷できる感熱式のラベルプリンタ。Bluetooth 5.0対応で、スマートフォンの専用アプリ「AiYin」を利用してラベルを印刷することができる。\n\nキッチンや収納スペースの整理用ラベル、ネームシールとして重宝しそうだ。\n\n標準でホワイトのラベルロールを内蔵しており、ブルー、ピンクのロールが付属する。また、ラベルロールは複数用意されており、別途追加で購入することも可能。\n\n別売りラベルのラインナップは「連続用紙ホワイト×2（HD-LBLPLR2W）」「ギャップ用紙ホワイト×2（HD-LBLPLRCUT2W）」「連続用紙ホワイト＋ブルー＋ピンク（HD-LBLPLRWBP）」「連続用紙ホワイト＋シルバー（HD-LBLPLRWSV）」で、 あきばお～八號店 には連続用紙ホワイト×2とギャップ用紙ホワイト×2が入荷している（価格は各440円）。\n\n最大印刷幅は12mmで、内蔵バッテリーの連続待機時間は約24時間、充電時間は約2.5時間。充電ポートはUSB Type-C。",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/816/s1.jpg"
+    },
+    {
+      "Title": "迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166241.html",
+      "Published": "2026-12-18T23:05:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載\n\nRaspberry Pi Pico 2相当のマイコンを搭載したFC/FC互換機用カートリッジ「FC-PICO TYPE ZERO」に、3Dシューティングゲーム「Harahedron（ハラヘドロン）」収録モデル（ソフト音源対応版）が登場。家電のケンちゃんで販売が始まっている。\n\n迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載\n\nRaspberry Pi Pico 2相当のマイコンを搭載したFC/FC互換機用カートリッジ「FC-PICO TYPE ZERO」に、3Dシューティングゲーム「Harahedron（ハラヘドロン）」収録モデル（ソフト音源対応版）が登場。 家電のケンちゃん で販売が始まっている。\n\nIMPACT SOFTの同人カートリッジで、店頭価格は9,900円。\n\n本製品は、内部にRaspberry Pi Pico 2相当のマイコンを搭載したファミリーコンピュータ/FC互換機用カートリッジ。\n\n搭載マイコンで画面を作成して出力することで、「FC本体の性能限界をはるかに超えた画面表現が可能」（IMPACT SOFT）という点は、2025年12月に登場した従来カートリッジと同じだが、今回は新たにRaspberry Pi Pico 2相当のCPUでMP3再生やソフト音源を利用することができる。\n\nこのほか、今回のカートリッジには初期内蔵ソフトとして、リアルタイムレンダリング描画で60FPSの3D表示を行うシューティングゲーム「Harahedron（ハラヘドロン）」が収録されている点も特徴。搭載マイコンにより、従来のファミコンゲームを超える迫力ある映像を実現している。\n\n内蔵ソフトはPCとカートリッジをUSB Type-Cケーブルで接続すれば更新・変更が可能。本カートリッジ向けのゲーム開発環境も公開されており、自作したゲームは有償・無料を問わず自由に公開・配布できると…",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/241/s1.jpg"
+    },
+    {
+      "Title": "AirPods Pro 4／UltraはカメラとH3搭載へ〜イメージ動画公開",
+      "Link": "https://iphone-mania.jp/airpods-610494/",
+      "Published": "2026-12-18T22:50:03Z",
+      "Source": "iPhone Mania",
+      "Category": "動画",
+      "Summary": "AirPods Pro 4／UltraはカメラとH3搭載へ〜イメージ動画公開\n\nAppleが2027年下半期（7月〜12月）に発表すると噂されるAirPods Pro 4（仮称）について、リーカーのジョン・プロッサー氏が自身のYouTubeチャンネル「fpt.」でイメージ動画を公開しました。\n\nAirPods Pro 4／UltraはカメラとH3搭載へ〜イメージ動画公開\n\nAppleが2027年下半期（7月〜12月）に発表すると噂される AirPods Pro 4 （仮称）について、リーカーのジョン・プロッサー氏が自身のYouTubeチャンネル「fpt.」でイメージ動画を公開しました。\n\n動画では、 カメラの搭載位置や使い方 、次世代 H3チップによる進化 が紹介されています。 カメラ搭載モデルには「AirPods Ultra」の名称が用いられる との予想も示されています。\n\nカメラ搭載AirPodsについては当初、AirPods Pro 3をベースにした派生モデル（開発コード：B790）が2026年中に発売されると噂されていました。しかし、ソフトウェアの開発やサプライチェーン上の問題から、発売計画が見送られたと報じられています。\n\n2026年12月には、 iOS27.3のリリースキャンディデート（RC）から未発表AirPodsの識別子「Device1,8235」が発見 されており、Appleが新型AirPodsへの対応準備を継続していることがうかがえます。\n\nこれまでのリーク情報では、AirPods Pro 4の赤外線カメラは、下向きに伸びるステム（軸）部分に搭載されると伝えられていました。プロッサー氏が公開したイメージ動画では、ステムではなくイヤーバッド本体の上部にカメラが配置されています。\n\n内部の部品配置にもよりますが、細いステム部分よりも容積の大きいイヤーバッド本…",
+      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/AirPods-Pro-4-fpt_1.jpg"
+    },
+    {
+      "Title": "(お買い得中古品情報) 第11世代Core i7＆メモリ16GB「Surface Laptop 4」が57,800円",
+      "Link": "https://www.gdm.or.jp/crew/2026/1219/665886",
+      "Published": "2026-12-18T22:39:57Z",
+      "Source": "エルミタージュ秋葉原",
+      "Category": "",
+      "Summary": "",
+      "ImageURL": ""
+    },
+    {
+      "Title": "Google Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か",
+      "Link": "https://iphone-mania.jp/android-610489/",
+      "Published": "2026-12-18T22:00:00Z",
+      "Source": "iPhone Mania",
+      "Category": "リーク",
+      "Summary": "Google Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か\n\nGoogleが2027年春に発売すると噂のミドルレンジスマートフォン「Google Pixel 11a」の製品紹介資料とみられる画像が、オーストラリアの家電量販店「JB Hi-Fi」の店頭で撮影され、Redditに投稿されました。搭載チップやディスプレイ、バッテリー駆動時間、本体カラーなどが確認できます。\n\nGoogle Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か\n\nGoogleが2027年春に発売すると噂のミドルレンジスマートフォン「 Google Pixel 11a 」の製品紹介資料とみられる画像が、オーストラリアの家電量販店「JB Hi-Fi」の店頭で撮影され、Redditに投稿されました。搭載チップやディスプレイ、バッテリー駆動時間、本体カラーなどが確認できます。\n\nJB Hi-Fiの店頭に設置された製品紹介用のタブレットに表示されていた、 Google Pixel 11a の主な仕様は次の通りです。\n\n搭載チップ：Google Tensor G6（処理速度が従来比60%向上）\n\n投稿者が店舗の販売員に確認したところ、販売員はGoogle Pixel 11aの存在を把握しておらず、在庫もなかったとのことです。\n\n今回の情報で特に注目されるのは、搭載チップの刷新です。Google Pixel 9aとGoogle Pixel 10aの2世代にわたってTensor G4が採用されていましたが、 Google Pixel 11aではTensor G5を飛ばして最新世代のTensor G6へ移行 する模様です。\n\nGoogle Pixel 9aおよびGoogle Pixel 10aの仕様と比較すると、次のようになります。\n\nGoogle Pixel 11aのディスプレイの最大輝度は、Google Pixel 10aと比べて10%、Google Pixel 9aと比べると約22.2%向上する計算です。バッテリー駆動時間についても、従来の30時間以上から36時間以上へと延長…",
+      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Google-Pixel-11a-1219_2.jpg"
+    },
+    {
+      "Title": "デュアルファンを搭載したZOTACのGeForce RTX 4070が104,980円、パソコン工房で中古Bランク品が販売中",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166182.html",
+      "Published": "2026-12-18T22:00:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "デュアルファンを搭載したZOTACのGeForce RTX 4070が104,980円、パソコン工房で中古Bランク品が販売中\n\nデュアルファンクーラーを搭載した「ZOTAC GeForce RTX 4070 12GB（ZT-D40700M-10B）」の中古品が、パソコン工房の通販サイトで販売中。\n\nデュアルファンを搭載したZOTACのGeForce RTX 4070が104,980円、パソコン工房で中古Bランク品が販売中\n\nデュアルファンクーラーを搭載した「ZOTAC GeForce RTX 4070 12GB（ZT-D40700M-10B）」の中古品が、 パソコン工房の通販サイト で販売中。\n\n販売されているのは「少し傷があるが、動作・機能には支障のない状態」というBランク中古品で、価格は104,980円。保証期間は1か月となっています。\n\n主な仕様は、映像端子がHDMI×1、DisplayPort×3。補助電源が8ピンとなっています。興味がある方はチェックしてみてください。",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/182/a1.jpg"
+    },
+    {
+      "Title": "レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機",
+      "Link": "https://pc.watch.impress.co.jp/docs/news/2166090.html",
+      "Published": "2026-12-18T21:11:00Z",
+      "Source": "PC Watch",
+      "Category": "",
+      "Summary": "レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機\n\n天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。なお、発売は2027年1月6日の予定。直販価格は6万9,800円。\n\nレトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機\n\n天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。なお、発売は2027年1月6日の予定。直販価格は6万9,800円。\n\nPOCKET MICRO 2 国内正規版は、SoCにSnapdragon 865クラスのカスタムプロセッサを搭載した小型ゲーム機。レトロゲームに適したとする3:2比率の3.5型IPS液晶(960×640ドット)を採用する。OSにはAndroid 13を搭載する。\n\nAYANEO独自のソフトウェアとして、ゲームタイトル情報の整理やライブラリ形式での表示ができる「AYASpace」と、ホーム画面をカスタマイズできるランチャーなどがインストールされている。\n\n筐体は握りやすさと持ち運びやすさを両立した設計を採用。ジョイスティックを埋め込み式にすることでバッグやポケットへの出し入れをしやすくしたほか、十字キーやABXYボタンを大型化し、ショルダーボタンを押し分けやすい形状にしたとしている。\n\n主な仕様は、メモリが12GB LPDDR4X、ストレージが128GB、バッテリ容量が3,950mAh。インターフェイスはUSB 3.2 Gen 2 Type-C、microSDカードスロット、Wi-Fi 6、Bluetooth 5.1、3.5mmヘッドフォンジャックなどを備える。\n\n本体サイズは約162×67.8×18mm、本体重量は約248g、本体色はフロスティホワイト、スターダストパープル、ミッドナイトブラック。天空の国内1年保証とメーカーのグローバル保証が付属する。",
+      "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2166/090/01.jpg"
+    },
+    {
+      "Title": "明日から雪降る寒さ(\u0026gt;_",
+      "Link": "https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html",
+      "Published": "2026-12-18T21:03:00Z",
+      "Source": "PC Watch",
+      "Category": "",
+      "Summary": "明日から雪降る寒さ(\u0026gt;_\n\n12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……\n\n明日から雪降る寒さ(\u003e_\u003c)！デスク周りのあったかグッズ一挙紹介\n\n12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。一方で筆者の室内は今も気温が25℃前後。複数台のPCが日々頑張って働いてくれているため、暖房を使うことがほとんどないのが現状だ。ただ、極寒の日の深夜や朝などは手が冷えてしまい、キーボードが打てずに困ることも……\n\nこのようなときにエアコンを全開にして部屋全体を暖めるのも手だが、電気代のことを考えると、冷える場所だけをピンポイントで暖めるほうが効率がいいのもまた事実。\n\nそこで今回は、デスク周りで使えるあったかグッズを、飲み物、手、手首、足元、ひざの5つの部位に分けて、各2製品、計10製品を紹介したい。なお、価格は執筆時点の目安となるため、購入時は改めて販売ページで確認してほしい。\n\n冬のデスクあるあるとして、淹れたてのコーヒーやお茶が、仕事に集中している間にすっかり冷めてしまうということがある。こんなときにもマグウォーマーがあれば、飲み頃の温度をキープしたまま作業を続けられるのがありがたい。\n\nUSB端子を備えるPCが一般化し、USB給電が世間に認知されるようになって少し経った2003年頃からこの手のグッズは製品化されていたが、最新のマグウォーマーはどんなものがあるのだろう。\n\nCIOの「MugWarmer 2」は、専用マグ(満水時350mL)が付属するマグウォーマーで、40～70℃の範囲を1℃単位で保温で…",
+      "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2166/083/00.jpg"
+    },
+    {
       "Title": "ノートPCの電池劣化を抑える100W充電器、Ankerから登場",
       "Link": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
       "Published": "2026-12-18T21:01:00Z",
@@ -469,15 +604,6 @@
       "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/8089e50294910c6cb163e5cb54ad137b-2.webp"
     },
     {
-      "Title": "【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！",
-      "Link": "https://e-earphone.blog/?p=1564755",
-      "Published": "2026-12-18T02:00:00Z",
-      "Source": "e☆イヤホン",
-      "Category": "",
-      "Summary": "【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はMaestraudioからの新製品のご紹介です。 Maestraudio MAPro2000 Type-S 2026年12月26日発売！ 【The Same Craft […]\n\n【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！\n\n【The Same Craft, A New Stage】限定生産のバランス接続想定リチューニングモデル\n\n『MAPro2000 Type-S』は、独自開発の10mm磁性流体ダイナミックドライバーと5.8mmオーバートーン・ベリリウムアロイRSTの最新ハイブリッド構成を採用した「MAPro2000」をベースに、バランス接続での使用を主に想定したリチューニングを行った限定生産モデルです。比較的フラットなサウンドチューニングのMAPro2000 に対してMAPro2000 Type-Sはバランス接続時のL/Rのワイドレンジ化を最大限活用したステージングと実在感のある楽器音、ボーカルの定位感を感じられるリスニングモデルとして緻密に再調整を行いました。MAPro2000のコンセプトを守りつつ受け継いだ匠の技で、また異なる新たなステージの音楽体験を提供します。\n\nバランス出力に対応したUSB-Cケーブル「純銀コートnOmaDAC」\n\nMAPro2000 Type-S は、バランス接続でそのチューニングコンセプトをすぐに楽しんで頂くため、ケーブルには「純銀コートnOmaDAC（ノマダック）」を採用。nOmaDAC…",
-      "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/Maestraudio-MAPro2000-Type-S.webp"
-    },
-    {
       "Title": "【12/25(金)発売】HiByMusicより回路が見えるシースルーデザインDAC/AMP『FC6 II』登場",
       "Link": "https://e-earphone.blog/?p=1564823",
       "Published": "2026-12-18T02:00:00Z",
@@ -485,6 +611,15 @@
       "Category": "",
       "Summary": "【12/25(金)発売】HiByMusicより回路が見えるシースルーデザインDAC/AMP『FC6 II』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！今回はHiByMusic（ハイビーミュージック）から新製品のご紹介です。 FC6 II デュアルDAC「ES9039Q2M」とアルバムアートを楽しめる有機ELディスプレイを搭載 […]\n\n【12/25(金)発売】HiByMusicより回路が見えるシースルーデザインDAC/AMP『FC6 II』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はHiByMusic（ハイビーミュージック）から新製品のご紹介です。\n\nデュアルDAC「ES9039Q2M」とアルバムアートを楽しめる有機ELディスプレイを搭載したポータブルUSB DAC\n\nFC6 IIは、背面にシースルーウィンドウを採用。デュアルESS DACや独立したヘッドホンアンプ回路など、緻密に設計された基板上のコンポーネントを間近に見ることができます。 本体を裏返すと、サウンドを支える回路の細部が目に映ります。HiByの設計技術と精巧なものづくりを視覚でも楽しめる、所有する喜びを感じさせるデザインに仕上げました。\n\nFC6 IIは、ESS Technology社製の高性能DACチップ「ES9039Q2M」を2基搭載。 クリアで繊細なハイレゾサウンドを実現し、楽器の余韻やボーカルの細やかな抑揚まで鮮明に描き出します。 コンパクトな筐体に、音質と省電力性の両立を図ったオーディオ回路を搭載。 静かな夜にデスクでじっくりと音楽に耳を傾けるときも、外出先でもハイレゾ音源の豊かな表情を楽しめます。\n\nFC6 IIは、DACとヘッドホンアンプを独立した回路で構成。デュアルDACからのアナログ信号を、4基のオペアンプ「OPA1622」で増幅します。 高い駆動力が求められる高イン…",
       "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/943c57bcca7b4176426b0cfbe86e464c.webp"
+    },
+    {
+      "Title": "【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！",
+      "Link": "https://e-earphone.blog/?p=1564755",
+      "Published": "2026-12-18T02:00:00Z",
+      "Source": "e☆イヤホン",
+      "Category": "",
+      "Summary": "【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はMaestraudioからの新製品のご紹介です。 Maestraudio MAPro2000 Type-S 2026年12月26日発売！ 【The Same Craft […]\n\n【12/26発売】MaestraudioからMAPro2000をベースにnOmaDACを標準採用した限定生産モデルの有線イヤホン MAPro2000 Type-S が登場！\n\n【The Same Craft, A New Stage】限定生産のバランス接続想定リチューニングモデル\n\n『MAPro2000 Type-S』は、独自開発の10mm磁性流体ダイナミックドライバーと5.8mmオーバートーン・ベリリウムアロイRSTの最新ハイブリッド構成を採用した「MAPro2000」をベースに、バランス接続での使用を主に想定したリチューニングを行った限定生産モデルです。比較的フラットなサウンドチューニングのMAPro2000 に対してMAPro2000 Type-Sはバランス接続時のL/Rのワイドレンジ化を最大限活用したステージングと実在感のある楽器音、ボーカルの定位感を感じられるリスニングモデルとして緻密に再調整を行いました。MAPro2000のコンセプトを守りつつ受け継いだ匠の技で、また異なる新たなステージの音楽体験を提供します。\n\nバランス出力に対応したUSB-Cケーブル「純銀コートnOmaDAC」\n\nMAPro2000 Type-S は、バランス接続でそのチューニングコンセプトをすぐに楽しんで頂くため、ケーブルには「純銀コートnOmaDAC（ノマダック）」を採用。nOmaDAC…",
+      "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/Maestraudio-MAPro2000-Type-S.webp"
     },
     {
       "Title": "外付けSSD「最大60.1％値下げ」発表のバッファロー、確かに安くなってた",
@@ -550,15 +685,6 @@
       "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/06/25/Apple-iPhone-17-color-lineup-250909_big.large_2x.jpg"
     },
     {
-      "Title": "【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場",
-      "Link": "https://e-earphone.blog/?p=1564888",
-      "Published": "2026-12-18T01:00:00Z",
-      "Source": "e☆イヤホン",
-      "Category": "",
-      "Summary": "【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！今回はCambridge Audio (ケンブリッジオーディオ)から新製品のご紹介です。 CXN100 SE テレビも、ストリーミングも、Hi-Fiの音で。HDMI eARCを […]\n\n【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はCambridge Audio (ケンブリッジオーディオ)から新製品のご紹介です。\n\nテレビも、ストリーミングも、Hi-Fiの音で。HDMI eARCを新搭載したネットワークプレーヤー。\n\nCXN100 SEは、ハイレゾ再生と豊富なストリーミングサービスに対応したCambridge Audioのネットワークプレーヤーです。 新たにHDMI eARCを搭載し、テレビを直接接続してテレビの音声をそのままHi-Fiシステムで再生できます。DACにはESS ES9028Q2Mを採用し、UPnPおよびUSBオーディオ入力で最大32bit／768kHz、USBオーディオ入力ではDSD512のデコードに対応。Roon Ready、AirPlay 2、Chromecast built-in、Spotify Connect、TIDAL Connect、Qobuz等に対応し、主要なストリーミング環境を1台で網羅します。 バランスXLR／アンバランスRCAのアナログ出力を備えています。\n\nHDMI eARCを新搭載 テレビの音声をそのままHi-Fiシステムで\n\nCXN100からの最大の変更点として、HDMI eARC入力を新たに搭載。テレビとHDMIケーブル1本で接続でき、テレビの音声をそのままHi-Fiシステムで再生できます。\n\nESS ES9028…",
-      "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-16.webp"
-    },
-    {
       "Title": "【12/25(金)発売】FIIOよりポータブルでもデスクトップでも使えるDAC/AMP『BTR19』発売",
       "Link": "https://e-earphone.blog/?p=1564910",
       "Published": "2026-12-18T01:00:00Z",
@@ -566,6 +692,15 @@
       "Category": "",
       "Summary": "【12/25(金)発売】FIIOよりポータブルでもデスクトップでも使えるDAC/AMP『BTR19』発売\n\nこんにちは！e☆イヤホンのPRスタッフです！今回はFIIOから新製品のご紹介です。 BTR19 ポータブルとデスクトップの境界を超える。バランス1600mW、ES9027SPRO×2機搭載、LHDC V5対応Blueto […]\n\n【12/25(金)発売】FIIOよりポータブルでもデスクトップでも使えるDAC/AMP『BTR19』発売\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はFIIOから新製品のご紹介です。\n\nポータブルとデスクトップの境界を超える。 バランス1600mW、ES9027SPRO×2機搭載、LHDC V5対応Bluetooth DAC内蔵ヘッドホンアンプ\n\nBluetooth DAC内蔵ヘッドホンアンプの新しいかたち。 据え置き機に迫る駆動力を、持ち歩けるサイズに\n\n持ち歩けるサイズに、完全なデスクトップ機のオーディオアーキテクチャーを収めました。 デスクトップモード時にはバランス1600mWの出力を発揮し、据え置き機に迫る駆動力を手のひらサイズで実現します。 LHDC V5やaptX Lossless、LDACをはじめとした高音質Bluetoothコーデック、768kHz／32bitまで対応するUSB DAC、そしてデスクトップ機の体験を1台に融合。 背面マグネット設計、タッチディスプレイ搭載、画面の自動回転、3つの動作モードの切り替えにより、ポータブルとデスクトップ、ワイヤレスと有線の間を自由に行き来できます。\n\n2つの音声経路に、それぞれ専用のチップを。 BluetoothもUSB DACも妥協しない\n\nQualcommのフラッグシップBluetoothチップ「QCC5181」と、USBオーディオを担うデュアルコアDSP「SPV506…",
       "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-17.webp"
+    },
+    {
+      "Title": "【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場",
+      "Link": "https://e-earphone.blog/?p=1564888",
+      "Published": "2026-12-18T01:00:00Z",
+      "Source": "e☆イヤホン",
+      "Category": "",
+      "Summary": "【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！今回はCambridge Audio (ケンブリッジオーディオ)から新製品のご紹介です。 CXN100 SE テレビも、ストリーミングも、Hi-Fiの音で。HDMI eARCを […]\n\n【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場\n\nこんにちは！e☆イヤホンのPRスタッフです！ 今回はCambridge Audio (ケンブリッジオーディオ)から新製品のご紹介です。\n\nテレビも、ストリーミングも、Hi-Fiの音で。HDMI eARCを新搭載したネットワークプレーヤー。\n\nCXN100 SEは、ハイレゾ再生と豊富なストリーミングサービスに対応したCambridge Audioのネットワークプレーヤーです。 新たにHDMI eARCを搭載し、テレビを直接接続してテレビの音声をそのままHi-Fiシステムで再生できます。DACにはESS ES9028Q2Mを採用し、UPnPおよびUSBオーディオ入力で最大32bit／768kHz、USBオーディオ入力ではDSD512のデコードに対応。Roon Ready、AirPlay 2、Chromecast built-in、Spotify Connect、TIDAL Connect、Qobuz等に対応し、主要なストリーミング環境を1台で網羅します。 バランスXLR／アンバランスRCAのアナログ出力を備えています。\n\nHDMI eARCを新搭載 テレビの音声をそのままHi-Fiシステムで\n\nCXN100からの最大の変更点として、HDMI eARC入力を新たに搭載。テレビとHDMIケーブル1本で接続でき、テレビの音声をそのままHi-Fiシステムで再生できます。\n\nESS ES9028…",
+      "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-16.webp"
     },
     {
       "Title": "「正直、死んだ製品のよう」Apple店員も嘆くVision Pro、販売縮小へ。",
@@ -1918,15 +2053,6 @@
       "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2164/815/01.jpg"
     },
     {
-      "Title": "【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位",
-      "Link": "https://iphone-mania.jp/apple-610146/",
-      "Published": "2026-12-15T03:00:00Z",
-      "Source": "iPhone Mania",
-      "Category": "調査統計",
-      "Summary": "【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位\n\niPhone\n\n【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位\n\niPhone Maniaでは、2026年に発売されたApple製品のなかから、読者のみなさんが今年いちばん良かったと思う製品を選ぶ読者アンケートを実施しました。あわせて、今年発売の製品を買ったか、買ったものと満足度、来年いちばん楽しみなものも伺いました。12月8日から14日までの期間に、47人の方から回答をいただきました。\n\nアンケートは iMコミュニティで実施し、最初の設問で「買った」と答えた方にだけ、買ったものや満足度を尋ねる形式にしました。ご協力くださった皆様、ありがとうございます。\n\n「今年（2026年）発売のApple製品を、何か買いましたか？」という質問（回答47人）では、「買った」が85.1%、「買っていない」が14.9%でした。\n\n「買ったものは？」という質問（複数回答・回答28人）では、「iPhone Duo」が42.9%、「iPad Air・iPad mini」が39.3%、「iPhone18 Pro／Pro Max」が28.6%、「MacBook Air・MacBook Pro」が17.9%、「Apple Watch Series 12・Ultra 4」が17.9%でした。\n\nこのほか、「iMac・Mac mini・Mac Studio・Studio Display」が14.3%、「HomePod mini 2・Apple TV 4K・AirTag」が10.7%、「AirPods 5・AirPods Max 2」が7.1%、「iPhone17e」が3.6%、「MacBook Neo」が3.6%でした。\n\n「買ってよかったですか？（いちばん大きな買い物について）」という質問（回答40人）では、…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/survey_result_16th.png"
-    },
-    {
       "Title": "Core i5-8500Tや256GB SSDを搭載したDELLの小型PCが26,400円、Qualitの中古Cランク品セール",
       "Link": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2164285.html",
       "Published": "2026-12-15T03:00:00Z",
@@ -1934,6 +2060,15 @@
       "Category": "",
       "Summary": "Core i5-8500Tや256GB SSDを搭載したDELLの小型PCが26,400円、Qualitの中古Cランク品セール\n\nCore i5-8500T(6コア/6スレッド)を搭載したDELL製小型デスクトップPC「Optiplex 7070 2100Micro (Win11x64)」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で特価販売中。\n\nCore i5-8500Tや256GB SSDを搭載したDELLの小型PCが26,400円、Qualitの中古Cランク品セール\n\nCore i5-8500T(6コア/6スレッド)を搭載したDELL製小型デスクトップPC「Optiplex 7070 2100Micro (Win11x64)」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で特価販売中 。\n\n今回販売されているのは、「傷や使用感が見られる」(同店)というCランク中古品で、販売価格は26,400円。保証期間は12か月となっています。\n\n主な仕様は、メモリが8GB(空きスロットなし)、ストレージが256GB SSD、OSがWindows 11 Pro。インターフェイスには、DisplayPort×2やVGA、USB Type-Cなどを備えています。",
       "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/285/a1.jpg"
+    },
+    {
+      "Title": "【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位",
+      "Link": "https://iphone-mania.jp/apple-610146/",
+      "Published": "2026-12-15T03:00:00Z",
+      "Source": "iPhone Mania",
+      "Category": "調査統計",
+      "Summary": "【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位\n\niPhone\n\n【独自調査結果】2026年のベストApple製品は？ 読者が選んだ1位\n\niPhone Maniaでは、2026年に発売されたApple製品のなかから、読者のみなさんが今年いちばん良かったと思う製品を選ぶ読者アンケートを実施しました。あわせて、今年発売の製品を買ったか、買ったものと満足度、来年いちばん楽しみなものも伺いました。12月8日から14日までの期間に、47人の方から回答をいただきました。\n\nアンケートは iMコミュニティで実施し、最初の設問で「買った」と答えた方にだけ、買ったものや満足度を尋ねる形式にしました。ご協力くださった皆様、ありがとうございます。\n\n「今年（2026年）発売のApple製品を、何か買いましたか？」という質問（回答47人）では、「買った」が85.1%、「買っていない」が14.9%でした。\n\n「買ったものは？」という質問（複数回答・回答28人）では、「iPhone Duo」が42.9%、「iPad Air・iPad mini」が39.3%、「iPhone18 Pro／Pro Max」が28.6%、「MacBook Air・MacBook Pro」が17.9%、「Apple Watch Series 12・Ultra 4」が17.9%でした。\n\nこのほか、「iMac・Mac mini・Mac Studio・Studio Display」が14.3%、「HomePod mini 2・Apple TV 4K・AirTag」が10.7%、「AirPods 5・AirPods Max 2」が7.1%、「iPhone17e」が3.6%、「MacBook Neo」が3.6%でした。\n\n「買ってよかったですか？（いちばん大きな買い物について）」という質問（回答40人）では、…",
+      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/survey_result_16th.png"
     },
     {
       "Title": "【本日みつけたお買い得品】683円引きで1杯約16円！ドトールのインスタントコーヒー100杯分",
@@ -1981,15 +2116,6 @@
       "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/15/samsung_galaxy_S26_vs_iphone_17_1772080862655.jpg"
     },
     {
-      "Title": "最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164273.html",
-      "Published": "2026-12-15T02:00:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売\n\ne☆イヤホンの福袋「福耳袋」の抽選販売が、12月15日（火）11:00にスタート。\n\n最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売\n\ne☆イヤホンの福袋「福耳袋」の抽選販売が、12月15日（火）11:00にスタート。\n\n販売方法は、オンラインストアが15日（火）11:00～21日（月）11:00で応募受付、e☆イヤホン実店舗では15日（火）12:00～27日（日）20:00で抽選申し込みを受け付ける（仙台駅前店は「南高梅」「梅」を先着販売、そのほかは抽選販売）。\n\nオンラインストアの当選発表は25日（金）15:00以降で、商品発送は12月31日（木）から。\n\n店頭の当選者発表は12月30日（水）で、店頭の受け渡し期間は2027年1月1日（金）11:00～11日（月）営業終了（20:00）までとなっている（仙台駅前店のみ受け渡し期間は1月2日8:00～11日20:00）。\n\n最高価格100万円の「超福耳袋」など、多数の福袋がラインナップされている。\n\n\u003c全店統一袋\u003e ※オンラインストア、秋葉原店、大阪日本橋本店、名古屋大須店 ・松 50,000円 ・竹 30,000円 ・梅 11,180円\n\n\u003c仙台駅前店限定福耳袋\u003e ・南高梅 15,000円 ・梅 10,000円\n\n\u003c100万円!超福耳袋\u003e ・1,000,000円 ※オンラインストア限定 1袋\n\n\u003cスタッフ袋\u003e ・はまちゃんセレクト福耳袋 100,000円 ・ゆーでぃセレクト福耳袋 100,000円\n\n\u003c各店限定袋\u003e ・秋葉原店 けんさん店長福耳袋 100,000円 ・大阪日本橋本店 えだまる店長福耳袋 100,000円 ・名古屋大須店 シャジー店長福耳袋 100,000円 ・仙台駅前店 つじ店長福耳袋 1…",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/273/s1.jpg"
-    },
-    {
       "Title": "ThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得 [Sponsored]",
       "Link": "https://pc.watch.impress.co.jp/docs/topic/special/2164753.html",
       "Published": "2026-12-15T02:00:00Z",
@@ -1997,6 +2123,15 @@
       "Category": "",
       "Summary": "ThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得 [Sponsored]\n\nレノボ・ジャパンは公式ストアにおいて、「冬のボーナスセール」を開催中だ。期間は12月24日14時まで。ここでは、対象製品の中から関連製品を含む全9モデルを紹介する。中心となるのは「ThinkPad T14s Gen 7 AMD」と「ThinkPad X9 15 Gen 1 Aura Edition」、「Legion Pro 5i Gen 10」の3モデルだ。価格はいずれも税込・送料無料で、12月14日時点の表示価格となっている。\n\nThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得\n\nレノボ・ジャパンは公式ストアにおいて、「 冬のボーナスセール 」を開催中だ。期間は12月24日14時まで。ここでは、対象製品の中から関連製品を含む全9モデルを紹介する。中心となるのは「ThinkPad T14s Gen 7 AMD」と「ThinkPad X9 15 Gen 1 Aura Edition」、「Legion Pro 5i Gen 10」の3モデルだ。価格はいずれも税込・送料無料で、12月14日時点の表示価格となっている。\n\n43%オフで29万1,720円、約1.09kgの14型「ThinkPad T14s Gen 7 AMD」\n\n有機EL搭載ThinkPad X9が45%オフで19万6,130円！「ThinkPad X9 15 Gen 1 Aura Edition」\n\nRTX 5070搭載で39万9,730円、16型有機ELの「Legion Pro 5i Gen 10」\n\nAmazonギフト券3万円分が当たる抽選や、買取増額などの特典も\n\n14型ノートPCの「 ThinkPad T14s Gen 7 AMD 」は、通常の直販価格51万6,…",
       "ImageURL": "https://pc.watch.impress.co.jp/img/pcw/list/2164/753/01.jpg"
+    },
+    {
+      "Title": "睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164328.html",
+      "Published": "2026-12-15T02:00:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上\n\n睡眠特化型完全ワイヤレスイヤホン「Anker Sleep Earbuds 4」が登場する。Anker Japanは12月15日（火）11時より販売を開始する。\n\n睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上\n\n睡眠特化型完全ワイヤレスイヤホン「Anker Sleep Earbuds 4」が登場する。Anker Japanは12月15日（火）11時より販売を開始する。\n\nノイズ低減性能の強化と約20%のスリム化を実現した睡眠特化型完全ワイヤレスイヤホン\n\nAnker Sleep Earbuds 4は、Bluetooth 6.0接続のイヤホン。睡眠特化型完全ワイヤレスイヤホンを謳う製品で、前モデルは「Soundcore Sleep A30」。\n\n家電の稼働音や外の交通音、人の話し声などの低中音域に対するノイズ低減性能が前モデルから最大5dB向上し、耳への圧迫感を抑える二段構造を採用して約20%スリム化したとしている。横向きに寝ても耳が痛くなりにくい設計にこだわったという。\n\n実際のいびきの音量や高さに合わせてマスキング音を自動調整する「いびきマスキング機能」を搭載。スリープミュージックや周囲のいびきを軽減するサウンド、ホワイトノイズなどの音源も収録する。\n\n再生時間（イヤホン本体のみ/充電ケース使用時）は最大8時間/最大32時間（ノイズ低減ON/Bluetooth再生モード使用時）、最大9.5時間/最大38時間（ノイズ低減ON/ローカル再生モード使用時・Bluetooth解除）、最大11時間/最大44時間（ノイズ低減OFF/Bluetooth再生モード使用時）、最大14.5時間/最…",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/328/a1.jpg"
     },
     {
       "Title": "【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ",
@@ -2008,13 +2143,13 @@
       "ImageURL": "https://e-earphone.blog/wp-content/uploads/2026/12/85bfaf4bfda21527c5a210bc0884c0d1-1.webp"
     },
     {
-      "Title": "睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164328.html",
+      "Title": "最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164273.html",
       "Published": "2026-12-15T02:00:00Z",
       "Source": "AKIBA PC Hotline!",
       "Category": "",
-      "Summary": "睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上\n\n睡眠特化型完全ワイヤレスイヤホン「Anker Sleep Earbuds 4」が登場する。Anker Japanは12月15日（火）11時より販売を開始する。\n\n睡眠特化型のTWSイヤホン「Anker Sleep Earbuds 4」が発売、前モデルより装着感とノイズ低減性能が向上\n\n睡眠特化型完全ワイヤレスイヤホン「Anker Sleep Earbuds 4」が登場する。Anker Japanは12月15日（火）11時より販売を開始する。\n\nノイズ低減性能の強化と約20%のスリム化を実現した睡眠特化型完全ワイヤレスイヤホン\n\nAnker Sleep Earbuds 4は、Bluetooth 6.0接続のイヤホン。睡眠特化型完全ワイヤレスイヤホンを謳う製品で、前モデルは「Soundcore Sleep A30」。\n\n家電の稼働音や外の交通音、人の話し声などの低中音域に対するノイズ低減性能が前モデルから最大5dB向上し、耳への圧迫感を抑える二段構造を採用して約20%スリム化したとしている。横向きに寝ても耳が痛くなりにくい設計にこだわったという。\n\n実際のいびきの音量や高さに合わせてマスキング音を自動調整する「いびきマスキング機能」を搭載。スリープミュージックや周囲のいびきを軽減するサウンド、ホワイトノイズなどの音源も収録する。\n\n再生時間（イヤホン本体のみ/充電ケース使用時）は最大8時間/最大32時間（ノイズ低減ON/Bluetooth再生モード使用時）、最大9.5時間/最大38時間（ノイズ低減ON/ローカル再生モード使用時・Bluetooth解除）、最大11時間/最大44時間（ノイズ低減OFF/Bluetooth再生モード使用時）、最大14.5時間/最…",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/328/a1.jpg"
+      "Summary": "最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売\n\ne☆イヤホンの福袋「福耳袋」の抽選販売が、12月15日（火）11:00にスタート。\n\n最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売\n\ne☆イヤホンの福袋「福耳袋」の抽選販売が、12月15日（火）11:00にスタート。\n\n販売方法は、オンラインストアが15日（火）11:00～21日（月）11:00で応募受付、e☆イヤホン実店舗では15日（火）12:00～27日（日）20:00で抽選申し込みを受け付ける（仙台駅前店は「南高梅」「梅」を先着販売、そのほかは抽選販売）。\n\nオンラインストアの当選発表は25日（金）15:00以降で、商品発送は12月31日（木）から。\n\n店頭の当選者発表は12月30日（水）で、店頭の受け渡し期間は2027年1月1日（金）11:00～11日（月）営業終了（20:00）までとなっている（仙台駅前店のみ受け渡し期間は1月2日8:00～11日20:00）。\n\n最高価格100万円の「超福耳袋」など、多数の福袋がラインナップされている。\n\n\u003c全店統一袋\u003e ※オンラインストア、秋葉原店、大阪日本橋本店、名古屋大須店 ・松 50,000円 ・竹 30,000円 ・梅 11,180円\n\n\u003c仙台駅前店限定福耳袋\u003e ・南高梅 15,000円 ・梅 10,000円\n\n\u003c100万円!超福耳袋\u003e ・1,000,000円 ※オンラインストア限定 1袋\n\n\u003cスタッフ袋\u003e ・はまちゃんセレクト福耳袋 100,000円 ・ゆーでぃセレクト福耳袋 100,000円\n\n\u003c各店限定袋\u003e ・秋葉原店 けんさん店長福耳袋 100,000円 ・大阪日本橋本店 えだまる店長福耳袋 100,000円 ・名古屋大須店 シャジー店長福耳袋 100,000円 ・仙台駅前店 つじ店長福耳袋 1…",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/273/s1.jpg"
     },
     {
       "Title": "【本日みつけたお買い得品】乾電池で最大280時間駆動のRazer製ゲーミングマウスが約1,500円オフ",
@@ -2071,15 +2206,6 @@
       "ImageURL": "https://smhn.info/wp-content/uploads/2026/11/iphone-20-pro-quad-curved-glass-leak-front.webp"
     },
     {
-      "Title": "“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html",
-      "Published": "2026-12-14T06:05:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」\n\nLAMZUブランドの汎用マウスソール「Proton」がパソコンショップ アークに入荷。店頭価格は2,200円。\n\n“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」\n\nLAMZUブランドの汎用マウスソール「Proton」が パソコンショップ アーク に入荷。店頭価格は2,200円。\n\n高純度PTFE素材を採用した、汎用ドット形状マウスソールのセット。\n\nガラス製・布製両方のマウスパッドで使用可能で、摩擦を抑えたバターのような滑走感をうたう。\n\nなお、マウスソールとしては異例の「豪華すぎるパッケージ」だが、内容量は40粒。サイズは7.5×0.8mm。",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2163/813/s1.jpg"
-    },
-    {
       "Title": "猫をモチーフにした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」",
       "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2163361.html",
       "Published": "2026-12-14T06:05:00Z",
@@ -2087,6 +2213,15 @@
       "Category": "",
       "Summary": "猫をモチーフにした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」\n\n猫の形をした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」が遊舎工房に入荷。本体カラーの違いで「Calico」と「Siamese」が用意されている。\n\n猫をモチーフにした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」\n\n猫の形をした可愛らしいキーキャップセット「XVX House Cat Themed MAO Profile」が 遊舎工房 に入荷。本体カラーの違いで「Calico」と「Siamese」が用意されている。\n\n仕事やゲームの合間にふと視線を落とすたび、癒やしを届けてくれるという。配列はUS配列（スペースバー:6.25u/7u）、対応スイッチはCherry MXおよび互換スイッチ。キー数は148。",
       "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2163/361/a1.jpg"
+    },
+    {
+      "Title": "“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」",
+      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2163813.html",
+      "Published": "2026-12-14T06:05:00Z",
+      "Source": "AKIBA PC Hotline!",
+      "Category": "",
+      "Summary": "“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」\n\nLAMZUブランドの汎用マウスソール「Proton」がパソコンショップ アークに入荷。店頭価格は2,200円。\n\n“バターのような滑走感”の汎用ドットマウスソール「LAMZU Proton」\n\nLAMZUブランドの汎用マウスソール「Proton」が パソコンショップ アーク に入荷。店頭価格は2,200円。\n\n高純度PTFE素材を採用した、汎用ドット形状マウスソールのセット。\n\nガラス製・布製両方のマウスパッドで使用可能で、摩擦を抑えたバターのような滑走感をうたう。\n\nなお、マウスソールとしては異例の「豪華すぎるパッケージ」だが、内容量は40粒。サイズは7.5×0.8mm。",
+      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2163/813/s1.jpg"
     },
     {
       "Title": "WordやExcelなどMicrosoft 365アプリが勝手にサインアウトされる不具合。対処方法・回避策あり",
@@ -2584,15 +2719,6 @@
       "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/239/a1.jpg"
     },
     {
-      "Title": "将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願",
-      "Link": "https://iphone-mania.jp/airpods-609995/",
-      "Published": "2026-12-11T15:10:00Z",
-      "Source": "iPhone Mania",
-      "Category": "特許",
-      "Summary": "将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願\n\nAppleが、将来のAirPodsシリーズにおいて、軸（ステム）部分のジェスチャー操作によるカメラの遠隔撮影コントロールや、装着者が顔を向けている相手の音声を優先してリアルタイム翻訳する機能を実現する内容を記した特許を米国特許商標庁（USPTO）に出願しました。\n\n将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願\n\nAppleが、将来のAirPodsシリーズにおいて、 軸（ステム）部分のジェスチャー操作によるカメラの遠隔撮影コントロール や、装着者が 顔を向けている相手の音声を優先してリアルタイム翻訳する機能 を実現する内容を記した特許を米国特許商標庁（USPTO）に出願しました。\n\nすでに現行のAirPodsではiOS26以降でライブ翻訳や基本的なシャッター操作が導入されていますが、今回の特許はそれらをさらに一歩進め、iPhone本体を取り出さずに高度な操作と自然な対面コミュニケーションを完結させる仕組みを詳細に説明しています。\n\n今回の特許出願の主題となっているのは、 AirPodsのステム部分への入力操作をきっかけとして、ワイヤレス接続されたiPhoneやiPadなどのカメラ撮影を制御 する技術です。\n\nこの特許の概要説明欄では、イヤホンのステムへの操作を検知し、ペアリング済みデバイスが撮影可能な状態（カメラアプリが起動しているなど）にあるかを判定したうえで、シャッターや録画を実行する仕組みが記されています。\n\n特徴的なのは、1つの操作系に複数のカメラ機能を割り当てる柔軟なユーザーインターフェース設計です。特許内の実施例では、短押しで静止画の撮影、長押しで動画撮影の開始といった使い分けのほか、動画モード中に短押しで録画開始・再度の短押しで停止といった操作パターン…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/11/th_AirPods-Pro-4-AH-1212.jpg"
-    },
-    {
       "Title": "120Hz駆動のIPSパネルを採用した24.5インチビジネスモニター「PRO MP251P12」がMSIから",
       "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164245.html",
       "Published": "2026-12-11T15:10:00Z",
@@ -2600,6 +2726,15 @@
       "Category": "",
       "Summary": "120Hz駆動のIPSパネルを採用した24.5インチビジネスモニター「PRO MP251P12」がMSIから\n\n120Hz駆動のIPS液晶パネルを搭載したMSIの24.5インチビジネスモニター「PRO MP251P12」が発売された。\n\n120Hz駆動のIPSパネルを採用した24.5インチビジネスモニター「PRO MP251P12」がMSIから\n\n120Hz駆動のIPS液晶パネルを搭載したMSIの24.5インチビジネスモニター「PRO MP251P12」が発売された。\n\n目の疲労セルフチェック機能やピボット対応スタンドを備えた24.5インチモニター\n\nPRO MP251P12は、フルHD（1,920×1,080ドット）解像度のノングレアIPSパネルを採用した液晶モニター。アンチフリッカーやブルーライトカット機能に加え、乱視の確認・グリッド線の表示・姿勢の確認の3項目で目の疲労度合いなどをセルフチェックできる「Eye-Q Check」を搭載しており、長時間のデスクワークでも目が疲れにくいとしている。\n\n最大リフレッシュレートは120Hzで、日中のビジネス作業におけるスクロールや画面切り替えから、ゲームや動画視聴まで滑らかな映像表示をうたう。Adaptive-Syncやウィンドウ分割・色合い調整などを行える独自ソフト「Display Kit」にも対応する。\n\n表示色数は約1,670万色で、sRGBカバー率95％/DCI-P3カバー率79％の色域をカバー。コントラスト比は1,500:1、輝度300nits、応答速度は1ms（MPRT）。視野角は上下左右とも178度。\n\n映像インターフェイスはHDMI 1.4b×1（最大120Hz）、D-Sub×1（最大60Hz）。ライン入力×1やヘッドホン出力×1、スピーカー（2W＋2W）も搭載している。標準スタンドはチルト（-5度～20度）/スイベル（-30度～30度）/高さ調整（0～120mm）/ピボット（-90度～90度）に対応する。100×100mmのVESAマウントにも対応。\n\n本体サイズは約558×229×407mm、重量は約4.…",
       "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2164/245/a1.jpg"
+    },
+    {
+      "Title": "将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願",
+      "Link": "https://iphone-mania.jp/airpods-609995/",
+      "Published": "2026-12-11T15:10:00Z",
+      "Source": "iPhone Mania",
+      "Category": "特許",
+      "Summary": "将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願\n\nAppleが、将来のAirPodsシリーズにおいて、軸（ステム）部分のジェスチャー操作によるカメラの遠隔撮影コントロールや、装着者が顔を向けている相手の音声を優先してリアルタイム翻訳する機能を実現する内容を記した特許を米国特許商標庁（USPTO）に出願しました。\n\n将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願\n\nAppleが、将来のAirPodsシリーズにおいて、 軸（ステム）部分のジェスチャー操作によるカメラの遠隔撮影コントロール や、装着者が 顔を向けている相手の音声を優先してリアルタイム翻訳する機能 を実現する内容を記した特許を米国特許商標庁（USPTO）に出願しました。\n\nすでに現行のAirPodsではiOS26以降でライブ翻訳や基本的なシャッター操作が導入されていますが、今回の特許はそれらをさらに一歩進め、iPhone本体を取り出さずに高度な操作と自然な対面コミュニケーションを完結させる仕組みを詳細に説明しています。\n\n今回の特許出願の主題となっているのは、 AirPodsのステム部分への入力操作をきっかけとして、ワイヤレス接続されたiPhoneやiPadなどのカメラ撮影を制御 する技術です。\n\nこの特許の概要説明欄では、イヤホンのステムへの操作を検知し、ペアリング済みデバイスが撮影可能な状態（カメラアプリが起動しているなど）にあるかを判定したうえで、シャッターや録画を実行する仕組みが記されています。\n\n特徴的なのは、1つの操作系に複数のカメラ機能を割り当てる柔軟なユーザーインターフェース設計です。特許内の実施例では、短押しで静止画の撮影、長押しで動画撮影の開始といった使い分けのほか、動画モード中に短押しで録画開始・再度の短押しで停止といった操作パターン…",
+      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/11/th_AirPods-Pro-4-AH-1212.jpg"
     },
     {
       "Title": "GALLERIA×イラストレーター「LAM」のコラボPCが登場、期間限定で直筆サイン入りも",
@@ -4364,144 +4499,144 @@
       "Category": "Macニュース・噂 ・最新情報",
       "Summary": "40年前のMac Plusで本家Linuxが起動。7.83MHzの68000、メモリ4MBで動く\n\n1986年発売のMacintosh Plusで、本家のLinuxカーネルを起動させる「Nugget Linux」が公開された。MMUを持たない68000（7.83MHz）とメモリ4MB、800KBのフロッピーという素のMac Plusが前提だ。1枚版は文字だけのシェル、2枚版は独自の机の画面とネット接続に対応する。\n\n40年前のMac Plusで本家Linuxが起動。7.83MHzの68000、メモリ4MBで動く\n\nNugget Linuxは1枚版が文字だけのシェル、2枚版は独自の机の画面つき\n\n通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ 約40年前のMac Plus（68000は7.83MHz、メモリ4MB）で、本家のLinuxカーネルが起動する「Nugget Linux」が公開された\n\n1枚版は文字だけのシェル、2枚版は独自の机の画面、ターミナルやエディタ、ブラウザのFrogSurfまで備える\n\nメモリを4MBまで積んだMac Plusが前提で、ソースとフロッピーのディスクイメージはGitHubで入手できる\n\n約40年前のMac「 Macintosh Plus 」で、 Linuxが動いた 。 メモリ を管理する部品（MMU）を持たない68000（7.83MHz）、 メモリ 4MB、800KBのフロッピーという素のMac Plusに、本家のLinuxカーネルを載せて起動させる「Nugget Linux」だ。\n\n作者のAction Retroが GitHub で、ソースとフロッピーのディスクイメージを公開している。1枚版は文字だけのシェル、2枚版はネットにつながる独自の机の画面つきだ。\n\nGoogleでゴリミーをフォロー Discoverに記事が届きやすくなります\n\nMac Plusは1986年1月16日に発売された。標準の メモリ は1MBで、最大が4MBだ。Nugget Linuxは メモリ を4MBまで積んだMac Plu…",
       "ImageURL": "https://gori.me/uploads/2026/12/1796440442674-LInux-runs-on-Macintosh-Plus.jpg"
-    },
-    {
-      "Title": "Core i5-1135G7+16GBメモリ搭載の13.3型ノートPC「dynabook G83/HU」が41,800円、Qualitの中古訳あり品セール",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2161672.html",
-      "Published": "2026-12-05T03:00:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "Core i5-1135G7+16GBメモリ搭載の13.3型ノートPC「dynabook G83/HU」が41,800円、Qualitの中古訳あり品セール\n\nCore i5-1135G7(4コア/8スレッド)を搭載したDynabook製13.3型ノートPC「dynabook G83/HU」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で特価販売中。\n\nCore i5-1135G7+16GBメモリ搭載の13.3型ノートPC「dynabook G83/HU」が41,800円、Qualitの中古訳あり品セール\n\nCore i5-1135G7(4コア/8スレッド)を搭載したDynabook製13.3型ノートPC「dynabook G83/HU」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で特価販売中 。\n\n今回販売されているのは、「外観ランク基準はQualitの基準外だが、動作は正常確認済み」という訳あり中古品で、販売価格は41,800円。保証期間は出荷日から起算して10日間。\n\n主な仕様は、ディスプレイ解像度が1,920×1,080ドット、メモリが16GB、ストレージが256GB SSD、OSがWindows 11 Pro。インターフェイスには、Thunderbolt 4対応USB Type-C×2やHDMIなどを備えるほか、Webカメラや無線LAN機能、指紋認証機能を搭載しています。",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2161/672/a1.jpg"
-    },
-    {
-      "Title": "Amazonで買って「まだ現役」の16品。シャクティマットは15％オフ、ジレットは28％オフ",
-      "Link": "https://gori.me/amazon/amazon-sale/173447",
-      "Published": "2026-12-05T02:49:11Z",
-      "Source": "gori.me",
-      "Category": "ギャラリー",
-      "Summary": "Amazonで買って「まだ現役」の16品。シャクティマットは15％オフ、ジレットは28％オフ\n\nまだ現役で今も愛用している物のうち、Amazonブラックフライデーで安い物を中心に16品をジャンル別にまとめた。Ankerの2-in-1ケーブルが31％オフ、ジレットのラボが28％オフ。シャクティマットやパンチングボードなど、買ってから長く使い続けている物を、推しのひとこと付きで紹介する。\n\nAmazonで買って「まだ現役」の16品。シャクティマットは15％オフ、ジレットは28％オフ\n\nAnkerの2-in-1ケーブルは31％オフ。買ってからずっと使っている物だけ\n\n通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ まだ現役で今も愛用中の物のうち、ブラックフライデーで安い物を中心に16品\n\nAnkerの2-in-1ケーブルが31％オフ、ジレットのラボが28％オフ\n\nシャクティマット、パンチングボード、Aulumu A11 V2などをジャンル別に\n\n買ってからしばらく経っても、まだ現役で使っている物がある。今の Amazonブラックフライデー で、そんな愛用品のいくつかが安くなっていたので、16品をまとめた。\n\nいちばん割引が大きいのは Ankerの2-in-1ケーブル（140W） の 31％オフ 。セール対象外の物もいくつか混ぜているが、それも含めて今も毎日のように使っている物だ。セールは12月7日（月）23時59分まで。\n\nGoogleでゴリミーをフォロー Discoverに記事が届きやすくなります\n\nAnkerの2-in-1ケーブル（140W） は、1本で2台を同時に充電できるケーブル。それでいて、ふつうのケーブルとそれほど変わらない値段で買える。 1本で2台を充電できて31％オフなら、買わない理由が見当たらない。\n\nDuttekの13c…",
-      "ImageURL": "https://gori.me/uploads/2026/12/1796437817685-Things-I-Bought-off-of-amazon.jpg"
-    },
-    {
-      "Title": "Intel Arc Pro B65 Superをローンチ",
-      "Link": "https://northwood.blog.fc2.com/blog-entry-13281.html",
-      "Published": "2026-12-05T02:44:49Z",
-      "Source": "北森瓦版",
-      "Category": "",
-      "Summary": "Intel Arc Pro B65 Superをローンチ\n\n北森瓦版 - Northwood Blog (Author : 北森八雲. Since July 10, 2006.)\n\n北森瓦版 - Intel Arc Pro B65 Superをローンチ ブログ内検索\n\n○CPU アーク (ark) Tsukumo (Intel) Tsukumo (AMD) ソフマップ ○マザーボード アーク (ark) Tsukumo (Intel) Tsukumo (AMD) ソフマップ ○グラフィックカード アーク (ark) Tsukumo (NVIDIA) Tsukumo (AMD) ソフマップ ○メモリ アーク (ark) Tsukumo ソフマップ ○SSD アーク (ark) Tsukumo ソフマップ ○Amazon売れ筋ランキング CPU メモリ グラフィックカード マザーボード SSD 電源\n\nIntel Arc Pro B65 Superをローンチ (2026/12/05)\n\n“Crescent Islands”がIntel GPU D seriesとして発表される (2026/10/13)\n\nHot Chips 2026で“Crescent Island”の詳細が紹介される (2026/08/25)\n\n| 北森瓦版 | Template by おすすめ無料ブログ(blog)比較\n\n“Coral Rapis”の次は“Iron Rapids”、Unified coreとなる前の最後の世代？ (12/05)\n\n“Van Gogh”がRyzen 5 7525Uとして登場 (12/05)\n\n“Zen 6”世代のRyzen―“Olympic Ridge”の周波数は6GHz以上となる 他 (12/05)\n\nIntel Arc Pro B65 Superをローンチ (12/05)\n\n“Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる (12/05)\n\n“Nova Lake-S”対応マザーボードのティザーが掲載され始める。 (12/…",
-      "ImageURL": ""
-    },
-    {
-      "Title": "“Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる",
-      "Link": "https://northwood.blog.fc2.com/blog-entry-13280.html",
-      "Published": "2026-12-05T02:26:52Z",
-      "Source": "北森瓦版",
-      "Category": "",
-      "Summary": "“Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる\n\n北森瓦版 - Northwood Blog (Author : 北森八雲. Since July 10, 2006.)\n\n北森瓦版 - “Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる ブログ内検索\n\n○CPU アーク (ark) Tsukumo (Intel) Tsukumo (AMD) ソフマップ ○マザーボード アーク (ark) Tsukumo (Intel) Tsukumo (AMD) ソフマップ ○グラフィックカード アーク (ark) Tsukumo (NVIDIA) Tsukumo (AMD) ソフマップ ○メモリ アーク (ark) Tsukumo ソフマップ ○SSD アーク (ark) Tsukumo ソフマップ ○Amazon売れ筋ランキング CPU メモリ グラフィックカード マザーボード SSD 電源\n\n“Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる\n\n@promptingman @theclub386 @yangxian1234 To be clear, the launch for the entire single tile desktop lineup, from the 6 core to the 28 cores, lie on the same day. The unlocked BFC SKUs will be available retail first.\n\n“Coral Rapis”の次は“Iron Rapids”、Unified coreとなる前の最後の世代？ (2026/12/05)\n\n“Nova Lake-S”のSingle Compute tileモデルは全てが同時ローンチとなる (2026/12/05)\n\n“Nova Lake-S”のDual Compute tileモデルのナンバー (2026/12/03)\n\n…",
-      "ImageURL": ""
-    },
-    {
-      "Title": "Siriは機内モードで使える？iPhone17 Proで9項目を実機検証",
-      "Link": "https://iphone-mania.jp/manual-609561/",
-      "Published": "2026-12-05T02:16:13Z",
-      "Source": "iPhone Mania",
-      "Category": "Siri",
-      "Summary": "Siriは機内モードで使える？iPhone17 Proで9項目を実機検証\n\nインターネットにつながらないとき、iPhoneのSiriにはどこまで頼めるのでしょうか。筆者のiPhone17 Proで、アラーム、計算、アプリの起動など9項目を通常の通信環境と機内モードで比較し、実行できた操作と、旅行前に準備しておきたいことをまとめました。\n\nSiriは機内モードで使える？iPhone17 Proで9項目を実機検証\n\nインターネットにつながらないとき、iPhoneのSiriにはどこまで頼めるのでしょうか。筆者のiPhone17 Proで、アラーム、計算、アプリの起動など9項目を通常の通信環境と機内モードで比較し、実行できた操作と、旅行前に準備しておきたいことをまとめました。\n\n移動中にアラームを設定したり、旅行先で言葉を訳したりするとき、声で頼めるSiriは便利です。ただ、通信できない場所でも普段と同じ操作が通るのかは、実際に試してみないと分かりません。\n\n画面の表記や挙動はベータ版の時点のものです。 開発途中のバージョンであり、正式リリース時に変更・削除される可能性があります。\n\n機内モード中でもWi-Fiをオンにできるため、 機内モードにしたことだけでは、インターネット接続を切ったことにはなりません 。今回の比較では、Wi-Fiもオフだったことを確認しています。\n\nなお、Siri AIの有効・無効や、異なるOSとの比較は行っていません。ここで紹介するのは、今回の端末と設定でSiriに依頼した結果です。\n\n○は依頼を実行できたもの、×は実行できなかったものです。写真やメモについては、保存した内容を探すよう依頼しましたが、通信なしの状態では実行できませんでした。\n\n機内モードで「アラームを6時にセットして」と頼むと、アラームが設定されました。\n\n続いて5×72の計算を依頼したところ、答えは360です。今回試したアラームの設定と計算については、通信がなくても結果を得られました。\n\nただし、 今回の成功は、どんな言い方でも通ることを保証するものではありません 。必要な操作がある場…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/04/19492734ca3c8937ab34dc76c39e4eb5-1.jpg"
-    },
-    {
-      "Title": "フランス銀行大手、「サイドボタン2回押し」に対応。Appleと”決済スタメン”を取り合う形に",
-      "Link": "https://gori.me/cashless/173431",
-      "Published": "2026-12-05T02:13:23Z",
-      "Source": "gori.me",
-      "Category": "アクションボタン",
-      "Summary": "フランス銀行大手、「サイドボタン2回押し」に対応。Appleと”決済スタメン”を取り合う形に\n\nフランスのCrédit Agricoleが、iPhoneの横のボタン2回押しで開くアプリ「Paiement mobile CA」を2026年6月に公開した。決済子会社の社長はApple Payをやめる考えはないと話す。横のボタンを1つのアプリに預けるとどうなるか、日本のiPhoneで同じことが起きるのかを整理する。\n\nフランス銀行大手、「サイドボタン2回押し」に対応。Appleと”決済スタメン”を取り合う形に\n\nアプリの「Paiement mobile CA」は2026年6月公開。利用者数は非公表\n\n通知を受け取る ゴリミーをGoogleで フォローする 忙しい人のための3行まとめ ▾ フランスのCrédit Agricoleが、横のボタン2回押しで開く決済アプリ「Paiement mobile CA」を2026年6月に公開した。\n\n決済子会社の社長はApple Payをやめる考えはないと述べ、新アプリは顧客に選択肢を増やす補完策だと位置づけた。\n\n日本でも他社のNFC決済は開かれているが、銀行やカード会社が実際に出している例は確認できていない。\n\nフランスの大手銀行Crédit Agricoleが、 iPhoneの横のボタン2回押しで開く自前の決済アプリ を出している。決済子会社の社長は、それでもApple Payをやめるつもりはないと話した。\n\nPaiement.frのインタビューをもとに、フランスのApple系メディアの iGenerationが12月3日に報じた 。アプリは「Paiement mobile CA」で、2026年6月に公開された。利用者数は公表されていない。\n\n使う側から見ると、横のボタン2回押しをApple Payと銀行アプリのどちらに渡すか、という話にな…",
-      "ImageURL": "https://gori.me/uploads/2019/03/apple-pay-japan-marcom.jpg"
-    },
-    {
-      "Title": "Apple WatchへのTouch ID搭載実現が期待〜心電図測定も可能な特許出願",
-      "Link": "https://iphone-mania.jp/iwatch-609587/",
-      "Published": "2026-12-05T02:11:03Z",
-      "Source": "iPhone Mania",
-      "Category": "特許",
-      "Summary": "Apple WatchへのTouch ID搭載実現が期待〜心電図測定も可能な特許出願\n\nAppleが出願した「将来のApple Watch向け多機能サイドボタンに関する特許（公開番号：US 2026/0376843 A1）」を、米国特許商標庁（USPTO）が現地時間2026年11月26日に公開しました。\n\nApple WatchへのTouch ID搭載実現が期待〜心電図測定も可能な特許出願\n\nAppleが出願した「 将来のApple Watch向け多機能サイドボタンに関する特許 （公開番号：US 2026/0376843 A1）」を、米国特許商標庁（USPTO）が現地時間2026年11月26日に公開しました。\n\nこの特許には、 Apple Watchのケース側面に配置する細長いモジュール型サイドボタンに、Touch ID（指紋認証）、心電図（ECG）計測、マイクによる音声入力、タッチ操作などを集約 する構造が示されています。\n\nAppleの特許図面（図：2A）には、 Apple Watchの側面に細長いサイドボタンを配置し、表面に3つの異なるセンシング領域を設ける 構造が描かれています。\n\n1つ目は心電図（ECG）計測用の電極領域（214a）です。ボタンの外周に沿ってC字型またはU字型の電極を配置し、指を触れることで心電図の測定が可能になります。\n\n2つ目は指紋認証用のセンサー領域（214b）です。幅わずか2mm〜5mmの細い領域でも指紋を識別できる構造が想定されており、静電容量式や光学式、超音波式などのセンサーが候補として挙げられています。\n\n3つ目は音声検知領域（214c）で、ボタンに設けた小さな開口部の下にマイクを配置する構造です。開口部には音を通す保護膜を組み合わせ、内部への水や異物の侵入を防ぎながら、音声コマンドや通話、周囲の騒音検知などに利用できると説明されてい…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/th_Patently-Apple-USPTO1205_2.jpg"
-    },
-    {
-      "Title": "「Pixel 6a 128GB」が21,990円、「Pixel 9 Pro XL 256GB」が80,300円など！秋葉原でPixelシリーズの中古品がお買い得",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162230.html",
-      "Published": "2026-12-05T02:05:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "「Pixel 6a 128GB」が21,990円、「Pixel 9 Pro XL 256GB」が80,300円など！秋葉原でPixelシリーズの中古品がお買い得\n\n秋葉原の中古スマートフォンショップで、Pixelシリーズの中古品がお買い得。じゃんぱら秋葉原5号店では「Pixel 6a 128GB」の中古Dランク品が入荷。価格は21,990円。\n\n「Pixel 6a 128GB」が21,990円、「Pixel 9 Pro XL 256GB」が80,300円など！秋葉原でPixelシリーズの中古品がお買い得\n\n秋葉原の中古スマートフォンショップで、Pixelシリーズの中古品がお買い得。 じゃんぱら秋葉原5号店 では「Pixel 6a 128GB」の中古Dランク品が入荷。価格は21,990円。\n\nアメモバマーケット東京秋葉原店 では「Pixel 9 128GB」の中古Aランク品が69,800円で販売中。\n\nイオシス各店では「Pixel 10 Pro 256GB」の中古Cランク品が97,800円で販売中。\n\nCCコネクト には「Pixel 8a 128GB」の中古Cランク品が入荷。価格は35,800円。\n\nゲオモバイル 365 Plus1 アキバ店 には「Pixel 7a 128GB」の中古品が入荷しています。価格は29,700円。\n\nJan-gle 秋葉原3号店 では「Pixel 9 Pro XL 256GB」の中古Bランク品が販売中。価格は80,300円となっています。\n\n※掲載品の価格、在庫状況は調査時のものであり、販売価格の変更や販売終了となっている場合がありますのであらかじめご了承ください。",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2162/230/a1.jpg"
-    },
-    {
-      "Title": "iOS28のアクセスログ確認〜通知センター刷新と対応機種は？",
-      "Link": "https://iphone-mania.jp/ios-609581/",
-      "Published": "2026-12-05T01:25:10Z",
-      "Source": "iPhone Mania",
-      "Category": "新機能",
-      "Summary": "iOS28のアクセスログ確認〜通知センター刷新と対応機種は？\n\nAppleが2027年に公開する次期iOS「iOS28」を搭載したとみられる端末からのWebアクセスが、海外メディアMacworldのサーバーログで確認されました。\n\niOS28のアクセスログ確認〜通知センター刷新と対応機種は？\n\nAppleが2027年に公開する次期iOS「 iOS28 」を搭載したとみられる端末からのWebアクセスが、海外メディアMacworldのサーバーログで確認されました。\n\n前年の iOS27より早い時期からアクセスが記録 されており、 開発やテストが進んでいる ことがうかがえます。 iOS28では通知センターの大幅な刷新が噂されるほか、対応機種が減少するとの予想 もあります。\n\nMacworldのアクセス解析によると、 iOS28 を搭載したとみられる端末からの最初のアクセスは、2026年10月初旬に記録されました。iOS27が9月14日に正式公開されてから約2〜3週間後のことで、前年に iOS27のアクセスが初めて確認された11月中旬よりも、約1カ月早い 時期にあたります。\n\nその後のアクセスは散発的で、現時点ではiOS28を使用している端末の数は少ないようです。Appleの開発用端末によるアクセスと考えられますが、Macworldが確認したログだけで、テストの規模や開発の進捗状況まで判断できるわけではありません。\n\n2026年秋に公開されたiOS27では、不具合の修正やシステムの安定性向上に加え、刷新されたSiri AIなどの新機能が導入されました。 iOS28では通知センターを含むユーザーインターフェースや標準アプリの変更が噂 されており、 Appleが早い段階から検証を進めている ことも考えられます。\n\n現時点で浮上しているiOS28の目玉機能の1つが、通知センターの刷新です…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/th_iOS28-AH-1205.jpg"
-    },
-    {
-      "Title": "Mac向けAppleCare+が日本でも値上げ！最大16.8%、新旧料金比較",
-      "Link": "https://iphone-mania.jp/mac-609583/",
-      "Published": "2026-12-05T01:15:03Z",
-      "Source": "iPhone Mania",
-      "Category": "価格",
-      "Summary": "Mac向けAppleCare+が日本でも値上げ！最大16.8%、新旧料金比較\n\n米国で一部のMac向けAppleCare+の料金が値上げされたとの情報が入ってきました。iPhone\n\nMac向けAppleCare+が日本でも値上げ！最大16.8%、新旧料金比較\n\n米国で一部の Mac 向け AppleCare+ の 料金が値上げ されたとの情報が入ってきました。iPhone Maniaで日本の料金を調査したところ、 国内でも6モデル区分で値上げが実施 されたことが確認できました。年額で最大4,000円、値上げ率にして約16.8%の引き上げとなっています。モデルごとに料金がどのように変わったのかをまとめました。\n\nAppleの日本向け公式サイトに掲載されている Mac向けAppleCare+の新旧料金を比較 しました。\n\n掲載されている11モデル区分のうち、 Mac mini 、 Mac Studio 、 MacBook Neo 、 13インチと15インチのMacBook Air 、 16インチMacBook Pro の6モデル区分で、 月払いと年払いの料金がともに値上げ されています。\n\n2026年12月5日確認。太字は値上げ箇所。値上げ率は小数点以下第2位を四捨五入。iPhone Mania調べ。\n\n一方、iMacや14インチMacBook Pro、PROLED XDRディスプレイ搭載MacBook Proの料金は据え置かれています。\n\n今回の価格改定により、Mac StudioのAppleCare+の料金はiMacと同額になりました。\n\n値上げの対象となった6モデル区分について、 値上げ率が大きい順 に棒グラフにまとめると、以下のようになります。\n\n最も値上げ率が大きかった のは 16インチMacBook Pro で、 約16.8% となっています。年額は23,800円から27,800円へと4,000円引き上げられました。\n\n次いでMac Studioが約14.8%、MacBook Neoが約11.4%と、いずれも10%を超える値上げとなっています。\n\n手頃な価格が…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2023/09/02/7a1ec8648760f1c2fb28c17f2fd40747.jpg"
-    },
-    {
-      "Title": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2162213.html",
-      "Published": "2026-12-05T01:00:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう USBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし\n\n今年の冬は暖冬という予測も出ているようですが、ここのところ東北・北海道を中心に吹雪いたところもあるようですし、関東でも氷点下を記録したところがあるとか。そんな「話が違うぞ」と言いたくなる寒さを吹き飛ばすべく、サンコーの頼もしいあたたかグッズを集めてみました。\n\n暖冬!? 今もう寒いじゃん!! サンコーのあたたかグッズでこの冬を快適に過ごそう\n\nUSBあたたかグッズをはじめ13製品一挙 text by 石川 ひさよし\n\n今年の冬は暖冬という予測も出ているようですが、ここのところ東北・北海道を中心に吹雪いたところもあるようですし、関東でも氷点下を記録したところがあるとか。そんな「話が違うぞ」と言いたくなる寒さを吹き飛ばすべく、サンコーの頼もしいあたたかグッズを集めてみました。\n\nサンコーと言えばUSB。モバイルバッテリーを使って身に着けるあたたかグッズはいかがでしょうか。商品の中にはモバイルバッテリー駆動のものもありますが、一部を除き基本的にモバイルバッテリーは別売りです。セット商品も用意されているようです。\n\nまずはPC作業中の「寒い」を「あたたか」くしてくれるグッズを集めてみました。イスに座っていて背中や肩、お尻に寒さを感じませんか。また、どれだけ厚着をしていても、露出する手足も冷たくなるものです。そこで頼りになるのが、冷えた場所だけをピンポイントで狙い撃ちできるサンコーのUSBあたたかグッズです。\n\nサンコー 消臭マット付き6面大型パネルヒーター Amazonで購入 楽天で購入\n\n「消臭マット付き6面大型パネルヒーター」は、机の下の空間に広げて使うパネルヒーターです。コの字形の3面パネルヒーターはよくありますが、この…",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2162/213/main.jpg"
-    },
-    {
-      "Title": "Appleではできなかった製品開発？ダイ氏がMetaを選んだ理由",
-      "Link": "https://iphone-mania.jp/apple-609580/",
-      "Published": "2026-12-05T00:56:50Z",
-      "Source": "iPhone Mania",
-      "Category": "デザイン",
-      "Summary": "Appleではできなかった製品開発？ダイ氏がMetaを選んだ理由\n\nAppleでヒューマンインターフェースチームを率い、Dynamic IslandやLiquid\n\nAppleではできなかった製品開発？ダイ氏がMetaを選んだ理由\n\nAppleでヒューマンインターフェースチームを率い、Dynamic IslandやLiquid Glassの開発を手掛けた アラン・ダイ氏がMetaへの移籍を発表してから約1年 が経ちました。同氏はBloombergのマーク・ガーマン氏の ポッドキャストに登場 し、 移籍の経緯を語り ました。Metaで早くも新ジャンルの製品開発を手掛けたダイ氏ですが、Appleとの製品開発に対する姿勢の違いにも注目したいところです。\n\nダイ氏はDynamic IslandやLiquid Glassの開発を手掛けた\n\n2006年にAppleに入社したダイ氏は、2015年に同社のヒューマンインターフェースチームを統括する立場となり、 Dynamic Island や Liquid Glass などの開発を手掛けたことで知られています。\n\nDynamic IslandはiPhone14 Proシリーズで導入された、TrueDepthカメラの周囲を活用して通知やアプリの動作状況などを表示するインタラクティブな機能です。Android陣営でも類似の機能を搭載したデバイスが登場しています。\n\nLiquid GlassはiOS26で導入された、その名のとおり流動的なガラスのような質感を持つデザインで、現行のiOS27でも継続して採用されています。\n\nこうしたAppleを代表するユーザーインターフェースの開発を手掛けてきたダイ氏は、 2025年12月にMetaへの移籍を発表 しました。\n\nダイ氏がガーマン氏のポッドキャストで語ったところによれば、Metaの マーク・ザッカーバーグ最高経営責任者（CEO）から突然電話があり、夕食に招待された そうです。\n\nそこでコンピューティングの未来やMetaのAI開発について語り合ったことが、移籍のきっかけとなりました。\n\nMetaでの…",
-      "ImageURL": "https://iphone-mania.jp/wp-content/uploads/2026/12/05/Screenshot-from-2026-12-05-01-54-35.png"
-    },
-    {
-      "Title": "「iPhone 17 Pro Max 256GB」の中古Aランク品が184,800円など！じゃんぱらのウィンターセール",
-      "Link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162228.html",
-      "Published": "2026-12-05T00:05:00Z",
-      "Source": "AKIBA PC Hotline!",
-      "Category": "",
-      "Summary": "「iPhone 17 Pro Max 256GB」の中古Aランク品が184,800円など！じゃんぱらのウィンターセール\n\nじゃんぱら秋葉原5号店など、全国のじゃんぱら各店にてセールイベント「ウィンターセール」が実施中。セール期間は12月6日(日)まで。\n\n「iPhone 17 Pro Max 256GB」の中古Aランク品が184,800円など！じゃんぱらのウィンターセール\n\nじゃんぱら秋葉原5号店 など、全国のじゃんぱら各店にてセールイベント「ウィンターセール」が実施中。セール期間は12月6日(日)まで。\n\nセール品のラインアップと価格は「iPhone 17 Pro Max 256GB」の中古Aランク品が184,800円、「iPhone 17 256GB」の中古Aランク品が134,800円、「Xperia 1 VII 256GB」の未使用品が139,800円。\n\n上記のほか、 じゃんぱら秋葉原5号店 限定で「Xperia 1 VI」の中古品が特価販売中。状態の違いで中古Aランク品と中古Bランク品が用意されており、価格は順に94,800円、89,800円となっています。\n\n12/5 11:55更新 初掲載時、タイトルに誤りがございました。訂正してお詫びいたします。",
-      "ImageURL": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2162/228/a1.jpg"
-    },
-    {
-      "Title": "(お買い得品情報) 200Hz対応の34型UWQHDウルトラワイドゲーミング液晶「CG345U」が25,000円",
-      "Link": "https://www.gdm.or.jp/crew/2026/1205/663383",
-      "Published": "2026-12-04T23:46:40Z",
-      "Source": "エルミタージュ秋葉原",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "(お買い得中古品情報) M.2 2230フォームファクタのNVMe M.2 SSDが大量入荷、2,200円で販売中",
-      "Link": "https://www.gdm.or.jp/crew/2026/1205/663382",
-      "Published": "2026-12-04T23:43:57Z",
-      "Source": "エルミタージュ秋葉原",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
     }
   ],
   "world": [
+    {
+      "Title": "国務省はサイバーセキュリティ捜査中、システムをオフラインにする",
+      "Link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "Published": "2026-12-18T20:48:59Z",
+      "Source": "Ars Technica Gear \u0026 Gadgets",
+      "Category": "Windows",
+      "Summary": "国務省はサイバーセキュリティ捜査中、システムをオフラインにする\n\nこのシャットダウンは、Windows の重大な欠陥が積極的に悪用される中で行われました。\n\nテキスト設定 ストーリーテキスト サイズ 小 標準 大 幅 * 標準 幅広 リンク 標準 オレンジ * 購読者のみ 詳細はこちら ナビゲーションを最小化 木曜日にロイターが入手した内部メモによると、米国国務省は未公開の「潜在的なセキュリティインシデント」を受けてシステムの一部をオフラインにしたという。このメモは、同省のサイバーインシデント対応チームによる調査が進行中であることを確認している。ロイターの最新レポートによると、影響を受けるシステムは調査と修復のプロセス中オフラインのままになることが予想されます。\n\nロイターの報道に応じて、国務省報道官はABCニュースに対し、NemesIISの開示を受けて国務省は「国務省の情報を保護するための追加のセキュリティ対策のパッチ適用と実施に非常に積極的だった」と語った。関係者によると、閉鎖による業務への大きな影響はなく、データへの不正アクセスもないようだという。\n\n国務省は、この事件がNemesIISの発見に関連しているか、あるいは何らかの侵入が起こったかどうかを確認していない。同庁はどのシステムが停止されたのか、またいつオンラインに戻るのかについてはコメントしていない。\n\nArs が報告したように、NemesIIS (CVE-2026-142748) 脆弱性は、Common Vulnerability Scoring System (CVSS) で 10 点中 9.8 点とみなされます。このスコアは、攻撃者が成功するために必要な量がどれほど少ないかを反映しています。この脆弱性はリモートから悪用可能で、簡単にトリガーでき、認証を必要とせず、データの整合性とシステム運用の両方を危険にさらす可能性が高くなります。\n\nWindows の脆弱性により、悪意のある攻撃者が .NET Framework 上で ASP.NET を実行している IIS Web サーバー上で悪意のあるコードを実…",
+      "ImageURL": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg"
+    },
+    {
+      "Title": "Android 18 では、どのシステム アプリが連携して動作するかを簡単に確認できるようになる可能性があります",
+      "Link": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
+      "Published": "2026-12-18T20:33:47Z",
+      "Source": "Android Authority",
+      "Category": "Android apps",
+      "Summary": "Android 18 では、どのシステム アプリが連携して動作するかを簡単に確認できるようになる可能性があります\n\nAndroid 18 Beta 2 では、Google が携帯電話で提供するサービスに応じて、関連するシステム アプリをグループ化することに取り組んでいることが明らかになりました。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nAndroid 18 では、どのシステム アプリが連携して動作するかを簡単に確認できるようになる可能性があります\n\nMatt Horne AssembleDebug • 2026 年 12 月 18 日 — 午後 3 時 33 分（東部標準時）\n\n1 • Megan Ellis / Android の権威 Google で Android の権威をさらに獲得\n\nTL;DR Android 18 では、関連するシステム アプリを提供するサービスごとにグループ化し、理解しやすくすることができます。\n\nAndroid 18 Beta 2 では、[設定] \u003e [システム] に新しいシステム アプリとサービス セクションが追加されました。\n\n現在、システム コンポーネントとそれぞれが使用するストレージをリストする追加パッケージというオプションが 1 つあります。\n\nおそらく、Android スマートフォンにインストールしたアプリのほとんどが何をするのかについては、かなりよく理解しているでしょう。箱から取り出したときにそこにあったもののいくつかについては、同じことを言うのは難しいかもしれません。 Google は、Android 18 でこれらのシステム アプリを、提供するサービスに応じてグループ化することで、もう少し理解できるようにする方法に取り組んでいるようです。\n\nこのレポートは、作業中のコードに基づいています。これらの機能は出荷されない場合があります。\n\nAndroid スマートフォンにシステム アプリがいくつあるのか知りたい場合は、通常、アプリの設定で見つけ…",
+      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/09/the-system-services-menu-on-a-pixel-8-pro-scaled.jpg"
+    },
+    {
+      "Title": "任天堂の特許申請、品質を落とさずにゲームファイルを縮小する AI トリックの詳細を明らかに",
+      "Link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
+      "Published": "2026-12-18T20:30:00Z",
+      "Source": "Tom's Hardware",
+      "Category": "Console Gaming",
+      "Summary": "任天堂の特許申請、品質を落とさずにゲームファイルを縮小する AI トリックの詳細を明らかに\n\n大規模なゲームサイズは間もなく過去のものになるかもしれません\n\n任天堂の特許出願で、品質を落とさずにゲームファイルを縮小する AI トリックの詳細が明らかに — この技術はカートリッジの保管を回避し、ロード時間を短縮することを目的としている\n\n大規模なゲームサイズは間もなく過去のものになるかもしれません\n\n(画像クレジット: Getty Images) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 最近公開された任天堂の特許出願「ハードウェア効率の良い分離可能なテンソル変換ネットワークによるロスレス ニューラル圧縮」では、ファイルまたはファイルのグループごとに小さな AI モデルをトレーニングすることによるロス…",
+      "ImageURL": "https://cdn.mos.cms.futurecdn.net/WpJiVrASCxzrxsTRCizY6E-2560-80.jpg"
+    },
+    {
+      "Title": "007 First Lightの開発者、「創造的なアプローチ」で大ヒットボンドゲームの続編を約束",
+      "Link": "https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach",
+      "Published": "2026-12-18T20:25:22Z",
+      "Source": "TechPowerUp",
+      "Category": "",
+      "Summary": "007 First Lightの開発者、「創造的なアプローチ」で大ヒットボンドゲームの続編を約束\n\n『007 ファースト ライト』は商業的にヒットし、発売から最初の 24 時間で 150 万本を超え、発売から最初の 3 か月で 400 万本以上の売り上げを記録しました。この成功にもかかわらず、IO インタラクティブは依然としてレイオフを実施し、その後わずか 2 か月足らずでスタジオ全体を閉鎖しました...\n\n007 First Lightの開発者、「創造的なアプローチ」で大ヒットボンドゲームの続編を約束\n\nIO Interactive 社 CEO、Hakan Abrak 氏 私たちは 007 ファースト ライトに高い志を持って着手し、チームのメンバー全員がその名にふさわしいゲームにするために心、配慮、情熱を注いでいます。プレイヤーたちは、私たちを本当に圧倒するような形でゲームのジェームズ・ボンドを受け入れてくれており、私たちは彼らに彼の物語が次にどこへ向かうのかを示すのが待ちきれません。これらはいずれも、Amazon MGM Studios のパートナーなしでは不可能でした。彼らはゲーマー向けに作られたオリジナルのボンドに対する私たちのビジョンを信頼しており、彼らの情熱とサポートはあらゆる段階で非常に貴重なものでした。私たちは力を合わせて、ゲームにおけるボンドの冒険をさらに前進させる準備ができています。\n\n2026 年 11 月 20 日 GTA 6 のグリッチにより一人称 POV が可能になり、オープンソース アプリが DLSS 5 で 120 FPS を追加 (17)\n\n2026年7月25日 デヌーヴォ、わずか2か月で『007 ファースト・ライト』から降板 (58)\n\n2026 年 7 月 27 日 Palworld 幹部がサポート終了計画についてゲーマーに安心感を与える (10)\n\n2026 年 10 月 3 日 Jagex が Unreal Engine に組み込まれた新しい MMO、RuneScape 4 を発表 (10)\n\n2026 年 12 月 9 日の …",
+      "ImageURL": "https://www.techpowerup.com/img/k5oilrguyyQ5P7hE.jpg"
+    },
+    {
+      "Title": "(PR) ADATA Japan、『チェンソーマン リゼアーク』SSDとUSBドライブのコラボレーションを発表",
+      "Link": "https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration",
+      "Published": "2026-12-18T20:19:17Z",
+      "Source": "TechPowerUp",
+      "Category": "",
+      "Summary": "(PR) ADATA Japan、『チェンソーマン リゼアーク』SSDとUSBドライブのコラボレーションを発表\n\nADATA Technology は、日本法人 ADATA Japan が、『劇場版 チェンソーマン リゼ編』とのコラボレーション第 1 弾を 2026 年 12 月 18 日より日本国内で開始することを発表します。ラインナップには、SSD「LEGEND 900 PRO CHAINSAW MAN EDITION ーREZEー」と「UC310 2-Pack MUSES...」が含まれます。\n\nADATA Japan、『チェンソーマン リゼアーク』SSDとUSBドライブのコラボレーションを発表\n\nLEGEND 900プロ チェーンソーマンエディション ーレゼー\n\nモデル: UC310-64G-DRBKWH-JPCM01\n\n容量とセット内容：64GB×2ドライブ（マキマドライブ1台、レゼドライブ1台）\n\n2026 年 10 月 23 日 ソニー、日本で最後の 4K Blu-ray プレーヤーを廃止、残るは PS5 のみ (22)\n\n2026 年 11 月 20 日 NVIDIA の SSD 書き込みバグが GeForce Hotfix 621.35 ドライバーでパッチされる (37)\n\n2026 年 12 月 1 日 XPG が ARMAX AWAKEN RGB DDR5 メモリを発売 (4)\n\n2026年7月21日 DRAM不足はあと10年続くとADATA会長（55）が警告\n\n2026 年 11 月 19 日 パトリオット、ローカル AI ワークロード向けに設計された AI Matrix SSD および DRAM シリーズを発売 (14)\n\n2026 年 12 月 2 日 Goodram が新しい ORD プロモーション USB フラッシュ ドライブ シリーズを発売 (2)\n\n2026 年 11 月 20 日 GPD Win Mini Ultra の価格が決定: Intel Arc G3 Extreme ハンドヘルドは 1,699 ドルから (7)\n\n2026 …",
+      "ImageURL": "https://www.techpowerup.com/img/MLEUAFO3QvLUmbHQ.jpg"
+    },
+    {
+      "Title": "ChatGPT の新しい音声モデルは、見ること、聞くこと、そして話すことを同時に行うことができます",
+      "Link": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+      "Published": "2026-12-18T20:16:35Z",
+      "Source": "Android Authority",
+      "Category": "OpenAI",
+      "Summary": "ChatGPT の新しい音声モデルは、見ること、聞くこと、そして話すことを同時に行うことができます\n\nChatGPT の新しい GPT-Live-1.2 モデルは、ネイティブの全二重ビデオ サポートにより、同時に見る、聞く、話すことができます。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nChatGPT の新しい音声モデルは、見ること、聞くこと、そして話すことを同時に行うことができます\n\nカランディープ・シン・オベロイ • 2026 年 12 月 18 日 — 午後 3 時 16 分（東部標準時）\n\n• Edgar Cervantes / Android の権威 Google で Android の権威をさらに獲得\n\nTL;DR OpenAI の GPT-Live-1.2 は、カメラや画面を一度に聞いたり、話したり、見ることができる最初のモデルです。\n\nこれは現在、有料加入者向けの ChatGPT のデフォルトの音声モデルであり、プラス メニューからビデオまたは画面共有を開始できます。\n\n無料ユーザーは代わりに GPT-Live-1.2 Quip を入手します。これにより、インテリジェンスと音声認識が向上しますが、ネイティブの全二重ビデオがありません。\n\nOpenAI は、ネイティブ全二重ビデオ サポートを提供する最初のモデルである GPT‑Live‑1.2 を展開しています。ここでの「二重」とは、双方向ストリーミングをサポートするモデルの機能を指します。ユーザーが順番に話すトランシーバーのようなアプローチを必要とした初期の AI モデルとは異なり、GPT-Live-1.2 のネイティブ全二重ビデオは、モデルが同時にユーザーの声を聞き、話しかけ、スマートフォンのカメラが向けられているものを登録して処理できることを意味します。\n\n参考までに、これは OpenAI の最初の全二重モデルではありません。 7 月にリリースされたオリジナルの GPT‑Live は、同時に聞くことと話すことができる最初…",
+      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg"
+    },
+    {
+      "Title": "Nvidia取締役会は、ジェンセン・フアン氏が辞任した翌日にトランプ政権と話をしたと議会に報告した",
+      "Link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "Published": "2026-12-18T20:02:02Z",
+      "Source": "Tom's Hardware",
+      "Category": "Tech Industry",
+      "Summary": "Nvidia取締役会は、ジェンセン・フアン氏が辞任した翌日にトランプ政権と話をしたと議会に報告した\n\n後継者計画を後退させた黄氏に代わる明確な人材はいなかった。\n\nNvidia取締役会は、ジェンセン・フアン氏辞任の翌日にトランプ政権と話をしたと議会に報告—書簡は、取締役会が公に反対の立場を表明した後でもフアン氏の復帰を計画していることを示唆している\n\n後継者計画を後退させた黄氏に代わる明確な人材はいなかった。\n\n(画像クレジット: Getty Images ) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n5 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する Nvidia の取締役会は、会社の将来を懸念し、明確な後任がいなかったため、ジェンセン フアン氏を CEO に復帰させたと議会に伝えました。同理事会はまた、トランプ氏辞任の翌日からトランプ政権当局者ら…",
+      "ImageURL": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-2560-80.jpg"
+    },
+    {
+      "Title": "Google、水素に代わるより高速で効率的なモデル、Gemini Helium を発表",
+      "Link": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+      "Published": "2026-12-18T19:38:56Z",
+      "Source": "Android Authority",
+      "Category": "Google Gemini",
+      "Summary": "Google、水素に代わるより高速で効率的なモデル、Gemini Helium を発表\n\nGoogleは、最新のAIモデルGemini Heliumの発売を発表した。 Geminiアプリで利用可能になります。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nGoogle、水素に代わるより高速で効率的なモデル、Gemini Helium を発表\n\nライアン・マクニール • 2026 年 12 月 18 日 — 午後 2 時 38 分（東部標準時）\n\n• Google Google で Android の権威をさらに獲得\n\nGemini Helium は本日より世界中で展開されます。\n\nヘリウムは、Gemini Hydrogren と比較して、より低いレイテンシとコストでより強力なパフォーマンスを提供すると言われています。\n\nGoogle の最新モデルの料金は、100 万トークンのコンテキスト ウィンドウで、入力トークン 100 万あたり 1.50 ドル、出力トークン 100 万あたり 7.50 ドルです。\n\n今週初め、Google は ChatGPT Dots と Claude Duet に対する同社の答えである Gemini Agent を公開しました。 Google は、エージェントのベースとして新しい AI モデルを使用しています。その AI モデルは Gemini Helium と呼ばれ、今日から世界中で展開されます。\n\nGoogle は新しいブログ投稿で、大容量のワークロード、並列サブエージェント、および複雑な日常タスクの速度と効率を考慮して設計された Gemini Helium を紹介しました。ヘリウムは、ジェミニ水素と比較して、待ち時間とコストが低く、より優れたパフォーマンスを提供すると言われています。また、大規模なモデルでは遅すぎる、またはコストがかかるツール呼び出しを処理するようにも構築されています。\n\nテクノロジー大手は、このモデルが、出力トークンの使用量を 40% 削減しなが…",
+      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/12/Gemini-Helium.jpg"
+    },
+    {
+      "Title": "HBOの新番組「ハリー・ポッター」がクリスマスに初登場",
+      "Link": "https://goodereader.com/blog/technology/new-harry-potter-hbo-show-debuts-on-christmas/",
+      "Published": "2026-12-18T19:37:09Z",
+      "Source": "Good e-Reader",
+      "Category": "harry potter tv show",
+      "Summary": "HBOの新番組「ハリー・ポッター」がクリスマスに初登場\n\nJ. K. ローリングの最初の本を基にしたテレビ番組「ハリー・ポッター」がクリスマスの日にカナダの HBO Max と Crave で開始されます。\n\n新しい HBO オリジナル シリーズ『ハリー・ポッターと賢者の石』の最初のシーズンは、2026 年 12 月 25 日に米国では HBO Max サブスクリプション、カナダでは Crave で初放送されます。 J. K. ローリングの小説の 1 つを各シーズンでカバーする、10 年にわたる忠実な改作として計画されました。 2 話のデビューに続き、8 話構成の第 1 シーズンのうち残りの 6 話が毎週日曜日に公開されます。\n\nハリー・ポッター テレビ シリーズに対する初期の反応は、クリスマスの公開に先立って最初の 2 つのエピソードが 12 月 16 日にロンドンでプレミア上映されたことを受けて、おおむね熱狂的なものとなっています。完全な批判的なレビューは依然として禁止されているが、VarietyやColliderなどのメディアの出席者は、J.K.の忠実な順守としてシリーズを広く賞賛した。ローリングの小説と、それを舞台にした高級テレビ番組。新人のドミニク・マクラフリンは、ハリーの生意気で嫌味な本の性格とその感情の深さを表現したことで特に高い評価を集めており、パパ・エッシードゥのセブルス・スネイプ役のデビュー作は、彼のキャスティングをめぐる以前のネット上の議論にも関わらず、その夜最も大きな拍手を獲得したと伝えられている。\n\n8話構成のファーストシーズンが映画よりも原作に忠実に準拠しているかどうかはまだ分からない。テレビ シリーズでは、元の映画の焼き直しではなく、脇役に多くの時間を費やすことがよくあります。\n\nMichael Kozlowski Good e-Reader 編集長 | michael@goodereader.com Michael Kozlowski は Good e-Reader の編集長で、過去 15 年間オーディオブックと電子書籍リーダーについて執…",
+      "ImageURL": "https://media.goodereader.com/blog/uploads/images/2026/12/18143539/img-6409.jpg"
+    },
+    {
+      "Title": "Kindle Recaps が Kindle for Android で利用可能になりました",
+      "Link": "https://goodereader.com/blog/kindle/kindle-recaps-is-now-available-for-kindle-for-android/",
+      "Published": "2026-12-18T19:21:14Z",
+      "Source": "Good e-Reader",
+      "Category": "kindle recaps android",
+      "Summary": "Kindle Recaps が Kindle for Android で利用可能になりました\n\nAmazon Kindle Recaps が Kindle for Android で利用できるようになりました。このアプリは、本の短いプロットとキャラクターアークの復習を生成する AI 機能用に更新されました。\n\nKindle の要約には、これまでのストーリーで読んだところまでのネタバレなしの復習が含まれており、何千もの人気のフィクション タイトルで利用できます。ミステリー、スリラー、または壮大なファンタジー シリーズの最新作を楽しんでいる場合でも、ストーリーラインやキャラクター アークを簡単に復習できるため、章を遡ることなく、これまでよりも簡単に、魅了された世界やキャラクターに戻ることができます。米国では、書籍全体の要約が Kindle デバイス、Kindle iOS で入手可能であり、Kindle Android アプリでもリリースされたばかりです。\n\nKindle Recaps は AI 支援の Amazon 機能で、テレビ番組の前の「以前は…」コーナーのように、シリーズ内の書籍の短いプロットと登場人物の復習を生成します。 Amazon は、生成 AI とモデレーターを組み合わせて、何千ものベストセラーの英語シリーズにわたって購入または借りたタイトルの概要を作成します。\n\nMichael Kozlowski Good e-Reader 編集長 | michael@goodereader.com Michael Kozlowski は Good e-Reader の編集長で、過去 15 年間オーディオブックと電子書籍リーダーについて執筆しています。 CBC、CNET、Engadget、ハフィントンポスト、ニューヨークタイムズなどの新聞やウェブサイトが彼の記事を取り上げました。彼はカナダのブリティッシュコロンビア州バンクーバーに住んでいます。",
+      "ImageURL": "https://goodereader.com/blog/uploads/images/2026/12/askthisbookdec2026-1600.gif"
+    },
+    {
+      "Title": "『ペルソナ 4 リバイバル』PC のシステム要件が 2 月の発売に先立って明らかに",
+      "Link": "https://www.kitguru.net/gaming/joao-silva/persona-4-revival-pc-system-requirements-revealed-ahead-of-february-launch/",
+      "Published": "2026-12-18T18:51:53Z",
+      "Source": "KitGuru",
+      "Category": "System Requirements",
+      "Summary": "『ペルソナ 4 リバイバル』PC のシステム要件が 2 月の発売に先立って明らかに\n\nペルソナ 4 は、アトラスの長寿 RPG シリーズの中でも依然としてファンに人気の作品であり、ペルソナ 3 リロードの成功を受けて、今後のリメイク版にも多くの期待が寄せられています。 『ペルソナ 4 リバイバル』の発売が数か月後に迫る中、アトラスはゲームの公式 PC システム要件を明らかにし、高設定で 60fps で 1080p ゲームを行うには RTX 3070 Ti または RX 6750 XT を推奨しています。\n\n『ペルソナ 4 リバイバル』PC のシステム要件が 2 月の発売に先立って明らかに\n\nジョアン シルバ 24 時間前 ソフトウェアとゲーム\n\nペルソナ 4 は、アトラスの長寿 RPG シリーズの中でも依然としてファンに人気の作品であり、ペルソナ 3 リロードの成功を受けて、今後のリメイク版にも多くの期待が寄せられています。 『ペルソナ 4 リバイバル』の発売が数か月後に迫る中、アトラスはゲームの公式 PC システム要件を明らかにし、高設定で 60fps で 1080p ゲームを行うには RTX 3070 Ti または RX 6750 XT を推奨しています。リメイク版では、ストーリーの中心となる殺人事件の謎はそのままに、グラフィック、サウンド、ゲームプレイが改善され、オリジナルの『ペルソナ 4』が最新の状態にアップデートされています。日本の田舎町イナバを舞台に、プレイヤーは友情を築き、ダンジョンを探索し、超自然的な敵と戦いながら、一連の不可解な死を調査します。 Like Persona 3 Reload, the aim is to introduce a classic entry in the series to a new generation of players. You can see the full PC system requirements for Persona 4 Revival below: Minimum (1080p, Low setti…",
+      "ImageURL": "https://www.kitguru.net/wp-content/uploads/2026/12/capsule_616x353-1.jpg"
+    },
+    {
+      "Title": "8BitDo が Hartmut Esslinger と提携して Riviera キーボードとマウスのセットを開発",
+      "Link": "https://www.kitguru.net/peripherals/keyboards/joao-silva/8bitdo-teams-up-with-hartmut-esslinger-for-riviera-keyboard-and-mouse-set/",
+      "Published": "2026-12-18T18:46:48Z",
+      "Source": "KitGuru",
+      "Category": "Wireless Mouse",
+      "Summary": "8BitDo が Hartmut Esslinger と提携して Riviera キーボードとマウスのセットを開発\n\n8BitDo は、有名な工業デザイナーの Hartmut Esslinger と協力して、Riviera キーボードとマウスのセットを作成しました。 1950 年代のリビエラ車のスタイルにインスピレーションを得た新しい周辺機器は、スカイブルー、クリーム色、バーガンディ仕上げとメタリックなアクセントを組み合わせた、独特のレトロなデザインが特徴です。\n\n8BitDo が Hartmut Esslinger と提携して Riviera キーボードとマウスのセットを開発\n\nJoão Silva 24 時間前 キーボード、マウス\n\n8BitDo は、有名な工業デザイナーの Hartmut Esslinger と協力して、Riviera キーボードとマウスのセットを作成しました。 1950 年代のリビエラ車のスタイルにインスピレーションを得た新しい周辺機器は、スカイブルー、クリーム色、バーガンディ仕上げとメタリックなアクセントを組み合わせた、独特のレトロなデザインが特徴です。カエルデザインの創始者であるエスリンガー氏は、1980年代にアップルで働き、同社の白雪姫デザイン言語の確立に貢献したことで最もよく知られている。 Riviera キーボードは、ガスケット取り付け設計の 87 キー レイアウト、Huano と共同開発したホットスワップ可能なリニア スイッチ、および PBT キーキャップを備えています。専用のノブと機能ボタンを備えた金属製のコントロールパネルも含まれています。対応するワイヤレス マウスは、両手利きのデザイン、金属製スクロール ホイール、Huano マイクロスイッチを備えています。どちらの周辺機器も Bluetooth、2.4GHz ワイヤレスおよび有線 USB-C 接続をサポートしており、キーボード内に共有ワイヤレス レシーバーが格納されています。バッテリー寿命はキーボードで最大 600 時間、マウスで最大 60 時間です。 Riviera セットに…",
+      "ImageURL": "https://www.kitguru.net/wp-content/uploads/2026/12/05-l.jpg"
+    },
+    {
+      "Title": "Motorola の Razr Flex 27 は、これまでで最高の実写画像で注目を集めています",
+      "Link": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
+      "Published": "2026-12-18T18:31:37Z",
+      "Source": "Android Authority",
+      "Category": "Motorola Razr",
+      "Summary": "Motorola の Razr Flex 27 は、これまでで最高の実写画像で注目を集めています\n\n新しい Motorola Razr Flex 27 の写真では、両方のカラーウェイ、テクスチャー仕上げ、そしてバンドルされる可能性のある保護ケースを紹介しています。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nMotorola の Razr Flex 27 は、これまでで最高の実写画像で注目を集めています\n\nカランディープ・シン・オベロイ • 2026 年 12 月 18 日 — 午後 1 時 31 分（東部標準時）\n\n• X / Evan Blass Google で Android の権威をさらに獲得\n\nTL;DR 新しい高解像度のリーク画像には、噂のカラーウェイ、コリアンダーとダークボタニカルの両方で Motorola Razr Flex 27 が示されています。\n\nリークには、折りたたみ式製品にバンドルされる可能性のあるファーストパーティのケースも示されています。\n\n伝えられるところによると、この折りたたみ式モデルには、折り目がほとんど見えない6.92インチのインナーディスプレイと5,000mAhのバッテリーが搭載されています。\n\nMotorola Razr Flex 27 の実物画像の新鮮なバッチがオンラインに登場しました。より良い画像がオンラインに流出するたびにこのようなことを言うのはわかっていますが、これらはおそらく実際に、噂の両方のカラーウェイで幅広の折りたたみ式としてはこれまでで最高の外観を提供します。\n\n新しい携帯電話の画像に加えて、今後の折りたたみ式携帯電話にバンドルされる可能性が高いデバイスのファーストパーティ製ケースもよく見ました。\n\n新しい画像のバッチは、Weibo で画像を共有した中国のテクノロジーブロガー Xiaobai Review (MyDrivers 経由) のご好意で提供されました。私たちはこれまでにこの折りたたみ式モデルをレンダリングや実際の画像で見て…",
+      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/12/Motorola-Razr-Flex-2027-hands-on-copy.jpg"
+    },
+    {
+      "Title": "NVIDIA の GeForce RTX 3070 Ti が、再利用された RTX 3080 Ti ダイとともに中国のストアに戻ります",
+      "Link": "https://www.techpowerup.com/355947/nvidias-geforce-rtx-3070-ti-returns-to-chinese-stores-with-repurposed-rtx-3080-ti-dies",
+      "Published": "2026-12-18T18:31:21Z",
+      "Source": "TechPowerUp",
+      "Category": "",
+      "Summary": "NVIDIA の GeForce RTX 3070 Ti が、再利用された RTX 3080 Ti ダイとともに中国のストアに戻ります\n\n数日前、NVIDIA の GeForce RTX 3070 Ti グラフィックス カードが店頭に戻ってくることを知りました。今日、この GPU SKU がすでに JD などの中国のストアに掲載されており、実際に何が入っているかについての情報が記載されていることがわかりました。 Pinduoduo と JD では、Gainward が自社のリストを掲載していることがわかります。\n\nNVIDIA の GeForce RTX 3070 Ti が、再利用された RTX 3080 Ti ダイとともに中国のストアに戻ります\n\n2026 年 11 月 13 日 NVIDIA が AI スタートアップに資金を提供して GPU を購入することで、希少性を操作したとされる (84)\n\n2026 年 11 月 3 日 NVIDIA GeForce RTX 50 シリーズ、今週最大 500 ドルの値上げが予定 (89)\n\n2026 年 10 月 25 日 GeForce のロック解除: 改造者が RTX 20、RTX 30、および RTX 40 のコンピューティング パフォーマンスを最大 2 倍に向上 (59)\n\n2026 年 3 月 30 日 NVIDIA が、RT パフォーマンスを大幅に向上させた Rubin ベースの GeForce RTX 60 シリーズをリリース (164)\n\n2026 年 1 月 16 日 NVIDIA が GeForce RTX 5070 Ti の生産を終了、RTX 5060 Ti 16 GB Next (210) と伝えられる\n\n2026 年 10 月 10 日 NVIDIA が RTX 5090 を終了、ワークステーション GPU 用に GB202 シリコンを確保 (228)\n\n2026 年 7 月 10 日 NVIDIA が GeForce RTX 5090 SE グラフィックス カードを準備 (185)\n\n2026 年 …",
+      "ImageURL": "https://www.techpowerup.com/img/PUnnJ0vb1sjHGFxC.jpg"
+    },
+    {
+      "Title": "サムスンはGalaxy Z Fold 8でフレックスモードを省略したが、この非公式アプリでフレックスモードが復活した",
+      "Link": "https://www.androidauthority.com/galaxy-z-fold-8-flex-mode-unofficial-app-3748266/",
+      "Published": "2026-12-18T18:30:04Z",
+      "Source": "Android Authority",
+      "Category": "Samsung Galaxy Z Fold 8",
+      "Summary": "サムスンはGalaxy Z Fold 8でフレックスモードを省略したが、この非公式アプリでフレックスモードが復活した\n\nGalaxy Z Fold 8はFlexモードをサポートしていませんが、「Flex You」と呼ばれる非公式アプリにより、いくつかの追加機能が復活します。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nサムスンはGalaxy Z Fold 8でフレックスモードを省略したが、この非公式アプリでフレックスモードが復活した\n\nトゥシャール・メータ • 2026 年 12 月 18 日 — 午後 1 時 30 分（東部標準時）\n\n4 • Tushar Mehta / Android の権威 Google で Android の権威をさらに獲得\n\nTL;DR 「Nice to Flex You」と呼ばれるアプリは、公式機能のない Galaxy Z Fold 8 に非公式に Flex モードをもたらします。\n\nヒンジ センサー データを使用して約 90 度で自動的にトリガーされ、基本的にどのアプリでも動作します。\n\n無料で広告はなく、他の Samsung 製折りたたみ式デバイスの公式 Flex モード以上のことを実現できる優れた柔軟性を提供します。\n\nこのアプリは現在、Play ストア経由での利用が承認される前にテスト中です。\n\n発売時、サムスンは幅広のGalaxy Z Fold 8と背の高いZ Fold 8 Ultraを明確に区別し、実用性の重複を最小限に抑えました。 Fold 8 は、特に外出先でマルチタスクを行うのではなく、コンテンツの消費、読書、ブラウジングのためのデバイスとして販売されています。また、新しいデザインでは、Samsung は Fold 8 をより少ない力で展開できる、よりスムーズなヒンジに移行しました。しかし、これにより、ブックスタイルの折りたたみ式デバイスに特徴的な機能であるフレックス モードが失われてしまいました。\n\nご存じないかもしれませんが、フレックス モ…",
+      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/12/Fold-8-Flex-Mode-app-2.jpg"
+    },
     {
       "Title": "Phanteks EX6 ケースレビューとベンチマーク: 熱とビルド品質",
       "Link": "http://gamersnexus.net/cases/phanteks-ex6-case-review-benchmarks-thermals-build-quality",
@@ -5115,15 +5250,6 @@
       "ImageURL": ""
     },
     {
-      "Title": "日本では消費者向け外付けSSDの価格が最大60％下落",
-      "Link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
-      "Published": "2026-12-17T20:00:00Z",
-      "Source": "Tom's Hardware",
-      "Category": "Storage",
-      "Summary": "日本では消費者向け外付けSSDの価格が最大60％下落\n\nただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。\n\n日本では消費者向け外付け SSD 価格が最大 60% 下落 — バッファローは供給過剰を受けて 30 台のドライブを削減、ただし価格は依然として AI 以前の水準をはるかに上回っている\n\nただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。\n\n(画像クレジット: Tom’s Hardware) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する TLC 512Gb ウェーハのスポット価格の 20% 値下げを受けて、バッファローは外付け SSD の価格を最大 60% 値下げすると発表しました。 12 月 16 日に実施された値下げは、日本でのみ販売される 3…",
-      "ImageURL": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg"
-    },
-    {
       "Title": "マイクロン、ニューヨーク州に250億ドルのHBMパッケージング施設を発表",
       "Link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
       "Published": "2026-12-17T20:00:00Z",
@@ -5131,6 +5257,15 @@
       "Category": "Manufacturing",
       "Summary": "マイクロン、ニューヨーク州に250億ドルのHBMパッケージング施設を発表\n\nまた、2028年までにウルフスピード社のクリーンルームスペースをパイロット生産ライン用にリースする予定だ。\n\nマイクロン、ニューヨーク州に250億ドル規模のHBMパッケージング施設を発表 - 施設は2031年に生産を開始し、18,000人の雇用を創出する予定\n\nまた、2028年までにウルフスピード社のクリーンルームスペースをパイロット生産ライン用にリースする予定だ。\n\n(画像クレジット: Getty Images ) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する マイクロンは、高帯域幅メモリ チップに焦点を当てたパッケージング施設をニューヨーク州マーシーに建設するために 250 億ドルを投じると発表しました。この工場では 203…",
       "ImageURL": "https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png"
+    },
+    {
+      "Title": "日本では消費者向け外付けSSDの価格が最大60％下落",
+      "Link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+      "Published": "2026-12-17T20:00:00Z",
+      "Source": "Tom's Hardware",
+      "Category": "Storage",
+      "Summary": "日本では消費者向け外付けSSDの価格が最大60％下落\n\nただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。\n\n日本では消費者向け外付け SSD 価格が最大 60% 下落 — バッファローは供給過剰を受けて 30 台のドライブを削減、ただし価格は依然として AI 以前の水準をはるかに上回っている\n\nただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。\n\n(画像クレジット: Tom’s Hardware) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する TLC 512Gb ウェーハのスポット価格の 20% 値下げを受けて、バッファローは外付け SSD の価格を最大 60% 値下げすると発表しました。 12 月 16 日に実施された値下げは、日本でのみ販売される 3…",
+      "ImageURL": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg"
     },
     {
       "Title": "Motorolaの次期Moto G Powerが新たなリークで暴露される",
@@ -7590,15 +7725,6 @@
       "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2026/09/lavender-photos-android-app-1.jpg"
     },
     {
-      "Title": "開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有",
-      "Link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
-      "Published": "2026-12-09T10:00:00Z",
-      "Source": "Tom's Hardware",
-      "Category": "Maker and STEM",
-      "Summary": "開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有\n\nドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。\n\n開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有\n\nドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。\n\n(画像クレジット: Getty Images ) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する ドローンによる配達はかつては多くのジョー…",
-      "ImageURL": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"
-    },
-    {
       "Title": "AI lab がブロック解像度で Minecraft の世界を作成するための生成 AI を開発",
       "Link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
       "Published": "2026-12-09T10:00:00Z",
@@ -7606,6 +7732,15 @@
       "Category": "Tech Industry",
       "Summary": "AI lab がブロック解像度で Minecraft の世界を作成するための生成 AI を開発\n\nDream-Cubed は、画像、ビデオ、テキストの作成と同様に、インタラクティブ 3D 環境でも生成 AI を活用できるようにしたいと考えています。\n\nAI ラボは、ブロック解像度で Minecraft の世界を作成するための生成 AI を開発 — Dream-Cubed は大規模なデータセットであり、数十億個の立方体でトレーニングされたモデルです\n\nDream-Cubed は、画像、ビデオ、テキストの作成と同様に、インタラクティブ 3D 環境でも生成 AI を活用できるようにしたいと考えています。\n\n（画像クレジット：Sakana AI ） {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n3 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 生成 AI テク…",
       "ImageURL": "https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"
+    },
+    {
+      "Title": "開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有",
+      "Link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+      "Published": "2026-12-09T10:00:00Z",
+      "Source": "Tom's Hardware",
+      "Category": "Maker and STEM",
+      "Summary": "開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有\n\nドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。\n\n開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有\n\nドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。\n\n(画像クレジット: Getty Images ) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する ドローンによる配達はかつては多くのジョー…",
+      "ImageURL": "https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"
     },
     {
       "Title": "Outlook クラシック ユーザーは 2027 年の強制移行の弾丸を回避します",
@@ -8580,15 +8715,6 @@
       "ImageURL": "https://www.techpowerup.com/img/yPyD2IKdEYcf5hd1.jpg"
     },
     {
-      "Title": "自家製ターボポンプで溶けない",
-      "Link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
-      "Published": "2026-12-05T21:00:00Z",
-      "Source": "Hackaday",
-      "Category": "turbopump",
-      "Summary": "自家製ターボポンプで溶けない\n\nターボポンプは、エンジン、熱シールド、バルブなどのコンポーネントほど注目されていませんが、ロケットの設計が最も難しい部品の 1 つです。ターボポンプがロケットの一部を燃焼させる…\n\nターボポンプは、エンジン、熱シールド、バルブなどのコンポーネントほど注目されていませんが、ロケットの設計が最も難しい部品の 1 つです。ターボポンプはロケットの推進剤の一部を燃焼させ、その排気ガスを利用してタービンを駆動し、タービンが推進剤ポンプを駆動します。このようなシステムの設計に伴うエンジニアリング上の多大な課題にもかかわらず、[Integza] は、冷却剤を溶解しない程度の速さで冷却剤を送り出す小型ターボポンプを構築することに成功しました。\n\n高性能ターボポンプの設計における最大の困難は、単純に温度勾配です。タービンは燃焼排気ガスと接触し、一方、ポンプはドライブシャフトの反対側で極低温推進剤と接触します。サターンVのターボポンプの場合、その差は約1,000℃でした。このような温度によって引き起こされる熱膨張にもかかわらず、数千 RPM で回転するさまざまなローターは、激しい自己破壊を避けるために中心に位置しバランスを保つ必要があります。 [Integza] の場合、使用する流体によって問題が若干単純化されます。推進剤をポンプで送り込むのではなく、冷却水だけをポンプで送り、プロパンを圧縮空気で燃焼させます。\n\n燃焼室やタービンを含むアセンブリの大部分は真鍮から CNC 機械加工されており、真鍮は排気ガスの温度よりかなり低い温度で溶けます。したがって、水は安全範囲内に十分に保たれるように計算された速度でアセンブリを通して直接ポンプで汲み上げられます。このアセンブリには、燃焼室、ステーター、タービン、ポンプという 4 つの主要コンポーネントがあります。ステーターは燃焼室とタービンの間に位置し、その外縁に沿ってロケット ノズルの形をした一連の溝があり、タービンを通過する前に排気を加速します。 3D プリントしたプロトタイプのパフォーマンスは精彩を欠いていました…",
-      "ImageURL": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png"
-    },
-    {
       "Title": "Best Buy、ラップトップの保証修理中に 4TB Samsung SSD を持ち出したとして告発",
       "Link": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
       "Published": "2026-12-05T21:00:00Z",
@@ -8596,6 +8722,15 @@
       "Category": "Storage",
       "Summary": "Best Buy、ラップトップの保証修理中に 4TB Samsung SSD を持ち出したとして告発\n\n驚くべき高額な修理。\n\nBest Buy、ノートパソコンの保証修理中に 4TB Samsung SSD を持ち去ったとして告発 — 顧客がハードウェアの紛失に関して警察に報告書を提出\n\n(画像クレジット: Tom's Hardware) {alert('リンクがコピーされました')}).catch(err =\u003e {console.error('コピーに失敗しました: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case\" aria-label=\"リンクをコピー\" role=\"menuitem\" data-analytics-id=\"article-social\" Analytics-label=\"utility-bar-social-share-copy-link\" Analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"\u003e リンクをコピー\n\n8 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する Reddit ユーザーは、Asus ゲーミング ラップトップを Best Buy に保証修理のために送った後、4TB Samsung M.2 SSD を紛失したと主張しています。顧客によると、小売業者は元の 1TB SSD が取り付けられた 2025 Asus ROG Zephyrus G16 を返品したが、ラップトップの…",
       "ImageURL": "https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1999-80.jpg"
+    },
+    {
+      "Title": "自家製ターボポンプで溶けない",
+      "Link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+      "Published": "2026-12-05T21:00:00Z",
+      "Source": "Hackaday",
+      "Category": "turbopump",
+      "Summary": "自家製ターボポンプで溶けない\n\nターボポンプは、エンジン、熱シールド、バルブなどのコンポーネントほど注目されていませんが、ロケットの設計が最も難しい部品の 1 つです。ターボポンプがロケットの一部を燃焼させる…\n\nターボポンプは、エンジン、熱シールド、バルブなどのコンポーネントほど注目されていませんが、ロケットの設計が最も難しい部品の 1 つです。ターボポンプはロケットの推進剤の一部を燃焼させ、その排気ガスを利用してタービンを駆動し、タービンが推進剤ポンプを駆動します。このようなシステムの設計に伴うエンジニアリング上の多大な課題にもかかわらず、[Integza] は、冷却剤を溶解しない程度の速さで冷却剤を送り出す小型ターボポンプを構築することに成功しました。\n\n高性能ターボポンプの設計における最大の困難は、単純に温度勾配です。タービンは燃焼排気ガスと接触し、一方、ポンプはドライブシャフトの反対側で極低温推進剤と接触します。サターンVのターボポンプの場合、その差は約1,000℃でした。このような温度によって引き起こされる熱膨張にもかかわらず、数千 RPM で回転するさまざまなローターは、激しい自己破壊を避けるために中心に位置しバランスを保つ必要があります。 [Integza] の場合、使用する流体によって問題が若干単純化されます。推進剤をポンプで送り込むのではなく、冷却水だけをポンプで送り、プロパンを圧縮空気で燃焼させます。\n\n燃焼室やタービンを含むアセンブリの大部分は真鍮から CNC 機械加工されており、真鍮は排気ガスの温度よりかなり低い温度で溶けます。したがって、水は安全範囲内に十分に保たれるように計算された速度でアセンブリを通して直接ポンプで汲み上げられます。このアセンブリには、燃焼室、ステーター、タービン、ポンプという 4 つの主要コンポーネントがあります。ステーターは燃焼室とタービンの間に位置し、その外縁に沿ってロケット ノズルの形をした一連の溝があり、タービンを通過する前に排気を加速します。 3D プリントしたプロトタイプのパフォーマンスは精彩を欠いていました…",
+      "ImageURL": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png"
     },
     {
       "Title": "G.Skill がマルウェアを指すダウンロード リンク後に RGB ソフトウェアをプルする",
@@ -8866,141 +9001,6 @@
       "Category": "",
       "Summary": "",
       "ImageURL": ""
-    },
-    {
-      "Title": "Android 18’s dessert codename is a Japanese treat you’ve probably never tried",
-      "Link": "https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/",
-      "Published": "2026-12-05T08:48:51Z",
-      "Source": "Android Authority",
-      "Category": "Google",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "NVIDIA RTX 20 and 30 series GPUs get up to 15% more FPS with INT8 DLSS mod, developer claims",
-      "Link": "https://www.tweaktown.com/rss/click/news/115103/?c=news-mf",
-      "Published": "2026-12-05T08:34:15Z",
-      "Source": "TweakTown",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "Google just changed how Android 18 will be released, and here’s the full timeline",
-      "Link": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
-      "Published": "2026-12-05T07:33:51Z",
-      "Source": "Android Authority",
-      "Category": "Android 18",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "USB ドライブとしての磁気コア メモリ",
-      "Link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-      "Published": "2026-12-05T06:00:04Z",
-      "Source": "Hackaday",
-      "Category": "usb drive",
-      "Summary": "USB ドライブとしての磁気コア メモリ\n\n磁気コア メモリは、エレクトロニクス コンピューティングの最初の数十年間に誕生した魅力的なテクノロジーの 1 つであり、ずっと前に集積回路に取って代わられましたが、その後も継続されています…\n\n磁気コア メモリは、エレクトロニクス コンピューティングの最初の数十年間に生み出された魅力的なテクノロジーの 1 つであり、とっくの昔に集積回路に取って代わられましたが、依然として魅力を発揮し続けています。これを再作成するプロジェクトをいくつか見てきましたが、[LCLDIY] のプロジェクトほど多くのコアを備えたプロジェクトは思い出せません。\n\nこのアレイには 32 バイトのストレージ用に 256 個のコアがあり、小型織機で織られました。すべてのドライバー回路と RP2040 を備えたカスタム PCB に実装されており、メモリの内容を表示する LED アレイを備えたボックスに収められています。ただし、2040 年には、これらの 32 バイトをディスク ドライブとしてマウントするというトリックが登場します。小さなテキスト文字列を保存することは可能ですが、それ以外はあまり保存できません。また、それがどのようにフォーマットされているのかもわかりません。でも、それは本当にクールで、私たちはそれが気に入っています。\n\nすべてのファイルは上にリンクされている Hackaday.io ページにあり、ビルドはビデオの休憩の下に示されています。初期のプロトタイプでは、黒い塊のチップが取り付けられているのさえ見ることができます。これは私たちが見た最初の USB ドライブ コア メモリではありませんが、最大のものです。",
-      "ImageURL": "https://hackaday.com/wp-content/uploads/2026/12/core-memory-featured.jpg"
-    },
-    {
-      "Title": "Amazon Kindle クリックレビュー",
-      "Link": "https://goodereader.com/blog/kindle/amazon-kindle-click-review",
-      "Published": "2026-12-05T03:19:13Z",
-      "Source": "Good e-Reader",
-      "Category": "kindle remote",
-      "Summary": "Amazon Kindle クリックレビュー\n\nKindle Click は、Bluetooth 経由で Kindle に接続するワイヤレス ページめくりツールです。ペアリングすると、Kindle 画面に触れずにページをめくることができます。\n\n数年前、サードパーティ製の電子書籍リーダーのリモコンが BookTok で注目を集め、これに伴い Kobo や Boox などの競合他社が独自バージョンの周辺機器をリリースするようになりました。しかし、Kindle の Bluetooth プロトコルがロックダウンされているため、Kindle 所有者はほとんど運がありませんでした。唯一の選択肢は、デバイスの側面に取り付けて、リモート ボタンを押すとディスプレイを手動でタップするサードパーティのクリップオン アクセサリでした。ページを一方向にしかめくれず、画面の一部をブロックできるため、理想とは程遠いものでした。 Kindle クリックを入力してください。\n\nAmazon Kindle Click は、Amazon の公式 Bluetooth ページめくりリモコン (価格は約 34.99 米ドル / 47.99 カナダドル) で、画面に触れることなく、ページを前後にめくったり、フロントライトの明るさを調整したり、Kindle をスリープ状態にしたりすることができます。ディスプレイをタップして画面の一部をブロックする古いクリップ式リモコンとは異なり、Kindle Click は Bluetooth 経由で直接ペアリングし、ページを前後に移動できます。\n\nKindle Click の色は白 1 色のみで、ボタンはグレーです。デバイスの前面には 2 つのボタンがあります。ページを前後にめくったりします。メニューをスクロールするのにも使用できます。マンガや日本のグラフィックノベルを読むのが好きな方に朗報です。 Kindle の Kindle Click 設定では、前に進むボタンと戻るボタンを入れ替えることができます。\n\nフロントライトの明るさをその場で調整できる専用のサイドボタンがあり、両…",
-      "ImageURL": "https://media.goodereader.com/blog/uploads/images/2026/12/04220953/P1390657.JPG"
-    },
-    {
-      "Title": "This Acer 27-in OLED 1440p monitor can still be bought at its low Cyber Monday price of $269",
-      "Link": "https://www.tweaktown.com/rss/click/news/115112/?c=news-mf",
-      "Published": "2026-12-05T03:09:04Z",
-      "Source": "TweakTown",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "マトリックス LiDAR センサーと 6 DoF IMU、単一 PCB 上",
-      "Link": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
-      "Published": "2026-12-05T03:00:27Z",
-      "Source": "Hackaday",
-      "Category": "TOF",
-      "Summary": "マトリックス LiDAR センサーと 6 DoF IMU、単一 PCB 上\n\n[Remi De Coster] は、LiDAR マトリックス センサーと 6 軸慣性測定ユニット (IMU) を組み合わせた興味深いデバイスを備えており、両方を 1 つの低コスト ボードに統合し、単一の US…\n\n[Remi De Coster] は、LiDAR マトリックス センサーと 6 軸慣性測定ユニット (IMU) を組み合わせた興味深いデバイスを備えており、両方を 1 つの USB-C シリアル デバイスとして表示する 1 つの低コスト ボードに統合しています。 USB-LiDAR-VL53L9 は、ほぼすべてのハードウェアに取り付けるのに十分なほど小型かつ軽量です。\n\nこの機能の大部分は、55° x 42° の視野を持ち、5 cm ～ 8.8 メートルの距離を確実に感知できる VL53L9CX 3D LiDAR モジュールを使用できることにあります。この小型ボードは IMU と組み合わせることで、単一の USB-C 接続を通じて深度センシングと 3D での自身の位置の両方を提供します。\n\n空間の物理的なレイアウトを感知できることは、あらゆる種類の移動ロボットにとって役立ちます。 [Remi] のボードは、プラグアンドプレイの容易さを目指しており、生のセンサーとのインターフェースを必要としません。\n\nまた、さまざまな方法で使用できる柔軟性も備えています。下のビデオは、このボードを携帯電話に取り付け、センサーの読み取り値と携帯電話のカメラを使用してアパートの内部のモデルを構築することによって作成された 3D スキャナーを紹介しています。\n\n独自に構築したい場合は、設計の詳細はすべて GitHub リポジトリにありますが、既製のボードを希望する場合は、プロジェクトに注目してください。[Remi] は構築およびテストされたユニットの提供も検討しているためです。",
-      "ImageURL": "https://hackaday.com/wp-content/uploads/2026/12/assembly-banner.png"
-    },
-    {
-      "Title": "LGA1851クーラーはNova Lakeに引き継がれるはず、より多くのベンダーが確認",
-      "Link": "https://www.techpowerup.com/355505/lga1851-coolers-should-carry-over-to-nova-lake-more-vendors-confirm",
-      "Published": "2026-12-05T01:40:50Z",
-      "Source": "TechPowerUp",
-      "Category": "",
-      "Summary": "LGA1851クーラーはNova Lakeに引き継がれるはず、より多くのベンダーが確認\n\nNova Lake-S にアップグレードするには、間違いなく新しい LGA1954 マザーボードを購入する必要がありますが、現在の CPU クーラーはそのまま使用できるようです。いくつかのクーラー メーカーは、LGA1851 クーラーが LGA1954 と互換性があることを確認しており、ブラケットは引き継がれます。 MSI は X で確認し、次のように述べています。\n\nLGA1851クーラーはNova Lakeに引き継がれるはず、より多くのベンダーが確認\n\n2026 年 7 月 3 日 インテル、ゲーム向けに 108 MB bLLC キャッシュを備えた 2 つの 22 コア「Nova Lake-S」SKU を準備 (279)\n\n2026 年 6 月 26 日 Intel「Nova Lake-S」52 コア OC SKU が PL2 モードで 474 W を消費 (292)\n\n2026 年 10 月 1 日 28 コア 4970K BFC を搭載した Intel Core Ultra 4000「Nova Lake-S」ラインナップがリーク (103)\n\n2026 年 1 月 23 日 インテル Core Ultra シリーズ 4 「Nova Lake」プロセッサーが 2026 年後半に発売 (62)\n\n2026 年 11 月 21 日 28 コア インテル「Nova Lake-S」が 5.2 GHz で動作するテストに登場 (83)\n\n2026 年 8 月 29 日 インテル、内部ツールを通じて LGA1954 が「Nova Lake-S」プロセッサーのソケットであることを確認 (87)\n\n2026 年 11 月 25 日 Intel Core Ultra 4000「Nova Lake-S」の暫定スペックがリーク (82)\n\n2026 年 9 月 24 日 Thermal Grizzly が、Nova Lake-S CPU の LGA1954 サポートを備えた Mycro Pro ス…",
-      "ImageURL": "https://www.techpowerup.com/img/1h47TdcO624QPm8m.jpg"
-    },
-    {
-      "Title": "バイヤーの撤退により、グラフィックスカード出荷は2026年第3四半期に9.9%減少、AMDが優位性を獲得",
-      "Link": "https://www.techpowerup.com/355500/graphics-card-shipments-drop-9-9-in-q3-2026-as-buyers-pull-back-amd-gains-ground",
-      "Published": "2026-12-05T01:08:27Z",
-      "Source": "TechPowerUp",
-      "Category": "",
-      "Summary": "バイヤーの撤退により、グラフィックスカード出荷は2026年第3四半期に9.9%減少、AMDが優位性を獲得\n\nデスクトップAIBグラフィックスカードの出荷台数は2026年第2四半期に1,250万台と、2022年初頭以来の最高を記録した後、第3四半期には前四半期比9.9％減の1,120万台となり、前年同期比では6.6％減少した。ということで、先ほどのグラフィックスカードの買い占めみたいですね…。\n\nバイヤーの撤退により、グラフィックスカード出荷は2026年第3四半期に9.9%減少、AMDが優位性を獲得\n\n2026 年 11 月 13 日 NVIDIA が AI スタートアップに資金を提供して GPU を購入することで、希少性を操作したとされる (84)\n\n2026年10月1日 マイクロンCEO、2027年と2028年のメモリ供給は2026年よりもかなり逼迫すると語る (67)\n\n2026 年 8 月 29 日 Piston V タッチスクリーン Bazzite Mini PC がキックスターターでメーカー希望小売価格 799 ドルで発売 (7)\n\n2026 年 1 月 16 日 NVIDIA が GeForce RTX 5070 Ti の生産を終了、RTX 5060 Ti 16 GB Next (210) と伝えられる\n\n2025 年 12 月 31 日 AI 業界の需要のおかげで、2026 年に 5000 ドルの RTX 5090 GPU が登場するとリークが予測 (128)\n\n2026 年 10 月 10 日 NVIDIA が RTX 5090 を終了、ワークステーション GPU 用に GB202 シリコンを確保 (228)\n\n2026 年 11 月 13 日 AMD が数ヶ月ぶりにデスクトップ CPU シェアを失い、Intel が地歩を取り戻す (68)\n\n2026 年 9 月 11 日 価格が上昇し続けるにもかかわらず、ゲーマーは 2026 年第 2 四半期にこれまで以上に多くの GPU を購入 (181)\n\n2026 年 10 月 8 日 PC 出荷台数は 202…",
-      "ImageURL": "https://www.techpowerup.com/img/s52EHHOPfUZkUbcK.jpg"
-    },
-    {
-      "Title": "Veilguard was almost second in a new Dragon Age trilogy",
-      "Link": "https://www.tweaktown.com/rss/click/news/115111/?c=news-mf",
-      "Published": "2026-12-05T00:06:01Z",
-      "Source": "TweakTown",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "Android 18 Beta 1 が Pixel スマートフォン向けに驚きの早期デビューを果たし、新機能は次のとおりです",
-      "Link": "https://www.androidauthority.com/android-18-beta-1-3743142/",
-      "Published": "2026-12-04T20:43:46Z",
-      "Source": "Android Authority",
-      "Category": "Google",
-      "Summary": "Android 18 Beta 1 が Pixel スマートフォン向けに驚きの早期デビューを果たし、新機能は次のとおりです\n\n来年の Android の大型アップデートのテストを始めてみませんか? Android 18 Beta 1 のリリースの今日がチャンスです。\n\nAndroid Authority のアフィリエイト リンクにより、手数料が発生する場合があります。もっと詳しく知る。\n\nAndroid 18 Beta 1 は Pixel スマートフォン向けに驚きの早期デビューを果たし、新機能は次のとおりです\n\nStephen Schenck AssembleDebug • 2026 年 12 月 4 日 — 午後 3 時 43 分（東部標準時）\n\n2 • Hadlee Simons / Android Authority Google で Android Authority を追加: お気に入りに追加 Google Discover Google で Android Authority をさらに入手\n\nGoogle の最初の Android 18 ベータ リリースが、Pixel テスターにインストールできるようになりました。\n\nAndroid 18 Beta 1 は、Pixel 6a を除き、Pixel 7 以降の端末をサポートします。\n\nGoogleは、2月にプラットフォームの安定化を開始する前に、隔週のベータアップデートを継続します。\n\nAndroid 17 の最初のベータ版リリースは、2026 年がずっと先のこの 2 月までありませんでしたが、2027 年までまだ 1 か月の大半が残っているにもかかわらず、Google はすでに Android 18 Beta 1 の開発に着手しています。\n\n興味のあるユーザーは、Google の Android Beta for Pixel プログラムにデバイスを登録できます。 Pixel 7 以降では、工場出荷時のイメージと OTA アップデートもダウンロードできます。これは、Pixel 6a に続く最初の Android …",
-      "ImageURL": "https://www.androidauthority.com/wp-content/uploads/2024/02/Android-statue-at-MWC-2024.jpg"
-    },
-    {
-      "Title": "ロボ兵士スタートアップ、共同創業者の解雇と給与未払いで崩壊",
-      "Link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "Published": "2026-12-04T20:37:49Z",
-      "Source": "Ars Technica Gear \u0026 Gadgets",
-      "Category": "robots",
-      "Summary": "ロボ兵士スタートアップ、共同創業者の解雇と給与未払いで崩壊\n\n共同創設者の訴訟では、財団のCEOが「連続詐欺師」であると非難されている。\n\nテキスト設定 ストーリーテキスト サイズ 小 標準 大 幅 * 標準 ワイドリンク 標準 オレンジ * 購読者限定 詳細はこちら ナビゲーションを最小化 資金難により、人型ロボット会社が給与支払期日を逃し、CEO の高級住宅の購入に使用された会社ローンをめぐる経営陣の争いが引き起こされました。こうした展開は、エリック・トランプ氏が支援するロサンゼルスの新興企業ファウンデーション・フューチャー・インダストリーズにとって存続の危機を示唆しており、現代の戦場向けのロボット兵士を開発していると主張している。\n\nCNBCの報道によると、財団のCEO、サンカエット・パタック氏は11月25日、共同創設者のマイク・ルブラン氏と他の従業員4人を解雇した。匿名の情報筋がCNBCに語ったところによると、ルブラン氏は2025年に460万ドルの住宅を購入するためにパタック社が受けた企業ローンの返済と文書化を求めていたという。\n\nルブラン氏はこれに対し、12月3日にロサンゼルス高等裁判所に不当解雇訴訟を起こした。訴訟の中でルブラン氏は、パタック氏を融資について投資家に誤解を与えた「連続詐欺師」だと述べていると伝えられている。\n\nCNBCによると、3人目の共同創設者であるアルジュン・セティ氏も、彼のベンチャーキャピタル会社トライブ・キャピタルがスタートアップのリード投資家であるにもかかわらず、財団を去ったという。\n\nCNBCは以前、財団が10月30日までの給与期間に従業員に給与を支払わなかったことを受けて、指導部の乱闘が起きたと報じた。それ以来、財団は従業員に 1 か月分の未払い賃金を支払ったにもかかわらず、11 月 30 日の給与支払期日を逃したと伝えられています。 CNBC はまた、財団職員の健康保険が打ち切られたと報じた。\n\nルブラン氏やエリック・トランプ氏を含む財団の指導者や投資家らは、これまでに同社の人型ロボットの配備や米軍との契約とされるものについて…",
-      "ImageURL": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
-    },
-    {
-      "Title": "New Wolverine update adds permadeath, endless gauntlet mode, X-Men 97 skin",
-      "Link": "https://www.tweaktown.com/rss/click/news/115107/?c=news-mf",
-      "Published": "2026-12-04T20:32:14Z",
-      "Source": "TweakTown",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
-      "Link": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
-      "Published": "2026-12-04T20:17:58Z",
-      "Source": "TechPowerUp",
-      "Category": "",
-      "Summary": "",
-      "ImageURL": ""
-    },
-    {
-      "Title": "プレイ可能な LEGO PlayStation 1 が Kickstarter で全額出資",
-      "Link": "https://www.techpowerup.com/355492/playable-lego-playstation-1-fully-funded-on-kickstarter",
-      "Published": "2026-12-04T19:55:00Z",
-      "Source": "TechPowerUp",
-      "Category": "",
-      "Summary": "プレイ可能な LEGO PlayStation 1 が Kickstarter で全額出資\n\nLEGO の公式 PlayStation キットは通常、楽しい日曜日の午後とレトロな目新しさに過ぎませんが、Substance Labs による BrickStation と呼ばれるキックスターター プロジェクトは、LEGO PlayStation を完全に機能させ、互換性を十分に備えたドロップイン キットでその状況を変えたいと考えています。\n\nプレイ可能な LEGO PlayStation 1 が Kickstarter で全額出資\n\n2026 年 8 月 29 日 Piston V タッチスクリーン Bazzite Mini PC がキックスターターでメーカー希望小売価格 799 ドルで発売 (7)\n\n2026 年 9 月 30 日 新しい脱獄により、ほぼすべての PlayStation 5 モデルのロックが解除されます (10)\n\n2026 年 8 月 30 日 GTA 6 の公開後に PS5 Pro の在庫がなくなり、価格は 1,300 ドルに達しました (24)\n\n2026 年 11 月 20 日 GTA 6 のグリッチにより一人称 POV が可能になり、オープンソース アプリが DLSS 5 で 120 FPS を追加 (17)\n\n2026 年 5 月 18 日 インサイダーは、ソニーが PC ポートを廃止することを認めています: 「PC に登場するシングル プレーヤー ゲームは少なくなるでしょう。」 (135)\n\n2026 年 11 月 2 日 RPCS3 エミュレーターは進歩しています: 「ロード可能」カテゴリーは完全にクリアされました (11)\n\n2026 年 10 月 17 日 PS6 の RAM とストレージだけでソニーのコストは 680 ドル以上だとリーカーが主張 (46)\n\n2026 年 11 月 20 日 GTA VI は、30 FPS でも一部の PS5 コンソールにとって要求が高すぎることが判明 (26)\n\n2026 年 10 月 27 日 Re…",
-      "ImageURL": "https://www.techpowerup.com/img/QAuzRhHnJrgdneQi.jpg"
     }
   ]
 }
