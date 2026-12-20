@@ -1,6 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-<title>世界のハードウェア情報</title><description>PC自作・コンポーネント・モバイルの海外ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sat, 19 Dec 2026 22:06:32 +0000</lastBuildDate>
+<title>世界のハードウェア情報</title><description>PC自作・コンポーネント・モバイルの海外ニュース（直近3時間）</description><link>./</link><lastBuildDate>Sun, 20 Dec 2026 00:56:08 +0000</lastBuildDate>
+<item><title>WiiDot: Godot エンジンを任天堂 Wii に移植</title><link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link><guid isPermaLink="true">https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</guid><pubDate>Sat, 19 Dec 2026 12:00:06 +0000</pubDate><description><![CDATA[<p>WiiDot: Godot エンジンを任天堂 Wii に移植
+
+Godot ゲーム エンジンはかなり気の利いたオープンソース ゲーム エンジンですが、悲しいことに、任天堂 Wii ゲームの作成をサポートしていないという大きな欠陥が 1 つあります。幸いなことに、[wiidev87] はこれを修正するのに適していると判断しました。
+
+Godot ゲーム エンジンはかなり気の利いたオープンソース ゲーム エンジンですが、悲しいことに、任天堂 Wii ゲームの作成をサポートしていないという大きな欠陥が 1 つあります。幸いなことに、[wiidev87] は、Godot を PowerPC 750 ベースの Wii に移植する WiiDot プロジェクトを作成することで、このひどい省略を修正するのに適していると判断しました。
+
+最新の 0.4.1 リリースではまだアルファ リリースとみなされており、カスタム PC GLSL 画面グラフィックスや複雑なオーディオ機能などの高度な Godot 機能にいくつかの制限があります。また、この方法で実際に 3D グラフィックスを推進し始めたときに、どの程度うまく機能するかはまだテストされていませんが、これまでのテストでは、約 18 FPS で最大 100,000 個の三角形に到達できることが示されています。
+
+2012 年のシステムは著しく強力になっているため、Wii U への移植も計画されています。 WiiDot は Godot の GDScript システムをサポートしているため、既存の Godot プロジェクトの多くはそのままコンパイルでき、2006 年当時の Wii のハードウェアの範囲内でも十分に動作する可能性があります。</p><p><img src="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" alt="WiiDot: Godot エンジンを任天堂 Wii に移植"></p>]]></description><source url="https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg"/></item>
+<item><title>オープンソース ツールにより、AMD および Intel ゲーミング PC にマルチスレッド PhysX エフェクトが提供されます</title><link>https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration</link><guid isPermaLink="true">https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration</guid><pubDate>Sat, 19 Dec 2026 11:55:00 +0000</pubDate><description><![CDATA[<p>オープンソース ツールにより、AMD および Intel ゲーミング PC にマルチスレッド PhysX エフェクトが提供されます
+
+オープンソース コミュニティは、Nvidia が勝ち取ったことを再び実現します。
+
+オープンソース ツールにより、AMD および Intel のゲーム PC にマルチスレッド PhysX エフェクトが導入されます。Metro: Last Light が 245 FPS に向上し、GPU アクセラレーションを上回ります。
+
+もう一度言いますが、オープンソース コミュニティは Nvidia がやらないことをやります。
+
+(画像クレジット: Tom&#39;s Hardware) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する Borderlands 2 や Metro: Last Li…</p><p><img src="https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg" alt="オープンソース ツールにより、AMD および Intel ゲーミング PC にマルチスレッド PhysX エフェクトが提供されます"></p>]]></description><source url="https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/e7iTAiyvXRQXVZxbXASskX-1920-80.jpg"/></item>
+<item><title>科学者が胃液を動力源とする食用「ヌードルバッテリー」を構築</title><link>https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily</link><guid isPermaLink="true">https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily</guid><pubDate>Sat, 19 Dec 2026 11:30:00 +0000</pubDate><description><![CDATA[<p>科学者が胃液を動力源とする食用「ヌードルバッテリー」を構築
+
+それ
+
+科学者たちは胃液を動力源とする食用の「ヌードル電池」を構築 - 2インチの亜鉛と金のストランドはペースメーカーの1日に必要なエネルギーの18倍を蓄える
+
+錠剤に入るくらい小さいです。
+
+(画像クレジット: Getty Images) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 上海の復旦大学の材料科学者は、患者に「ヌードル電池」を摂取させることで埋め込み型デバイスに電力を供給する新しい方法を開発しました。 Ars Technica によると、「B ヌードル」は、向かい合って配置された亜鉛と金のストリップで構成された薄くて柔軟なストランドで、ゼラチンとアルギン酸塩の混合物で覆われており、磁気接点を介して埋め込み型デバイスに取り付けられ…</p><p><img src="https://cdn.mos.cms.futurecdn.net/qHQ4XosywhvBHeKTsXESMS-1920-80.png" alt="科学者が胃液を動力源とする食用「ヌードルバッテリー」を構築"></p>]]></description><source url="https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/qHQ4XosywhvBHeKTsXESMS-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/qHQ4XosywhvBHeKTsXESMS-1920-80.png"/></item>
+<item><title>無料のオープンソース ツールにより、210 MHz でスタックし、不可能な 752 W の電力測定値を記録した Nvidia ゲーミング ラップトップが復活します</title><link>https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps</link><guid isPermaLink="true">https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps</guid><pubDate>Sat, 19 Dec 2026 11:05:00 +0000</pubDate><description><![CDATA[<p>無料のオープンソース ツールにより、210 MHz でスタックし、不可能な 752 W の電力測定値を記録した Nvidia ゲーミング ラップトップが復活します
+
+開発者は、8 つのラップトップ ブランドに現れる障害を数か月かけて追跡しました。
+
+無料のオープンソース ツールにより、不可能な 752W の電力測定値で 210 MHz でスタックする Nvidia ゲーミング ラップトップが復活します。回避策には GPU フラッシュは必要ありません。ある所有者のゲームは 15 ～ 27 FPS から 69 ～ 115 FPS に向上しました。
+
+開発者は、8 つのラップトップ ブランドに現れる障害を数か月かけて追跡しました。
+
+(画像クレジット: Nvidia) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+1 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読…</p><p><img src="https://cdn.mos.cms.futurecdn.net/8TyBkdx4D7DUPLWjQRsSRC-1456-80.jpg" alt="無料のオープンソース ツールにより、210 MHz でスタックし、不可能な 752 W の電力測定値を記録した Nvidia ゲーミング ラップトップが復活します"></p>]]></description><source url="https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/8TyBkdx4D7DUPLWjQRsSRC-1456-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/8TyBkdx4D7DUPLWjQRsSRC-1456-80.jpg"/></item>
+<item><title>Your new phone might not be as new as you think. Here’s how to check</title><link>https://www.androidauthority.com/new-phone-hardware-checklist-3747401/</link><guid isPermaLink="true">https://www.androidauthority.com/new-phone-hardware-checklist-3747401/</guid><pubDate>Sat, 19 Dec 2026 11:00:01 +0000</pubDate><description><![CDATA[<p>Your new phone might not be as new as you think. Here’s how to check</p>]]></description><source url="https://www.androidauthority.com/new-phone-hardware-checklist-3747401/">Android Authority</source></item>
+<item><title>KitGuru Advent Calendar 19 日目: DeepCool 賞品 2 つのうち 1 つを獲得しましょう!</title><link>https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-19-win-one-of-two-deepcool-prizes/</link><guid isPermaLink="true">https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-19-win-one-of-two-deepcool-prizes/</guid><pubDate>Sat, 19 Dec 2026 10:59:30 +0000</pubDate><description><![CDATA[<p>KitGuru Advent Calendar 19 日目: DeepCool 賞品 2 つのうち 1 つを獲得しましょう!
+
+KitGuru Advent Calendar の 19 日目には、DeepCool と協力して 2 名の幸運な勝者に賞品を贈呈します。本日の優勝者 1 名には CH690 ケースと LT360 Vision AIO クーラーを含むバンドルが贈られ、次点の 1 名には AK700 VC エア クーラーが贈られます。
+
+KitGuru Advent Calendar 19 日目: DeepCool 賞品 2 つのうち 1 つを獲得しましょう!
+
+Matthew Wilson 14 時間前 コンペティション , 注目の発表 , 注目のテクノロジーニュース
+
+KitGuru Advent Calendar の 19 日目には、DeepCool と協力して 2 名の幸運な勝者に賞品を贈呈します。本日の優勝者 1 名には CH690 ケースと LT360 Vision AIO クーラーを含むバンドルが贈られ、次点の 1 名には AK700 VC エア クーラーが贈られます。 CH690 LCD は、パノラマ強化ガラス パネル、プリインストールされた 4 つの ARGB ファン、およびシステム モニタリングとカスタム ビジュアル用の 7 インチ スクリーンを備えた、主な勝者に PC の新しい家を提供します。また、4.5 インチの調整可能なディスプレイと 3 つの ARGB ファンを備えた 360mm AIO クーラーである LT360 Vision も受け取ります。 2 番目の勝者も除外されず、AK700 VC エア クーラーを持ち帰ります。このエア クーラーは、ベイパー チャンバー ベースと 7 本の銅製ヒート パイプを使用して CPU 温度を制御します。応募方法: この特典に応募するには、Facebook のコンテスト告知投稿 (こちら) にアクセスするだけです。コメントに、次の質問に対する回答を残してください – 空冷と液体冷却のどちらが好きですか?…</p><p><img src="https://www.kitguru.net/wp-content/uploads/2026/12/CH690-LCD.png" alt="KitGuru Advent Calendar 19 日目: DeepCool 賞品 2 つのうち 1 つを獲得しましょう!"></p>]]></description><source url="https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-19-win-one-of-two-deepcool-prizes/">KitGuru</source><media:content url="https://www.kitguru.net/wp-content/uploads/2026/12/CH690-LCD.png" medium="image"/><media:thumbnail url="https://www.kitguru.net/wp-content/uploads/2026/12/CH690-LCD.png"/></item>
+<item><title>Amazon Alexa Tablet 11 レビュー – 優れたディスプレイを備えた低価格タブレットがライバルにプレッシャーをかける</title><link>https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html</guid><pubDate>Sat, 19 Dec 2026 10:49:00 +0000</pubDate><description><![CDATA[<p>Amazon Alexa Tablet 11 レビュー – 優れたディスプレイを備えた低価格タブレットがライバルにプレッシャーをかける
+
+オープンなソフトウェアが増え、セール中にさらに価格が下がる低価格により、アマゾンは自社のタブレットが最終的に大衆市場に届くことを期待している。中型サイズの Alexa Tablet 11 は、携帯性と画面サイズのバランスを求める購入者を対象としています。
+
+Amazon Alexa Tablet 11 の評決
+
+Amazon Alexa Tablet 11 は、パフォーマンスやバッテリー寿命に関して新しい基準を設定しません。どちらもこの価格で期待できる程度のものですが、それ以上ではありません。しかし、セールで大幅な割引が行われると、方程式が変わります。
+
+PWM ちらつきのない明るく高解像度のディスプレイは、Alexa Tablet 11 に明らかな利点をもたらします。特に新しいソフトウェアを使用すると、Amazon アカウントがなくても他の Android タブレットと同じように使用できるため、現在の価格では非常にお買い得です。
+
+しっかりと構築されたアルミニウムシャーシと、持続的な負荷がかかってもほとんど温度が上昇しないという事実も、さらなる利点です。
+
+良い (78%) Amazon Alexa Tablet 11 MediaTek Kompanio 540 MT8189 Arm Mali-G57 MP2 タブレット - 2026 年 12 月 18 日 - v8 テストデバイスは Amazon Deutschland のご厚意により提供 ライセンスされた評価画像を PNG / SVG としてダウンロード 私たちはロック画面広告にはあまり興味がありません。削除するには追加料金を支払う必要がありますが、購入後に削除することもできます。ストレージは最大 128 GB ですが、少なくとも小型の Alexa Tablet 8 よりも多くの RAM があります。
+
+携帯電話接続が必要な場合、これはタブレットではありません。しかし、堅牢で安…</p><p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4.jpg" alt="Amazon Alexa Tablet 11 レビュー – 優れたディスプレイを備えた低価格タブレットがライバルにプレッシャーをかける"></p>]]></description><source url="https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html">Notebookcheck</source><media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4.jpg" medium="image"/><media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/Amazon/Alexa_Tablet_11/Test_Amazon_Alexa_Tablet_11_4.jpg"/></item>
+<item><title>The best Android calendar app isn’t on the Play Store. Here’s how to install it</title><link>https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/</link><guid isPermaLink="true">https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/</guid><pubDate>Sat, 19 Dec 2026 10:00:06 +0000</pubDate><description><![CDATA[<p>The best Android calendar app isn’t on the Play Store. Here’s how to install it</p>]]></description><source url="https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/">Android Authority</source></item>
+<item><title>ホリデー向けのフェスティブ リング アクセラレーター</title><link>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/</link><guid isPermaLink="true">https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/</guid><pubDate>Sat, 19 Dec 2026 09:00:50 +0000</pubDate><description><![CDATA[<p>ホリデー向けのフェスティブ リング アクセラレーター
+
+ホリデーシーズンが近づいています。家族や友人と時間を過ごし、好きなものを食べ過ぎて、クリスマスの電磁アクセラレータを作動させることが何を意味するかご存知でしょう...
+
+ホリデーシーズンが近づいています。それが何を意味するかはご存知でしょう。家族や友人と時間を過ごし、好きな食べ物を食べ過ぎて、クリスマスの電磁加速器を作動させることです。 If that last one isn’t part of your normal tradition, [Zajca] is here to help with the Large Holiday Collider .
+
+That’s right, by following along with this project, you can have your very own LHC.しかし、この卓上バージョンでは、ほぼ光の速度で陽子を衝突させるのではなく、100 ワットの産業用電源と 4 つのコイルを使用して、円形トラックを通る 12.7 mm (1/2 インチ) のスチール ボール ベアリングを加速します。通常の状況では、そのようなものは正確にはクリスマスと関連付けられませんが、この場合はアドベント リースに似たデザインになっており、LED キャンドルと生きた常緑樹の枝を挿入するスポットが完備されています。
+
+装飾が苦手な方は、ホリデーシーズンの飾りを​​付けなくても、コアのデザインだけでも十分に機能します。独自のものを作成したい場合は、Prusa Mini などの 180 x 180 mm ベッドを備えたマシンに適合するように設計された印刷パーツのセットから構築が始まります。 [Zajca] 氏は、公差がかなり厳しいため、ボールがどこかに引っかかった場合は、サンドペーパーとヤスリを使って手作業で少し手直しする準備をしておいてください、と警告しています。
+
+この後、一番気になるのはコイルの巻き方です。印刷可能な治具とドリルに差し込むことができる六角シャンクのマンドレルを使用…</p><p><img src="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" alt="ホリデー向けのフェスティブ リング アクセラレーター"></p>]]></description><source url="https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif"/></item>
+<item><title>トリリトン・マジ・クラスターはラズベリーの崇拝です</title><link>https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/</link><guid isPermaLink="true">https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/</guid><pubDate>Sat, 19 Dec 2026 06:00:51 +0000</pubDate><description><![CDATA[<p>トリリトン・マジ・クラスターはラズベリーの崇拝です
+
+トリリトンは、ストーンヘンジのような、2 つの柱とまぐさの 3 つの石からなる巨石構造です。それがコンピューティング クラスターと正確に何の関係があるのかはわかりませんが、それでも私たちは崇拝しています…
+
+トリリトンは、ストーンヘンジのような、2 つの柱とまぐさの 3 つの石からなる巨石構造です。それが計算クラスターと正確に何の関係があるのか​​はわかりませんが、私たちは今でも [Weii Wang] の Trilithon Magi プロジェクトを崇拝しています。ご想像のとおり、これは 3 台のコンピューターを 1 台に結合したものです。具体的には、Raspberry Pi Compute Module 5s で、何を投げてもかなりの量のうなり声を与えます。これだけの計算能力があれば、あの星を追うのは簡単なことでしょう。
+
+CM5 は、3 つの NVMe ドライブとデータ用の SD カードも保持する専用 PCB 上に配置されています。適切に設計されたこのボードは、冗長性を確保するためにデュアル USB-C 電源を接続する機能を備えており、理想的なダイオードがそれらの間の OR ブリッジとして機能します。また、シリアルまたは SSH 経由での制御を支援するボード管理コントローラーもあります。これは、64 MHz で動作するわずか 144 KB のメモリを備えた STM32 を使用していることを考えると、素晴らしい偉業です。その鍵となるのは、専用のセキュリティ チップ、特に ATECC608 です。これには、マイクロコントローラーから暗号化の一部をオフロードする AES アクセラレータが付属しています。
+
+おそらく、Trilithon クラスターで最も興味深い部分は、[Weii Wang] がどのように拡張を実装したかです。彼は、これらのボードの 2 つを 1 本の USB-C ケーブルで接続する機能を組み込んでおり、USB-PD とケーブルの高速ペアの両方を利用して、最近多くの人がディスプレイの駆動に使用している …</p><p><img src="https://hackaday.com/wp-content/uploads/2026/12/magi.jpg" alt="トリリトン・マジ・クラスターはラズベリーの崇拝です"></p>]]></description><source url="https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/">Hackaday</source><media:content url="https://hackaday.com/wp-content/uploads/2026/12/magi.jpg" medium="image"/><media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/magi.jpg"/></item>
+<item><title>007 First Light is now on Amazon Luna at no extra cost for Prime members</title><link>https://www.tweaktown.com/rss/click/news/115357/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115357/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:53:13 +0000</pubDate><description><![CDATA[<p>007 First Light is now on Amazon Luna at no extra cost for Prime members</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115357/?c=news-mf">TweakTown</source></item>
+<item><title>GIGABYTE teases a thinner AORUS Master gaming laptop with Intel&#39;s next-gen Nova Lake CPUs</title><link>https://www.tweaktown.com/rss/click/news/115355/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115355/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:47:03 +0000</pubDate><description><![CDATA[<p>GIGABYTE teases a thinner AORUS Master gaming laptop with Intel&#39;s next-gen Nova Lake CPUs</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115355/?c=news-mf">TweakTown</source></item>
+<item><title>A new DOS emulator can turn your modern PC into a Pentium 75 or 486 machine for classic games</title><link>https://www.tweaktown.com/rss/click/news/115366/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115366/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:35:04 +0000</pubDate><description><![CDATA[<p>A new DOS emulator can turn your modern PC into a Pentium 75 or 486 machine for classic games</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115366/?c=news-mf">TweakTown</source></item>
+<item><title>SteamOS 3.10.3 Preview improves GPU performance on Lenovo Legion Go 2 and other AMD-powered devices</title><link>https://www.tweaktown.com/rss/click/news/115368/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115368/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:25:06 +0000</pubDate><description><![CDATA[<p>SteamOS 3.10.3 Preview improves GPU performance on Lenovo Legion Go 2 and other AMD-powered devices</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115368/?c=news-mf">TweakTown</source></item>
+<item><title>Valve finally lets Steam users switch to Offline Mode without an internet connection</title><link>https://www.tweaktown.com/rss/click/news/115369/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115369/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:10:05 +0000</pubDate><description><![CDATA[<p>Valve finally lets Steam users switch to Offline Mode without an internet connection</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115369/?c=news-mf">TweakTown</source></item>
 <item><title>BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But &#34;It Has No F*cking Idea What Fun Is&#34;</title><link>https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is</link><guid isPermaLink="true">https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is</guid><pubDate>Sat, 19 Dec 2026 05:01:43 +0000</pubDate><description><![CDATA[<p>BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But &#34;It Has No F*cking Idea What Fun Is&#34;</p>]]></description><source url="https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is">TechPowerUp</source></item>
 <item><title>Open-source UnhobbleX mod brings multithreaded CPU PhysX to classic PC games, outperforming GPU acceleration in select tests</title><link>https://www.tweaktown.com/rss/click/news/115367/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115367/?c=news-mf</guid><pubDate>Sat, 19 Dec 2026 05:00:03 +0000</pubDate><description><![CDATA[<p>Open-source UnhobbleX mod brings multithreaded CPU PhysX to classic PC games, outperforming GPU acceleration in select tests</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115367/?c=news-mf">TweakTown</source></item>
 <item><title>Power Supply Deception: APNX Deluxe G1 750W with Platinum Logo but No Cybenetics Certification, and What ATX 3.1 Is All About</title><link>https://www.igorslab.de/en/apnx-deluxe-g1-750w-platinum-logo-no-cybenetics-certification-atx-3-1/</link><guid isPermaLink="true">https://www.igorslab.de/en/apnx-deluxe-g1-750w-platinum-logo-no-cybenetics-certification-atx-3-1/</guid><pubDate>Sat, 19 Dec 2026 04:30:11 +0000</pubDate><description><![CDATA[<p>Power Supply Deception: APNX Deluxe G1 750W with Platinum Logo but No Cybenetics Certification, and What ATX 3.1 Is All About</p>]]></description><source url="https://www.igorslab.de/en/apnx-deluxe-g1-750w-platinum-logo-no-cybenetics-certification-atx-3-1/">igor&#39;sLAB</source></item>
@@ -1360,17 +1453,6 @@ Spotify のカスタム アプリ アイコンの実装がついに形になり�
 Spotify Android アプリのバージョン 9.2.12.2992 で今後リリースされる可能性のあるインターフェイ…</p><p><img src="https://www.androidauthority.com/wp-content/uploads/2021/12/Spotify-stock-photo-3.jpg" alt="Spotify のカスタム アプリ アイコンが形になりつつあり、それにアクセスする方法は次のとおりです"></p>]]></description><source url="https://www.androidauthority.com/spotify-custom-app-icons-interface-3747815/">Android Authority</source><media:content url="https://www.androidauthority.com/wp-content/uploads/2021/12/Spotify-stock-photo-3.jpg" medium="image"/><media:thumbnail url="https://www.androidauthority.com/wp-content/uploads/2021/12/Spotify-stock-photo-3.jpg"/></item>
 <item><title>Keychron Expands Magnetic-Switch Gaming Mouse Line-Up with 55 g Carbon Fiber M8 HE 8K</title><link>https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k</link><guid isPermaLink="true">https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k</guid><pubDate>Thu, 17 Dec 2026 20:14:42 +0000</pubDate><description><![CDATA[<p>Keychron Expands Magnetic-Switch Gaming Mouse Line-Up with 55 g Carbon Fiber M8 HE 8K</p>]]></description><source url="https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k">TechPowerUp</source></item>
 <item><title>(PR) Origin Code Expands from Extreme Memory into PC Cooling with High-Pressure Aluminum Vector 120 Fan</title><link>https://www.techpowerup.com/355910/origin-code-expands-from-extreme-memory-into-pc-cooling-with-high-pressure-aluminum-vector-120-fan</link><guid isPermaLink="true">https://www.techpowerup.com/355910/origin-code-expands-from-extreme-memory-into-pc-cooling-with-high-pressure-aluminum-vector-120-fan</guid><pubDate>Thu, 17 Dec 2026 20:10:45 +0000</pubDate><description><![CDATA[<p>(PR) Origin Code Expands from Extreme Memory into PC Cooling with High-Pressure Aluminum Vector 120 Fan</p>]]></description><source url="https://www.techpowerup.com/355910/origin-code-expands-from-extreme-memory-into-pc-cooling-with-high-pressure-aluminum-vector-120-fan">TechPowerUp</source></item>
-<item><title>日本では消費者向け外付けSSDの価格が最大60％下落</title><link>https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally</link><guid isPermaLink="true">https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally</guid><pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate><description><![CDATA[<p>日本では消費者向け外付けSSDの価格が最大60％下落
-
-ただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。
-
-日本では消費者向け外付け SSD 価格が最大 60% 下落 — バッファローは供給過剰を受けて 30 台のドライブを削減、ただし価格は依然として AI 以前の水準をはるかに上回っている
-
-ただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。
-
-(画像クレジット: Tom’s Hardware) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する TLC 512Gb ウェーハのスポット価格の 20% 値下げを受けて、バッファローは外付け SSD の価格を最大 60% 値下げすると発表しました。 12 月 16 日に実施された値下げは、日本でのみ販売される 3…</p><p><img src="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg" alt="日本では消費者向け外付けSSDの価格が最大60％下落"></p>]]></description><source url="https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg"/></item>
 <item><title>マイクロン、ニューヨーク州に250億ドルのHBMパッケージング施設を発表</title><link>https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs</guid><pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate><description><![CDATA[<p>マイクロン、ニューヨーク州に250億ドルのHBMパッケージング施設を発表
 
 また、2028年までにウルフスピード社のクリーンルームスペースをパイロット生産ライン用にリースする予定だ。
@@ -1382,6 +1464,17 @@ Spotify Android アプリのバージョン 9.2.12.2992 で今後リリースさ
 (画像クレジット: Getty Images ) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
 
 0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する マイクロンは、高帯域幅メモリ チップに焦点を当てたパッケージング施設をニューヨーク州マーシーに建設するために 250 億ドルを投じると発表しました。この工場では 203…</p><p><img src="https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png" alt="マイクロン、ニューヨーク州に250億ドルのHBMパッケージング施設を発表"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/cNodKFqUP7AKiserXW6p4T-1920-80.png"/></item>
+<item><title>日本では消費者向け外付けSSDの価格が最大60％下落</title><link>https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally</link><guid isPermaLink="true">https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally</guid><pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate><description><![CDATA[<p>日本では消費者向け外付けSSDの価格が最大60％下落
+
+ただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。
+
+日本では消費者向け外付け SSD 価格が最大 60% 下落 — バッファローは供給過剰を受けて 30 台のドライブを削減、ただし価格は依然として AI 以前の水準をはるかに上回っている
+
+ただし、SSD の価格は 2025 年半ばの水準を上回る可能性があります。
+
+(画像クレジット: Tom’s Hardware) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する TLC 512Gb ウェーハのスポット価格の 20% 値下げを受けて、バッファローは外付け SSD の価格を最大 60% 値下げすると発表しました。 12 月 16 日に実施された値下げは、日本でのみ販売される 3…</p><p><img src="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg" alt="日本では消費者向け外付けSSDの価格が最大60％下落"></p>]]></description><source url="https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-2000-80.jpg"/></item>
 <item><title>Motorolaの次期Moto G Powerが新たなリークで暴露される</title><link>https://www.androidauthority.com/moto-g-power-2027-images-3747823/</link><guid isPermaLink="true">https://www.androidauthority.com/moto-g-power-2027-images-3747823/</guid><pubDate>Thu, 17 Dec 2026 19:59:01 +0000</pubDate><description><![CDATA[<p>Motorolaの次期Moto G Powerが新たなリークで暴露される
 
 Moto G Power 2027のリークがあり、ハンドセットのデザインとデバイスに関するいくつかの新しい詳細が明らかになりました。
@@ -3985,17 +4078,6 @@ Lavender Photos は、無料のオープンソース ギャラリー アプリ�
 Lavender Photos は私が試したどの Android ギャラリー アプリよりも優れています
 
 Pankil Shah / Android Authority Android 用のギャラリー アプリには…</p><p><img src="https://www.androidauthority.com/wp-content/uploads/2026/09/lavender-photos-android-app-1.jpg" alt="最高のギャラリー アプリは Play ストアにありません。インストール方法は次のとおりです"></p>]]></description><source url="https://www.androidauthority.com/lavender-photos-android-app-how-to-install-3743905/">Android Authority</source><media:content url="https://www.androidauthority.com/wp-content/uploads/2026/09/lavender-photos-android-app-1.jpg" medium="image"/><media:thumbnail url="https://www.androidauthority.com/wp-content/uploads/2026/09/lavender-photos-android-app-1.jpg"/></item>
-<item><title>開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有</title><link>https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay</link><guid isPermaLink="true">https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description><![CDATA[<p>開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有
-
-ドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。
-
-開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有
-
-ドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。
-
-(画像クレジット: Getty Images ) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する ドローンによる配達はかつては多くのジョー…</p><p><img src="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png" alt="開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有"></p>]]></description><source url="https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"/></item>
 <item><title>AI lab がブロック解像度で Minecraft の世界を作成するための生成 AI を開発</title><link>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description><![CDATA[<p>AI lab がブロック解像度で Minecraft の世界を作成するための生成 AI を開発
 
 Dream-Cubed は、画像、ビデオ、テキストの作成と同様に、インタラクティブ 3D 環境でも生成 AI を活用できるようにしたいと考えています。
@@ -4007,6 +4089,17 @@ Dream-Cubed は、画像、ビデオ、テキストの作成と同様に、イ�
 （画像クレジット：Sakana AI ） {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
 
 3 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 生成 AI テク…</p><p><img src="https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg" alt="AI lab がブロック解像度で Minecraft の世界を作成するための生成 AI を開発"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/EhzKsVp87rjiPXQDYXsasN-1920-80.jpg"/></item>
+<item><title>開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有</title><link>https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay</link><guid isPermaLink="true">https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate><description><![CDATA[<p>開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有
+
+ドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。
+
+開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有
+
+ドローンが Bluetooth や Wi-Fi 経由で飛行情報を送信するのと同じことができます。
+
+(画像クレジット: Getty Images ) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
+
+0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する ドローンによる配達はかつては多くのジョー…</p><p><img src="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png" alt="開発者は、DIY 屋上トラッカーで 1 日に約 250 件の配送ドローン パスを追跡し、フライトの地図をオンラインで共有 — 開発者は無料のライブ ヒートマップと飛行経路リプレイを共有"></p>]]></description><source url="https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/3YdUrxgScCGw6Y78xQGjbc-1920-80.png"/></item>
 <item><title>Outlook クラシック ユーザーは 2027 年の強制移行の弾丸を回避します</title><link>https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/</link><guid isPermaLink="true">https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/</guid><pubDate>Tue, 08 Dec 2026 23:09:00 +0000</pubDate><description><![CDATA[<p>Outlook クラシック ユーザーは 2027 年の強制移行の弾丸を回避します
 
 Microsoft は移行の管理を IT 管理者に委ねています。
@@ -5431,193 +5524,4 @@ Best Buy、ノートパソコンの保証修理中に 4TB Samsung SSD を持ち�
 (画像クレジット: Tom&#39;s Hardware) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
 
 8 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する Reddit ユーザーは、Asus ゲーミング ラップトップを Best Buy に保証修理のために送った後、4TB Samsung M.2 SSD を紛失したと主張しています。顧客によると、小売業者は元の 1TB SSD が取り付けられた 2025 Asus ROG Zephyrus G16 を返品したが、ラップトップの…</p><p><img src="https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1999-80.jpg" alt="Best Buy、ラップトップの保証修理中に 4TB Samsung SSD を持ち出したとして告発"></p>]]></description><source url="https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1999-80.jpg" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/eDpt9u4mS54mv5Nheygiw5-1999-80.jpg"/></item>
-<item><title>G.Skill がマルウェアを指すダウンロード リンク後に RGB ソフトウェアをプルする</title><link>https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware</link><guid isPermaLink="true">https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware</guid><pubDate>Sat, 05 Dec 2026 20:35:30 +0000</pubDate><description><![CDATA[<p>G.Skill がマルウェアを指すダウンロード リンク後に RGB ソフトウェアをプルする
-
-最近 G.Skill の RGB ライティング ソフトウェアを Web サイトからインストールした読者は、おそらくマルウェア スキャンを通じて PC を実行する必要があります。どうやら、G.Skill の Web サイトが侵害され、攻撃者が Web サイト上のダウンロード リンクを gskill.com ではなく gskill.cfd を指すように変更したようです。あれはそっくりさんですね…
-
-G.Skill がマルウェアを指すダウンロード リンク後に RGB ソフトウェアをプルする
-
-2026 年 8 月 28 日 Piston V タッチスクリーン Bazzite Mini PC がキックスターターでメーカー希望小売価格 799 ドルで発売 (7)
-
-2026 年 9 月 6 日 Microsoft、AI が Windows 11 用のネイティブ WinUI 3 アプリを 30 分以内に構築できるようになりました (18)
-
-2026 年 11 月 8 日 ゼルダ: 時のオカリナ リメイク、静的再コンパイルによりネイティブ PC ポートを取得 (42)
-
-2026 年 5 月 18 日 インサイダーは、ソニーが PC ポートを廃止することを認めています: 「PC に登場するシングル プレーヤー ゲームは少なくなるでしょう。」 (135)
-
-2026 年 10 月 27 日 RecompLauncher が 200 近くのファン製コンソール ポートを 1 台の PC カタログに収集 (1)
-
-2026 年 11 月 2 日 ニード フォー スピード アンダーグラウンド 2 にマルチプレイヤー フリー ローミングの無料ブラウザ ポートが追加されました (11)
-
-2026 年 9 月 6 日 DLSS 5 テストは RTX 5090 コネクタが溶けて終了、電力が 600 W を超える (342)
-
-2026 年 11 月 13 日 AMD が数ヶ月ぶりにデスクトップ CPU シ…</p><p><img src="https://www.techpowerup.com/img/27sz8DvZTHGNvnSU.jpg" alt="G.Skill がマルウェアを指すダウンロード リンク後に RGB ソフトウェアをプルする"></p>]]></description><source url="https://www.techpowerup.com/355517/g-skill-pulls-rgb-software-after-download-links-pointed-to-malware">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/27sz8DvZTHGNvnSU.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/27sz8DvZTHGNvnSU.jpg"/></item>
-<item><title>AMD&#39;s Steam Deck-like Ryzen 5 7525U shows up in a $405 Firebat laptop in China</title><link>https://www.tweaktown.com/rss/click/news/115082/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115082/?c=news-mf</guid><pubDate>Sat, 05 Dec 2026 20:25:12 +0000</pubDate><description><![CDATA[<p>AMD&#39;s Steam Deck-like Ryzen 5 7525U shows up in a $405 Firebat laptop in China</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115082/?c=news-mf">TweakTown</source></item>
-<item><title>A Little LiDAR Goes a Long Way</title><link>https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f</link><guid isPermaLink="true">https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f</guid><pubDate>Sat, 05 Dec 2026 20:22:39 +0000</pubDate><description><![CDATA[<p>A Little LiDAR Goes a Long Way</p>]]></description><source url="https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f">Hackster.io</source></item>
-<item><title>GPU を機能させる: Aiarty によるオフライン AI ビデオ強化 (ブラック フライデー ディール)</title><link>https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal</link><guid isPermaLink="true">https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal</guid><pubDate>Sat, 05 Dec 2026 20:17:46 +0000</pubDate><description><![CDATA[<p>GPU を機能させる: Aiarty によるオフライン AI ビデオ強化 (ブラック フライデー ディール)
-
-最新の GPU は、もはやゲームと 3D レンダリングのみに使用されるわけではありません。また、画像やビデオの処理を含む、拡大する範囲のローカル AI ワークロードもサポートします。古い録音、圧縮されたクリップ、または低解像度の映像の大規模なコレクションを持つ PC 愛好家にとって、AI ビデオ...
-
-GPU を機能させる: Aiarty によるオフライン AI ビデオ強化 (ブラック フライデー ディール)
-
-GPU アクセラレーションと最適化された AI モデル: Aiarty は、CPU 処理だけでなく、NVIDIA、AMD、Intel、Apple Silicon GPU もサポートしています。最適化された AI モデルは、視覚的な品質を維持しながら推論効率を向上させるように設計されています。専用のターボ モードでは、出力品質を微妙に犠牲にして処理をさらに高速化できます。
-
-ローカル処理とプライバシー: ビデオ ファイルは、クラウド サーバーにアップロードしたり、クラウド処理クレジットに依存したりすることなく、コンピュータ上で直接処理されます。これにより、ユーザーは個人的な録画やその他のビデオ ファイルをより詳細に制御できるようになります。
-
-バッチ処理: 複数のビデオ ファイルを拡張ワークフローに追加してバッチで処理できるため、各クリップを個別に処理することなく、録画のコレクションを簡単に処理できます。</p><p><img src="https://www.techpowerup.com/img/XQpvsmGR08ZtxJJc.jpg" alt="GPU を機能させる: Aiarty によるオフライン AI ビデオ強化 (ブラック フライデー ディール)"></p>]]></description><source url="https://www.techpowerup.com/354822/put-your-gpu-to-work-offline-ai-video-enhancement-with-aiarty-black-friday-deal">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/XQpvsmGR08ZtxJJc.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/XQpvsmGR08ZtxJJc.jpg"/></item>
-<item><title>Nova Lake 6-core to 28-core CPU models reportedly debuting after CES 2027</title><link>https://www.tweaktown.com/rss/click/news/115109/?c=news-mf</link><guid isPermaLink="true">https://www.tweaktown.com/rss/click/news/115109/?c=news-mf</guid><pubDate>Sat, 05 Dec 2026 20:05:06 +0000</pubDate><description><![CDATA[<p>Nova Lake 6-core to 28-core CPU models reportedly debuting after CES 2027</p>]]></description><source url="https://www.tweaktown.com/rss/click/news/115109/?c=news-mf">TweakTown</source></item>
-<item><title>Geoff Keighley 氏が The Game Awards 2026 の謎の「ソウル」テクノロジーをからかう</title><link>https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026</link><guid isPermaLink="true">https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026</guid><pubDate>Sat, 05 Dec 2026 20:00:01 +0000</pubDate><description><![CDATA[<p>Geoff Keighley 氏が The Game Awards 2026 の謎の「ソウル」テクノロジーをからかう
-
-Geoff Keighley 氏は、今年の Game Awards でかなり大きな約束をしています。 Xへの投稿の中で、番組の司会者兼プロデューサーは、この式典では新しいテクノロジーがステージ上で生披露されると述べ、それが「文字通りあなたの未来を変える」と主張した。それは非常に高尚な主張であり、Keighley 氏はさらに次のように付け加えました。
-
-Geoff Keighley 氏が The Game Awards 2026 の謎の「ソウル」テクノロジーをからかう
-
-2026年10月1日 マイクロンCEO、2027年と2028年のメモリ供給は2026年よりもかなり逼迫すると語る (67)
-
-2026 年 7 月 21 日 NVIDIA が SIGGRAPH 2026 で DLSS 5 の進歩と技術的詳細を発表 (153)
-
-2026 年 2 月 5 日 今年は NVIDIA GeForce RTX 50 &#34;SUPER&#34; GPU は搭載されず、RTX 60 シリーズも延期 (107)
-
-2026 年 11 月 10 日 Anthropic&#39;s Fable 5.2 ワンショットでわずか 8 時間でプレイ可能な FPS ゲーム (41)
-
-2026 年 2 月 17 日 ブラインド テストにより、ゲーマーはネイティブ解像度レンダリングや AMD FSR 4 よりも NVIDIA DLSS 4.5 を好むことが判明 (173)
-
-2026 年 11 月 17 日 The Game Awards: 『GTA VI』が発売前にゲーム オブ ザ イヤーにノミネート (46)
-
-2026 年 9 月 30 日 Microsoft が Windows 11 26H2 アップデートを開始 (71)
-
-2026 年 11 月 30 日 GTA VI 関連の「コンソールの終末」により、コンソール修理センターでの修理が急増 (49)
-
-2026 年 7 月 27 日 道端で見…</p><p><img src="https://www.techpowerup.com/img/R15LCzRk9cFKh4pD.jpg" alt="Geoff Keighley 氏が The Game Awards 2026 の謎の「ソウル」テクノロジーをからかう"></p>]]></description><source url="https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/R15LCzRk9cFKh4pD.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/R15LCzRk9cFKh4pD.jpg"/></item>
-<item><title>Vivo X500 Pro Max レビュー: 驚異的なバッテリー寿命と最高級カメラの融合</title><link>https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html</guid><pubDate>Sat, 05 Dec 2026 19:55:00 +0000</pubDate><description><![CDATA[<p>Vivo X500 Pro Max レビュー: 驚異的なバッテリー寿命と最高級カメラの融合
-
-レビュー – Vivo X500 Pro Maxは、2026年後半に発売されたvivoのX500シリーズの最上位モデルです。これは、6.85インチの2K LTPO AMOLEDディスプレイ、2ナノメートルプロセスで製造されたMediaTek Dimensity 9600 Proプロセッサ、ZEISSと共同開発した200メガピクセルのカメラシステムを組み合わせたスマートフォンです。ペリスコープ望遠レンズ。
-
-Vivo X500 Pro Max は、ほとんど妥協のないトップレベルのスマートフォンです。そのパフォーマンス、ディスプレイ、バッテリー寿命はすべて世界クラスであり、この Vivo デバイスは入手可能な中で最も有能なオールラウンダーの 1 つとなっています。 Xシリーズは写真のクオリティにも特に重点を置いています。ただし、中間色を好む人は手動で調整する必要があるかもしれません。
-
-ライセンスされた評価画像を SVG / PNG としてダウンロードします 非常に良い (91%) Vivo X500 Pro Max MediaTek Dimensity 9600 Pro Arm Mali G2-Ultra NX MP12 スマートフォン - 2026 年 12 月 4 日 - v8 テスト デバイス提供: TradingShenzhen ライセンスされた評価画像を PNG / SVG としてダウンロード 負荷が継続すると、X500 Pro Max の冷却システムは限界に達します。そのかなりの重量は個人的な好みの問題でもあり、一部の人にとっては取引の妨げとなる可能性があります。
-
-中国からの輸入を選択すると、大幅なコストを節約でき、より優れた装備のスマートフォンを手に入れることができます。ただし、WearOS スマートウォッチを接続したい場合は、欧州版を購入する必要があります。
-
-価格と入手可能性 - Vivo X500 Pro Max
-
-Vivo X500 Pro Max は、3…</p><p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_2.jpg" alt="Vivo X500 Pro Max レビュー: 驚異的なバッテリー寿命と最高級カメラの融合"></p>]]></description><source url="https://www.notebookcheck.net/A-top-tier-smartphone-with-a-best-in-class-Zeiss-camera-incredible-battery-life-Vivo-X500-Pro-Max-reviewed.1469094.0.html">Notebookcheck</source><media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_2.jpg" medium="image"/><media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/Vivo/X500_Pro_Max/Test_Vivo_X500_Pro_Max_Review_2.jpg"/></item>
-<item><title>Flexispot C7 Morpher レビュー: 非常に調整可能な人間工学に基づいたオフィスチェア</title><link>https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html</link><guid isPermaLink="true">https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html</guid><pubDate>Sat, 05 Dec 2026 19:16:00 +0000</pubDate><description><![CDATA[<p>Flexispot C7 Morpher レビュー: 非常に調整可能な人間工学に基づいたオフィスチェア
-
-Flexispot C7 Morpher は、幅広い調整範囲で際立っています。しかし、この人間工学に基づいたオフィスチェアは約 800 ユーロの価値があるのでしょうか。日常使用ではどこが不足しているのでしょうか?私たちのレビューで判明しました。
-
-Flexispot C7 Morpher の評決: 調整可能で人間工学に基づいた設計
-
-Flexispot C7 Morpher は、その多くの調整オプションに感銘を受けました。人間工学に基づいて、これほど体と好みの座り位置に合わせてフィットさせることができるオフィスチェアは他にはほとんどありません。 Flexispot の料金は定価で約 800 ユーロですが、ビルドの品質を考えると、これはある程度正当化されます。
-
-人間工学に基づいた調整とオプションのフットレスト以外には、Flexispot C7 Morpher には追加機能はありません。 Hbada X7 などの他のモデルは、この点でさらに優れた機能を提供します。しかし、加熱、冷却、またはマッサージなしで行うことができれば、他に批判する余地のない、よくできた、高度に調整可能な人間工学に基づいたオフィスチェアが手に入ります。
-
-Flexispot C7 Morpher は黒のみで、フットレスト付きとフットレストなしの 2 つのバージョンがメーカーから直接入手できます。
-
-私たちがテストしたメッシュバージョンの価格は、フットレストなしで 819.99 ドル、フットレストありで 859.99 ドルです。新しいフォームバージョンの価格は、どちらの構成でも 20 ドル安くなります。 C7 Morpher は現在、ウィンター セールで大幅な割引価格で入手できます。
-
-箱とアセンブリの内容: 高品質の部品、個別に梱包
-
-機能と製造品質: 人間工学に基づいた豊富な調整機能
-
-普段使いの座り心地：仕事もリラックスも快適
-
-Flexispot は主に高さ調整可能なデスクで名を馳せましたが…</p><p><img src="https://www.notebookcheck.net/fileadmin/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser72.jpg" alt="Flexispot C7 Morpher レビュー: 非常に調整可能な人間工学に基づいたオフィスチェア"></p>]]></description><source url="https://www.notebookcheck.net/Flexispot-C7-Morpher-review-An-exceptionally-adjustable-ergonomic-office-chair.1469414.0.html">Notebookcheck</source><media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser72.jpg" medium="image"/><media:thumbnail url="https://www.notebookcheck.net/fileadmin/Notebooks/Samsung/Galaxy_S26/Flexispot-C7-Morpher-Test-Teaser72.jpg"/></item>
-<item><title>Intelの「Iron Rapids」Xeonは外部からの支援を受け、統合コアは後から登場</title><link>https://www.techpowerup.com/355514/intels-iron-rapids-xeon-gets-outside-help-unified-core-comes-later</link><guid isPermaLink="true">https://www.techpowerup.com/355514/intels-iron-rapids-xeon-gets-outside-help-unified-core-comes-later</guid><pubDate>Sat, 05 Dec 2026 19:15:43 +0000</pubDate><description><![CDATA[<p>Intelの「Iron Rapids」Xeonは外部からの支援を受け、統合コアは後から登場
-
-Intel は、2028 年以降の Xeon 計画についてさらに詳細を明らかにしました。12 月 1 日の UBS グローバル テクノロジーおよび AI カンファレンスで、CFO の Dave Zinsner 氏は、Coral Rapids に続く予定のサーバー ファミリである Iron Rapids が、部分的に外部にあるグループからアーキテクチャの支援を得ていることを明らかにしました。
-
-Intelの「Iron Rapids」Xeonは外部からの支援を受け、統合コアは後から登場
-
-2026年10月1日 マイクロンCEO、2027年と2028年のメモリ供給は2026年よりもかなり逼迫すると語る (67)
-
-2026 年 7 月 3 日 インテル、ゲーム向けに 108 MB bLLC キャッシュを備えた 2 つの 22 コア「Nova Lake-S」SKU を準備 (279)
-
-2026 年 12 月 5 日 インテル、複数の CPU 世代にわたるハイパースレッディングの欠陥を確認、修正の予定なし (87)
-
-2026 年 7 月 24 日 インテルが再確認: 2028 年に「Coral Rapids」でマルチスレッドが復活 (37)
-
-2026 年 10 月 1 日 28 コア 4970K BFC を搭載した Intel Core Ultra 4000「Nova Lake-S」ラインナップがリーク (103)
-
-2026年9月7日 インテル、10月にCPU価格をさらに10%値上げ予定 (47)
-
-2026 年 1 月 23 日 インテル Core Ultra シリーズ 4 「Nova Lake」プロセッサーが 2026 年後半に発売 (62)
-
-2026 年 11 月 11 日 Intel の 256 コア Xeon 7「Diamond Rapids」パッケージ表面の最初の写真 (5)
-
-2026 年 11 月 30 日 CXMT が 32 Gb DDR5 メモリ ボリューム…</p><p><img src="https://www.techpowerup.com/img/B9xB1peIQgn9HDx2.jpg" alt="Intelの「Iron Rapids」Xeonは外部からの支援を受け、統合コアは後から登場"></p>]]></description><source url="https://www.techpowerup.com/355514/intels-iron-rapids-xeon-gets-outside-help-unified-core-comes-later">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/B9xB1peIQgn9HDx2.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/B9xB1peIQgn9HDx2.jpg"/></item>
-<item><title>インテルが Arc Pro B65 Super を発売: 32GB AI ビデオ カードが少し高速化</title><link>https://www.servethehome.com/intel-arc-pro-b65-super/</link><guid isPermaLink="true">https://www.servethehome.com/intel-arc-pro-b65-super/</guid><pubDate>Sat, 05 Dec 2026 18:00:01 +0000</pubDate><description><![CDATA[<p>インテルが Arc Pro B65 Super を発売: 32GB AI ビデオ カードが少し高速化
-
-インテルは、Arc Pro B65 Super でワークステーションおよびサーバー ビデオ カードの Arc Pro ファミリを拡張しました。 B65 の強化版は、より高い GPU クロック速度を提供し、AI 市場をターゲットとしています。
-
-インテルは今週、ワークステーションおよびサーバー ビデオ カードの Arc Pro ラインナップを予想外に拡張し、新たに Arc Pro B65 Super を追加しました。
-
-今年初めに発表されたオリジナルの Arc Pro B65 ビデオ カードの改訂版である Arc Pro B65 Super は、オリジナル カードよりも 15% 増加する 2.75 GHz のより高い GPU クロック速度を備えています。スーパー カードでは、より高い TDP (最大 260 ワット) も可能になり、より高速なカードへの供給が向上します。一方、メモリ サブシステムには変更がなく、32GB の 19Gbps GDDR6 が搭載されています。
-
-Intel の発表によると、同社はこの SKU を特に AI 市場に向けており、Arc Pro B70 のより高いクロック速度の恩恵を受けるが、追加の Xe コアの恩恵を受けない特定のニッチな顧客をターゲットにしているようです。その点で、B65 Super は違いを分けており、B70 と同様のクロック速度を持つ SKU を組み立てていますが、コア数は B65 のみです。
-
-AI 推論で使用するワークステーション グレードのビデオ カードに対する需要が高まっているため、インテルは、ますます多くのスタックを備えた Arc Pro ビデオ カードを提供することで需要を活用してきました。
-
-同社の主力 Battlemage アーキテクチャ GPU である G31 は、すでに Arc Pro B65 および B70 で使用されています。これらのカードにはどちらも 32 GB の GDDR6 メモリが搭載されてい…</p><p><img src="https://www.servethehome.com/wp-content/uploads/2026/12/Intel-Arc-Pro-B65-Super-Logo.png" alt="インテルが Arc Pro B65 Super を発売: 32GB AI ビデオ カードが少し高速化"></p>]]></description><source url="https://www.servethehome.com/intel-arc-pro-b65-super/">ServeTheHome</source><media:content url="https://www.servethehome.com/wp-content/uploads/2026/12/Intel-Arc-Pro-B65-Super-Logo.png" medium="image"/><media:thumbnail url="https://www.servethehome.com/wp-content/uploads/2026/12/Intel-Arc-Pro-B65-Super-Logo.png"/></item>
-<item><title>Intel、複数の CPU 世代にわたるハイパースレッディングの欠陥を確認、修正の予定なし</title><link>https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned</link><guid isPermaLink="true">https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned</guid><pubDate>Sat, 05 Dec 2026 14:27:12 +0000</pubDate><description><![CDATA[<p>Intel、複数の CPU 世代にわたるハイパースレッディングの欠陥を確認、修正の予定なし
-
-CPU コアごとに 2 つの仮想スレッドを提供する Intel のハイパー スレッディング テクノロジは、Intel がこのテクノロジへの依存を減らしているため、近年議論の対象となっています。 11 月下旬、Intel は、第 13 世代コアに影響を与えるハイパー スレッディングの欠陥を強調する文書をリリースしました。
-
-Intel、複数の CPU 世代にわたるハイパースレッディングの欠陥を確認、修正の予定なし
-
-2026 年 7 月 3 日 インテル、ゲーム向けに 108 MB bLLC キャッシュを備えた 2 つの 22 コア「Nova Lake-S」SKU を準備 (279)
-
-2026 年 10 月 1 日 28 コア 4970K BFC を搭載した Intel Core Ultra 4000「Nova Lake-S」ラインナップがリーク (103)
-
-2026 年 10 月 26 日 Intel「Raptor Lake Next」16 コアおよび 20 コア CPU Surface (132)
-
-2026年9月7日 インテル、10月にCPU価格をさらに10%値上げ予定 (47)
-
-2026 年 11 月 21 日 28 コア インテル「Nova Lake-S」が 5.2 GHz で動作するテストに登場 (83)
-
-2026 年 11 月 25 日 Intel Core Ultra 4000「Nova Lake-S」の暫定スペックがリーク (82)
-
-2026 年 11 月 13 日 AMD が数か月ぶりにデスクトップ CPU シェアを失い、Intel が地歩を取り戻す (68)
-
-2026 年 9 月 8 日 Redditor の AMD Ryzen 9 9950X3D が、マザーボードを交換した直後に停止したと報告 (207)
-
-2026 年 6 月 26 日 Intel「Nova Lake-S」52 コア OC SKU が PL2 モードで 474 W を消費 (…</p><p><img src="https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg" alt="Intel、複数の CPU 世代にわたるハイパースレッディングの欠陥を確認、修正の予定なし"></p>]]></description><source url="https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned">TechPowerUp</source><media:content url="https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg" medium="image"/><media:thumbnail url="https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg"/></item>
-<item><title>中国の「科学」衛星が宇宙から発射した発射体で地上発射ミサイルを撃墜しようとしたと伝えられている</title><link>https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets</guid><pubDate>Sat, 05 Dec 2026 14:06:03 +0000</pubDate><description><![CDATA[<p>中国の「科学」衛星が宇宙から発射した発射体で地上発射ミサイルを撃墜しようとしたと伝えられている
-
-宇宙配備型迎撃ミサイル「十堰-33」のデモンストレーションが成功したかどうかは依然として不明だ。
-
-中国の「科学」衛星は、地上発射ミサイルを宇宙からの発射体で撃墜しようとしたと伝えられているが、軌道上からミサイルを「弾丸に当てる」形で迎撃しようとした、米当局者はこれを「多目標システム」と呼んでいる
-
-宇宙配備型迎撃ミサイル「十堰-33」のデモンストレーションが成功したかどうかは依然として不明だ。
-
-(画像クレジット: Getty Images ) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-3 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 複数の情報筋によると、「宇宙環境探査に関連する科学実験」のために設計されたと主張する中国の衛星「十堰-33」が、地球…</p><p><img src="https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png" alt="中国の「科学」衛星が宇宙から発射した発射体で地上発射ミサイルを撃墜しようとしたと伝えられている"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png"/></item>
-<item><title>SPICE, Only Better</title><link>https://www.hackster.io/news/spice-only-better-cb00db10129a</link><guid isPermaLink="true">https://www.hackster.io/news/spice-only-better-cb00db10129a</guid><pubDate>Sat, 05 Dec 2026 13:08:43 +0000</pubDate><description><![CDATA[<p>SPICE, Only Better</p>]]></description><source url="https://www.hackster.io/news/spice-only-better-cb00db10129a">Hackster.io</source></item>
-<item><title>これらの大幅なウィンター セール割引のおかげで、休暇前に 3D プリンターを 199 ドルという低価格で購入できます</title><link>https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale</link><guid isPermaLink="true">https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale</guid><pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate><description><![CDATA[<p>これらの大幅なウィンター セール割引のおかげで、休暇前に 3D プリンターを 199 ドルという低価格で購入できます
-
-愛好家にも初心者にも最適なオプション
-
-これらの大幅なウィンター セール割引のおかげで、休暇前に 3D プリンタを 199 ドルという低価格で購入できます。Bambu Lab、Elegoo、Creality プリンタのお買い得品で、フィラメントや樹脂のモデルや消耗品がセール価格で販売されています。
-
-愛好家にも初心者にも最適なオプション
-
-(画像クレジット: Future / Anycubic / Bambu Lab / Elegoo / Creality) ジャンプ先: 3D プリンターのセール
-
-3D プリンターのフィラメントと樹脂のセール
-
-{alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100transition-colors no-underline block カーソル-ポインター border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-0 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読す…</p><p><img src="https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png" alt="これらの大幅なウィンター セール割引のおかげで、休暇前に 3D プリンターを 199 ドルという低価格で購入できます"></p>]]></description><source url="https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png"/></item>
-<item><title>車の所有者は Claude AI を使用して、2 分間の音声録音から車の問題を正確に診断します</title><link>https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis</link><guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis</guid><pubDate>Sat, 05 Dec 2026 12:42:33 +0000</pubDate><description><![CDATA[<p>車の所有者は Claude AI を使用して、2 分間の音声録音から車の問題を正確に診断します
-
-AIは正しく使えば便利です。
-
-車の所有者は Claude AI を使用して、2 分間の音声録音から車の問題を正確に診断します。AI は「奇妙な」鼓動音を識別し、資格のある整備士がクロードのスペクトログラム分析診断を確認します。
-
-AIは正しく使えば便利です。
-
-(画像クレジット: Getty Images) {alert(&#39;リンクがコピーされました&#39;)}).catch(err =&gt; {console.error(&#39;コピーに失敗しました: &#39;, err)})&#34; data-platform=&#34;copy_link&#34; data-action=&#34;&#34; class=&#34;font-ui-Heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transfer-colors no-underline blockcursor-pointer border-0 bg-transparent w-full text-left Normal-case&#34; aria-label=&#34;リンクをコピー&#34; role=&#34;menuitem&#34; data-analytics-id=&#34;article-social&#34; Analytics-label=&#34;utility-bar-social-share-copy-link&#34; Analytics-name=&#34;utility-bar-secondary&#34; data-mrf-recirculation=&#34;article-social&#34;&gt; リンクをコピー
-
-4 会話に参加する フォローする Google ニュースレターの優先ソースとして追加する ニュースレターを購読する 進取的な車の所有者は、自分の車から奇妙な音が聞こえることに気づき、クロードを使って何が問題なのかを解明しました。しかし、u/poetry_in_shm は AI LLM に何が問題だったか尋ねるだけでなく、r/ClaudeAI のサブレディットで、時速 2…</p><p><img src="https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png" alt="車の所有者は Claude AI を使用して、2 分間の音声録音から車の問題を正確に診断します"></p>]]></description><source url="https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis">Tom&#39;s Hardware</source><media:content url="https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png" medium="image"/><media:thumbnail url="https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png"/></item>
 </channel></rss>
