@@ -1,6 +1,247 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-<title>日本のハードウェア情報</title><description>日本のPC自作、モバイル、周辺機器ニュース（直近3時間）</description><link>./</link><lastBuildDate>Mon, 28 Dec 2026 17:46:27 +0000</lastBuildDate>
+<title>日本のハードウェア情報</title><description>日本のPC自作、モバイル、周辺機器ニュース（直近3時間）</description><link>./</link><lastBuildDate>Tue, 29 Dec 2026 01:52:30 +0000</lastBuildDate>
+<item><title>【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！</title><link>https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html</guid><pubDate>Mon, 28 Dec 2026 21:38:00 +0000</pubDate><description><![CDATA[<p>【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！
+
+ポスターや紙の端がめくれ上がった表現をPhotoshopで作ろうとしても、ただ変形するだけでは自然な立体感が出ません。しかし、「多角形選択ツール」と「トーンカーブ」で事前にめくれる部分を暗くしてから「ワープ」で変形することで、素早くリアルな紙のめくれを表現することができます。今回はその簡単な作り方を解説します。
+
+「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！
+
+ポスターや紙の端がめくれ上がった表現をPhotoshopで作ろうとしても、ただ変形するだけでは自然な立体感が出ません。しかし、「多角形選択ツール」と「トーンカーブ」で事前にめくれる部分を暗くしてから「ワープ」で変形することで、素早くリアルな紙のめくれを表現することができます。今回はその簡単な作り方を解説します。
+
+映像制作会社などを経て2017年フリーランスとして独立。現在はSNSを中心にPhotoshopの作品メイキング、チュートリアルを投稿している。複数の写真を使い1枚のアート作品を作るフォトマニュピレーションの動画は200万回再生を超え、現在YouTubeのチャンネル登録者数は約11万人、Twitterフォロワーは約6万5千人。また2022年10月からAdobe Community Evangelistとして 講師やセミナー、メディア出演、書籍執筆などを通しノンデザイナーやノンプロ向けに「作れる面白さ」を精力的に発信している。Twitterは@StudioT_ppp</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2168/539/tn.jpg" alt="【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2168/539/tn.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2168/539/tn.jpg"/></item>
+<item><title>【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年</title><link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html</guid><pubDate>Mon, 28 Dec 2026 21:06:00 +0000</pubDate><description><![CDATA[<p>【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年
+
+2024年からAI一色と書いているが、今年(2026年)はちょっと事情が違う。これまでAIの主な用途はチャットやコーディングだったのが、今年は加えてエージェントとして、PCやサーバーまでAIが操作するように……。この辺りの話を、今年掲載した記事を眺めつつ振り返ってみたい。
+
+コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年
+
+2024年からAI一色と書いているが、今年(2026年)はちょっと事情が違う。これまでAIの主な用途はチャットやコーディングだったのが、今年は加えてエージェントとして、PCやサーバーまでAIが操作するように……。この辺りの話を、今年掲載した記事を眺めつつ振り返ってみたい。
+
+去年(2025年)と同様、「Claude Code」に、 このページの記事一覧 からカテゴリ別の本数を出してもらった。内訳は以下の通り。
+
+こんな感じで、去年はミニPCが21本で圧倒的だったが、今年はミニPCが15本に減り、代わりにローカルLLMとAIエージェント関連が大きく増えた。「PCを紹介する連載」から「AIを動かす連載」へ、比重が移った1年といえそうだ。
+
+これには理由があり、前半はPCネタ2本と私ネタ2本の月計4本だったのが、後半からPCネタ1本と私ネタ3本に構成が変わったのが要因として大きい。私ネタ=AIネタなので、本数が増えているのは当然の結果となる。
+
+まずPC関連で印象深かったのは、ミニPCでは「GMKtec EVO-X1 Pro」、「GEEKOM AI PC A9 Mega」、ちょっと変わったところでOpenClaw標準搭載の赤い「Beelink SER9 Pro」。ノートPCでは「MacBook Neo」となるだろうか。
+
+GM…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2168/456/H00.jpg" alt="【西川和久の不定期コラム】コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2168/456/H00.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2168/456/H00.jpg"/></item>
+<item><title>故障したポータブル電源、どう手放す？Ankerの回収に申し込んで分かったこと</title><link>https://pc.watch.impress.co.jp/docs/topic/feature/2168329.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/feature/2168329.html</guid><pubDate>Mon, 28 Dec 2026 21:06:00 +0000</pubDate><description><![CDATA[<p>故障したポータブル電源、どう手放す？Ankerの回収に申し込んで分かったこと
+
+故障などで不要になったモバイルバッテリの回収方法は、近年は官民問わず整備が進みつつあり、また啓蒙活動もさかんに行なわれたことで、認知度も高まりつつある。具体的な手順の隅々まで把握していなくとも「一般ごみや不燃ごみに出すのはNG」という事実自体は、多くの人が認識するようになったのではないだろうか。
+
+故障したポータブル電源、どう手放す？Ankerの回収に申し込んで分かったこと
+
+故障などで不要になったモバイルバッテリの回収方法は、近年は官民問わず整備が進みつつあり、また啓蒙活動もさかんに行なわれたことで、認知度も高まりつつある。具体的な手順の隅々まで把握していなくとも「一般ごみや不燃ごみに出すのはNG」という事実自体は、多くの人が認識するようになったのではないだろうか。
+
+その一方、モバイルバッテリと同じく充電式の電池を内蔵し、AC出力も備える製品でありながら、まだまだ回収方法が知られていないのがポータブル電源だ。この10年余で急速に普及したポータブル電源は、これから先、故障などによる廃棄も増えていくと考えられる。しかし処分・回収にまつわる詳細な手順については、検索しても答えにたどり着けないこともしばしばだ。
+
+今回はこうしたポータブル電源の回収方法について、実例を交えつつ、2026年12月現在の状況をまとめてみた。
+
+まずは2026年12月現在の、ポータブル電源の回収を取り巻く状況についてまとめておこう。モバイルバッテリの場合、JBRCが協力店に設置している回収ボックスに投入するのが有力な方法の1つだが、ポータブル電源については対象外となっており、たとえ持ち込んでも受け付けてもらえない。
+
+また自治体による回収も、モバイルバッテリについては詳しく案内されていても、ポータブル電源については明記され…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2168/329/01.jpg" alt="故障したポータブル電源、どう手放す？Ankerの回収に申し込んで分かったこと"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/topic/feature/2168329.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2168/329/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2168/329/01.jpg"/></item>
+<item><title>【AIこんな感じで使ってます】スペック解説の下書きはAI任せ、評価は自分でしゃべって書く</title><link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html</guid><pubDate>Mon, 28 Dec 2026 21:03:00 +0000</pubDate><description><![CDATA[<p>【AIこんな感じで使ってます】スペック解説の下書きはAI任せ、評価は自分でしゃべって書く
+
+PC Watchの劉さんからなかなか際どい依頼がありました。すごくぶっちゃけると、どの編集部とも、仕事でどのぐらいAIを使っていいのかということについて話し合ったことはありません。あと、どのようにAIを使っているのかを書けば、いわばライターとして仕事をする上でのノウハウをお伝えすることになります。ということで、2つの理由からこの「AIこんな感じで使ってます」という連載は結構際どい企画だなと最初は感じました。
+
+PC Watchの劉さんからなかなか際どい依頼がありました。すごくぶっちゃけると、どの編集部とも、仕事でどのぐらいAIを使っていいのかということについて話し合ったことはありません。あと、どのようにAIを使っているのかを書けば、いわばライターとして仕事をする上でのノウハウをお伝えすることになります。ということで、2つの理由からこの「AIこんな感じで使ってます」という連載は結構際どい企画だなと最初は感じました。
+
+ただ、少し考えてみると、別にやましいことをしているわけではありません。どのようにAIを使っているのかということよりも、製品をどのように評価するのかという方法論や、その製品にどのような感想を抱くのかという感受性の方が、ライターにとっては重要なものだと思い直しました。というわけで、私がAIをどのように使っているのか、包み隠さず(ホントに？)すべてをお伝えすることにいたします。
+
+Aqua Voice Pro: 月額12ドル(約1,943円、1ドル=161.9円換算)
+
+Aqua Voiceは音声入力ソフトです。最初はWordのディクテーション機能(音声入力機能)を使っていたのですが、非常に認識率が低かったので、自分で相当手直しするか、それともChatGPTなどで修正してもらう…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2168/469/PH01.png" alt="【AIこんな感じで使ってます】スペック解説の下書きはAI任せ、評価は自分でしゃべって書く"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/ai-relay/2168469.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2168/469/PH01.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2168/469/PH01.png"/></item>
+<item><title>Intel Arc Dシリーズ『Druid』、ゲーム向けグラボは登場しないとの情報</title><link>https://www.nichepcgamer.com/archives/post-135233.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135233.html</guid><pubDate>Mon, 28 Dec 2026 19:00:03 +0000</pubDate><description><![CDATA[<p>Intel Arc Dシリーズ『Druid』、ゲーム向けグラボは登場しないとの情報
+
+Intel Arc Dシリーズ『Druid』のゲーム向けグラボ(ゲーミングdGPU)は登場しないとの情報が出てきました。 Arc Dシリーズ『Druid』は、Arcシリーズ第1世代『Alchemis...
+
+Intel Arc Dシリーズ『Druid』のゲーム向けグラボ(ゲーミングdGPU)は登場しないとの情報が出てきました。
+
+Arc Dシリーズ『Druid』は、Arcシリーズ第1世代『Alchemist』、第2世代『Battlemage』、第3世代『Celestial』と続く第4世代のコードネーム。
+
+この『Druid』について、Intelの情報に定評のあるハードウェアリーカーJaykihn氏は以下のように述べています。
+
+質問 : 今後、一般向けのDruidカードは登場するでしょうか？
+
+Jaykihn : 私の知る限り「いいえ」です。Druidがコンシューマー向け / ゲーム向けグラボとして登場することはないでしょう。
+
+これまでIntelは、Arc Aシリーズ、Arc Bシリーズとゲーム向けグラボを発売してきました。第3世代となるArc Cシリーズのゲーム向けグラボは出ておらず、Jaykihn氏は2026年4月のX (旧Twitter)への ポスト で「とっくの昔に中止になりました」と述べています。
+
+そして今回、Jaykihn氏によると、Arc Dシリーズ『Druid』のゲーム向けグラボも登場しないとのこと。この情報が正しければ、第3世代、第4世代と連続でArcにおけるゲーム向けグラボは不在となります。
+
+上記内容はあくまでもリーク情報のため、実際にどうなるかは蓋を開けてみないことには分かりませんが、本当であればArcファンにとっては残念なお知らせですね。
+
+筆者は自作PC歴20年以上の経験を持ち、Windows OSの細部にわたるカスタマイズや高度な設定、PCゲームの最適化、PCハードウェアとソフトウェアに関する専門知識をもとに、PC環境を快適にするための情報、不具合に遭…</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2026/04/intel-arc-top-1200-mono.jpg" alt="Intel Arc Dシリーズ『Druid』、ゲーム向けグラボは登場しないとの情報"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-135233.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2026/04/intel-arc-top-1200-mono.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2026/04/intel-arc-top-1200-mono.jpg"/></item>
+<item><title>GeForce RTX 5000シリーズ卸価格、上昇へ転じる。約2か月ぶりに値上げ</title><link>https://www.nichepcgamer.com/archives/post-135216.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135216.html</guid><pubDate>Mon, 28 Dec 2026 17:00:17 +0000</pubDate><description><![CDATA[<p>GeForce RTX 5000シリーズ卸価格、上昇へ転じる。約2か月ぶりに値上げ
+
+GeForce RTX 5000シリーズの卸価格が上昇しました。 GeForce RTX 5000シリーズの卸価格は、2026年10月下旬に最高値をつけて以降、2026年11月上旬頃からゆるやかな下...
+
+GeForce RTX 5000シリーズの卸価格が上昇しました。
+
+GeForce RTX 5000シリーズの卸価格は、 2026年10月下旬 に最高値をつけて以降、2026年11月上旬頃からゆるやかな下落傾向でした。 しかし今回、約2か月ぶりに値上げされました。
+
+中国サプライチェーンの情報筋によると、今週、2026年12月28日(月)のGeForce RTX 5000シリーズ卸価格は 2026年12月21日(月) と比較して以下のような値動きをしているとのこと。(1元＝24円換算)
+
+▼代理店から小売店への卸価格: 2026年12月28日(月)時点、12月21日(月)との比較
+
+GeForce RTX 5070: 約100元値上げ( 約2,400円値上げ ) (卸価格: 約6,500～6,700元)
+
+GeForce RTX 5060 Ti 16GB: 約100元値上げ( 約2,400円値上げ ) (卸価格: 約5,500～5,700元)
+
+GeForce RTX 5060 Ti 8GB: 約100元上値げ( 約2,400円値上げ ) (卸価格: 約3,700～3,850元)
+
+GeForce RTX 5060: 約50元値上げ( 約1,200円値上げ ) (卸価格: 約3,250～3,400元)
+
+上記4モデル、GeForce RTX 5060、GeForce RTX 5060 Ti 8GB、GeForce RTX 5060 Ti 16GB、GeForce RTX 5070、いずれのモデルも値上げされました。ただ、値上げ幅はそこまで大きくはなく、約1,200～2,400円と小幅なものとなっています。
+
+このままさらに値上げされていくのかどうか、今後の価格推移に注目が集まります…</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2025/12/geforce-rtx-5000-red-bb.jpg" alt="GeForce RTX 5000シリーズ卸価格、上昇へ転じる。約2か月ぶりに値上げ"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-135216.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2025/12/geforce-rtx-5000-red-bb.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2025/12/geforce-rtx-5000-red-bb.jpg"/></item>
+<item><title>秋葉原主要店舗・2026-2027年末年始営業時間リスト【随時更新】</title><link>https://www.gdm.or.jp/crew/2026/1229/666426</link><guid isPermaLink="true">https://www.gdm.or.jp/crew/2026/1229/666426</guid><pubDate>Mon, 28 Dec 2026 16:32:56 +0000</pubDate><description><![CDATA[<p>秋葉原主要店舗・2026-2027年末年始営業時間リスト【随時更新】</p>]]></description><source url="https://www.gdm.or.jp/crew/2026/1229/666426">エルミタージュ秋葉原</source></item>
+<item><title>『Alien: Isolation』が無料配布中！Epic Games Storeにて。2026年12月30日AM1時まで</title><link>https://www.nichepcgamer.com/archives/post-134564.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-134564.html</guid><pubDate>Mon, 28 Dec 2026 16:18:44 +0000</pubDate><description><![CDATA[<p>『Alien: Isolation』が無料配布中！Epic Games Storeにて。2026年12月30日AM1時まで
+
+Epic Games Storeにて、『Alien: Isolation』が無料配布されています。 Alien: Isolation 『Alien: Isolation』は、人気映画作品『エイリアン...
+
+Epic Games Storeにて、『 Alien: Isolation 』が無料配布されています。
+
+『Alien: Isolation』は、人気映画作品『エイリアン』を題材にしたFPSサバイバルホラーゲームだ。舞台は初代『エイリアン』から15年後の世界。エレン・リプリーの娘、アマンダ・リプリーが主人公。
+
+アマンダ・リプリーは母親のフライトレコーダーが見つかったといわれ、巨大なガス状巨星KG348の軌道上に位置する宇宙ステーションへと回収に向かう。
+
+無料配布期限は 2026年12月30日(水)AM01:00まで とのこと。やってみたい方は下記のページよりどうぞ！
+
+Epic Games Store Alien: Isolation
+
+筆者は自作PC歴20年以上の経験を持ち、Windows OSの細部にわたるカスタマイズや高度な設定、PCゲームの最適化、PCハードウェアとソフトウェアに関する専門知識をもとに、PC環境を快適にするための情報、不具合に遭わないようにするための情報、そして、ちょっとニッチよりなPCユーザー向け記事の執筆を2015年4月から11年にわたって行っています。
+
+長年の経験により得たノウハウを活かし、初心者から上級者まで幅広く対応できる情報を提供し、読者様のPCライフをより快適で充実したものにすることを目指しています。</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2026/12/alien-isolation.jpg" alt="『Alien: Isolation』が無料配布中！Epic Games Storeにて。2026年12月30日AM1時まで"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-134564.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/alien-isolation.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/alien-isolation.jpg"/></item>
+<item><title>4Gamerǯ������Ρ֥�����ȳ���̾�ͥ����Ƚ��״�衣194̾�Υ��ꥨ��������бļԤ�2026ǯ�򿶤��֤ꡤ2027ǯ�ؤ��������</title><link>https://www.4gamer.net/games/999/G999905/20261224028/</link><guid isPermaLink="true">https://www.4gamer.net/games/999/G999905/20261224028/</guid><pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate><description><![CDATA[<p>4Gamerǯ�������Ρ֥������ȳ���̾�ͥ������Ƚ��״��衣194̾�Υ��ꥨ���������бļԤ�2026ǯ�򿶤��֤ꡤ2027ǯ�ؤ�����������
+
+毎年恒例の4Gamer年末企画，「ゲーム業界著名人の年末コメント集」を今年もお届けします。本企画は，国内外の著名なクリエイターや経営者を幅広く取り上げて，その年に感心させられたタイトルや注目した人物…
+
+4Gamer年末恒例の「ゲーム業界著名人コメント集」企画。194名のクリエイターや経営者が2026年を振り返り，2027年への抱負を語る ↓全体の横幅を指定↓ ↓コンテンツエリア↓ ↓ヘッダー↓ ↓Hottest Game Now（ロゴ横広告）↓ ↓ユーティリティ↓ ↓基本メニュー↓ RSS
+
+↓アイコン/タイトル↓ 4Gamer年末恒例の「ゲーム業界著名人コメント集」企画。194名のクリエイターや経営者が2026年を振り返り，2027年への抱負を語る ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ PS5のディスク生産終了まで約1年。ディスクで“所有”できるゲームとは，実際どんなものなのか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ FEZでネカマして告られてゴメンなさい(^_^;)――「ファンタジーアース ゼロ」20周年に，あの日の真夜中のビターな修羅場を，あなたへ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ コンテンツ満載で目移りしがちな「白銀の城」序盤ガイド。君はシルバニアの生活を謳歌しているか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ 天気に合わせて部隊を編成し，カードバトルを楽しもう！ 気軽に遊べる＆掘り下げると奥深いゲーム…</p><p><img src="https://www.4gamer.net/games/999/G999905/20261224028/SS/002.jpg" alt="4Gamerǯ������Ρ֥�����ȳ���̾�ͥ����Ƚ��״�衣194̾�Υ��ꥨ��������бļԤ�2026ǯ�򿶤��֤ꡤ2027ǯ�ؤ��������"></p>]]></description><source url="https://www.4gamer.net/games/999/G999905/20261224028/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/999/G999905/20261224028/SS/002.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/999/G999905/20261224028/SS/002.jpg"/></item>
+<item><title>iPhone18は有機EL素材を旧世代に変更か〜徹底したコスト削減の狙い</title><link>https://iphone-mania.jp/iphone18-611102/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-611102/</guid><pubDate>Mon, 28 Dec 2026 14:45:16 +0000</pubDate><description><![CDATA[<p>iPhone18は有機EL素材を旧世代に変更か〜徹底したコスト削減の狙い
+
+2027年春に発売されると噂のiPhone18について、搭載される有機EL（OLED）ディスプレイの素材が、iPhone17に採用された「M14」から、旧世代の素材をベースとする「M12+」に変更されるとの予想がX（旧Twitter）に投稿されました。
+
+iPhone18は有機EL素材を旧世代に変更か〜徹底したコスト削減の狙い
+
+2027年春に発売されると噂の iPhone18 について、搭載される 有機EL（OLED）ディスプレイの素材が、iPhone17に採用された「M14」から、旧世代の素材をベースとする「M12+」に変更 されるとの予想がX（旧Twitter）に投稿されました。
+
+この情報が正しければ、iPhone18ではディスプレイの素材にまで製造コスト削減の対象が広がっていることになります。 同様の予想は、2026年4月にも伝えられていました 。
+
+今回投稿された情報によれば、 iPhone18のOLEDディスプレイにはM12+ が用いられ、 iPhone17で採用されたM14から変更 されるとのことです。
+
+Samsung DisplayのOLED素材である M12は、iPhone14 ProシリーズやiPhone15シリーズ、iPhone16などに採用 されていました。その後、iPhone16 ProシリーズにM14が採用され、 iPhone17シリーズではM14の採用範囲が拡大 したと報じられています。
+
+今回噂されているM12+の詳細な仕様は不明ですが、M14よりも部品調達コストを抑えられることが予想されます。
+
+iPhone17は初売りで買うべき？iPhone18との最大3.2万円差を試算
+
+発売15カ月のiPhone17 256GB、中古が発売時の新品より17,870円高い
+
+iPhone17e 256GBを一括で買うなら、どこが安い？
+
+OLED素材が旧世代をベースとするものに変更されたとしても、ディスプレイの表示性能がそのまま旧モデルと同等になるとは限りません。バック…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/28/sunny-iphone18-M12.jpg" alt="iPhone18は有機EL素材を旧世代に変更か〜徹底したコスト削減の狙い"></p>]]></description><source url="https://iphone-mania.jp/iphone18-611102/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/sunny-iphone18-M12.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/sunny-iphone18-M12.jpg"/></item>
+<item><title>Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方</title><link>https://iphone-mania.jp/sale-611101/</link><guid isPermaLink="true">https://iphone-mania.jp/sale-611101/</guid><pubDate>Mon, 28 Dec 2026 14:40:44 +0000</pubDate><description><![CDATA[<p>Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方
+
+2027年の「Appleの初売り」は1月2日（土）〜5日（火）に開催されます。最大48,000円分のApple Gift Cardに加え、楽天リーベイツで最大6%、コンビニで10%の追加還元も狙えます。iPhone
+
+Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方
+
+2027年の「 Appleの初売り 」は1月2日（土）〜5日（火）に開催されます。 最大48,000円分のApple Gift Card に加え、 楽天リーベイツで最大6% 、 コンビニで10%の追加還元 も狙えます。iPhone Maniaでは、中古品や認定整備済製品、学割との 価格差を独自に比較 。筆者が実際にローソンで試した キャンペーンの応募手順 とあわせて、初売りをお得に活用する方法を紹介します。
+
+2027年の「 Appleの初売り 」は、Apple Store直営店、Appleのオンラインストア、Apple Storeアプリ、電話での購入が対象です。対象製品と還元額の詳細は、 初売りの発表記事 をご覧ください。
+
+限定AirTag を希望する方は、購入するiPhoneのモデルや容量、カラーを決めておくと、初売り開始後にスムーズに注文できます。
+
+楽天リーベイツの事前エントリーなど、初売り開始前に済ませておきたい手続きもあります。
+
+特に、追加の還元を受けたい場合は、次の期限に注意が必要です。
+
+2027年1月2日の 初売り開始までに準備しておきたいこと をまとめました。それぞれの詳細は、本記事で解説しています。
+
+楽天リーベイツ を経由してAppleのオンラインストアで購入すると、初売りのApple Gift Cardに加えて、 楽天ポイントも獲得できます 。
+
+2027年は 事前エントリーで…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/28/Apple-NewYear2027-Guide-0_Top.jpg" alt="Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方"></p>]]></description><source url="https://iphone-mania.jp/sale-611101/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/Apple-NewYear2027-Guide-0_Top.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/Apple-NewYear2027-Guide-0_Top.jpg"/></item>
+<item><title>�Υץ쥼��ȡϥ����ߥ󥰥Ρ���PC��ǥ����ץ쥤��AR���饹�䥲���ൡ�ʤɤ������롪��2026 Winter Special Present�׳�����</title><link>https://www.4gamer.net/games/999/G999905/20261223024/</link><guid isPermaLink="true">https://www.4gamer.net/games/999/G999905/20261223024/</guid><pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate><description><![CDATA[<p>�Υץ쥼���ȡϥ����ߥ󥰥Ρ���PC���ǥ����ץ쥤��AR���饹�䥲���ൡ�ʤɤ������롪��2026 Winter Special Present�׳�����
+
+今年の冬も，恒例のプレゼント企画を実施します。ゲーマー向けノートPCやディスプレイ，ARグラス，M.2 NVMe SSDのほか，ゲーム機のPlayStation 5なども当たりますので，ぜひ奮ってご…
+
+［プレゼント］ゲーミングノートPCやディスプレイ，ARグラスやゲーム機などが当たる！「2026 Winter Special Present」開催中 ↓全体の横幅を指定↓ ↓コンテンツエリア↓ ↓ヘッダー↓ ↓Hottest Game Now（ロゴ横広告）↓ ↓ユーティリティ↓ ↓基本メニュー↓ RSS
+
+↓アイコン/タイトル↓ 4Gamer年末恒例の「ゲーム業界著名人コメント集」企画。194名のクリエイターや経営者が2026年を振り返り，2027年への抱負を語る ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ PS5のディスク生産終了まで約1年。ディスクで“所有”できるゲームとは，実際どんなものなのか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ FEZでネカマして告られてゴメンなさい(^_^;)――「ファンタジーアース ゼロ」20周年に，あの日の真夜中のビターな修羅場を，あなたへ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ コンテンツ満載で目移りしがちな「白銀の城」序盤ガイド。君はシルバニアの生活を謳歌しているか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
+
+↓アイコン/タイトル↓ 天気に合わせて部隊を編成し，カードバトルを楽しもう！ 気軽に遊べる＆掘り下げると奥深…</p><p><img src="https://www.4gamer.net/games/999/G999905/20261223024/images/sns_image.jpg" alt="�Υץ쥼��ȡϥ����ߥ󥰥Ρ���PC��ǥ����ץ쥤��AR���饹�䥲���ൡ�ʤɤ������롪��2026 Winter Special Present�׳�����"></p>]]></description><source url="https://www.4gamer.net/games/999/G999905/20261223024/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/999/G999905/20261223024/images/sns_image.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/999/G999905/20261223024/images/sns_image.jpg"/></item>
+<item><title>Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC</title><link>https://www.nichepcgamer.com/archives/post-135219.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135219.html</guid><pubDate>Mon, 28 Dec 2026 07:58:58 +0000</pubDate><description><![CDATA[<p>Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC
+
+Intel Nove LakeデスクトップCPU (Nova Lake-S)が早くも海外ショップに掲載されました。 掲載されたモデルはCore Ultra 9 4970K BFCとCore Ultr...
+
+Intel Nove LakeデスクトップCPU (Nova Lake-S)が早くも海外ショップに掲載されました。
+
+掲載されたモデルはCore Ultra 9 4970K BFCとCore Ultra 7 4870K BFC、イギリスのLambdaTekにて掲載されました。
+
+Core Ultra 9 4970K BFC 税抜557.99ポンド / 税込669.59ポンド
+
+Core Ultra 7 4870K BFC 税抜399.94ポンド / 税込479.93ポンド
+
+Core Ultra 9 4970K BFCの主なスペックは、28コア(8P+16E+4LPE)、P-Coreベースクロック3.3GHz、P-Coreターボクロック5.5GHz。Core Ultra 7 4870K BFCの主なスペックは、24コア(8P+12E+4LPE)、P-Coreベースクロック3.3GHz、P-Coreターボクロック5.5GHz。(※スペックは リーク に基づく)
+
+いずれもBFC付きのbLLC (Big Last Level Cache)搭載モデルとなっており、144MBのキャッシュを備えます。
+
+気になるお値段は、 28コアモデルのCore Ultra 9 4970K BFC が税抜557.99ポンド、税込669.59ポンド。(税率20％) 日本円にすると、 税抜で約115,500円、税込で約138,600円。 (1ポンド＝207円換算)
+
+24コアモデルのCore Ultra 7 4870K BFC が税抜399.94ポンド、税込479.93ポンド。日本円にすると、 税抜で約70,360円…</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2025/01/intel-core-nova-lake-top2.jpg" alt="Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-135219.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2025/01/intel-core-nova-lake-top2.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2025/01/intel-core-nova-lake-top2.jpg"/></item>
+<item><title>Apple初売り2027の無料壁紙5種類！購入不要で今すぐ入手</title><link>https://iphone-mania.jp/apple-611079/</link><guid isPermaLink="true">https://iphone-mania.jp/apple-611079/</guid><pubDate>Mon, 28 Dec 2026 07:17:59 +0000</pubDate><description><![CDATA[<p>Apple初売り2027の無料壁紙5種類！購入不要で今すぐ入手
+
+Appleが、2027年の「Appleの初売り」に合わせて、だるまを描いた無料壁紙を公開しました。iPhone、iPhone Duo、iPad、Mac、Apple Watch向けの全5種類です。商品を購入する必要はなく、初売り開始前の12月28日時点でダウンロードできます。
+
+Apple初売り2027の無料壁紙5種類！購入不要で今すぐ入手
+
+Appleが、2027年の「Appleの初売り」に合わせて、だるまを描いた 無料壁紙 を公開しました。iPhone、iPhone Duo、iPad、Mac、Apple Watch向けの 全5種類 です。商品を購入する必要はなく、初売り開始前の12月28日時点でダウンロードできます。
+
+2027年の「Appleの初売り」 は、1月2日から5日までの4日間です。壁紙はAppleのオンラインストアで「限定壁紙プレゼント」と案内されており、5種類とは 端末ごとに用意された画像の数 を指します。
+
+iPhone用は、ハートの目、ウインク、見開いた目という表情の異なる3つのだるまを縦に配置したデザインです。中央のだるまはAppleロゴの形をしており、iPadとMac用では3つが横に並びます。Apple Watch用に描かれているのは、ウインク顔だけです。iPhone Duo用も3つの表情を楽しめる構図で、9to5Macは外側ディスプレイ向けと伝えています。
+
+配布ページは サインイン不要 で開けます。ただし、機種やOSの細かな条件、配布の終了日は不明です。
+
+入手先は、Apple公式の限定壁紙ダウンロードページです。記事末尾のSourceに掲載したリンクから開けます。「iPhone用」「Mac用」など5つのリンクから自分の端末に合うものを選び、表示された画像を保存しましょう。
+
+iPhoneについては、「設定」の「壁紙」で「新しい壁紙を追加」をタップし、「写真」から画像を選ぶ手順をAppleが案内しています。筆者のiPhone15 Proでも、ダウンロードから設定まではスムーズで…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/28/042d00fffcf5558b80c341eff95fc195.png" alt="Apple初売り2027の無料壁紙5種類！購入不要で今すぐ入手"></p>]]></description><source url="https://iphone-mania.jp/apple-611079/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/042d00fffcf5558b80c341eff95fc195.png" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/042d00fffcf5558b80c341eff95fc195.png"/></item>
+<item><title>iOS26サポートはいつまで？過去5年は37日〜64日で11月が最後か</title><link>https://iphone-mania.jp/ios-611070/</link><guid isPermaLink="true">https://iphone-mania.jp/ios-611070/</guid><pubDate>Mon, 28 Dec 2026 06:05:29 +0000</pubDate><description><![CDATA[<p>iOS26サポートはいつまで？過去5年は37日〜64日で11月が最後か
+
+iPhone向けのiOS26に、12月に行われた2回のアップデートがどちらも配信されませんでした。最後の更新は、現地時間11月9日のiOS26.7.3です。Appleは更新の終了を発表していませんが、11月9日が最後だった可能性があります。
+
+iOS26サポートはいつまで？過去5年は37日〜64日で11月が最後か
+
+iPhone向けのiOS26に、12月に行われた2回のアップデートがどちらも配信されませんでした 。最後の更新は、現地時間11月9日のiOS26.7.3です。Appleは更新の終了を発表していませんが、 11月9日が最後だった可能性があります 。
+
+過去5年を集計すると、1つ前のiOSの全機種向け更新は新しいiOSの公開から37日〜64日で止まっていました。更新の再開を待つよりも、iOS27へアップデートする方が現実的でしょう。
+
+12月14日、Appleのセキュリティ更新一覧には最初「iOS26.7.4・iPhone11以降」とありました。しかし12月16日にiPhoneの記載が消えています。Appleは理由も今後の予定も説明せず、過去のiOSの例が手がかりです。
+
+新しいiOSの公開日から、1つ前のiOS（旧iOS）の更新が途切れるまでの日数を過去5年で集計しました。対象は、そのiOSに対応するすべてのiPhoneに届いた「全機種向け」の更新です。
+
+※現地時間。Appleのセキュリティ更新の一覧をもとに筆者が集計
+
+iOS26を除いた過去4回の日数は37日〜64日で平均は約49日となり、 iOS26の56日間もこの範囲に入ります 。5年とも、全機種向けの最後の更新が出たのは10月25日〜11月19日です。次の12月11日〜12月14日の更新では、対象が一部のiPhoneに限られるか、…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2025/09/15/iOS26-icon.jpg" alt="iOS26サポートはいつまで？過去5年は37日〜64日で11月が最後か"></p>]]></description><source url="https://iphone-mania.jp/ios-611070/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2025/09/15/iOS26-icon.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2025/09/15/iOS26-icon.jpg"/></item>
 <item><title>GeForce RTX 3070 Ti、大手3社のおおまかな再販台数が明らかに</title><link>https://www.nichepcgamer.com/archives/post-135207.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135207.html</guid><pubDate>Mon, 28 Dec 2026 05:49:44 +0000</pubDate><description><![CDATA[<p>GeForce RTX 3070 Ti、大手3社のおおまかな再販台数が明らかに
 
 大手3社のGeForce RTX 3070 Tiのおおまかな再販台数が判明しました。 中国語圏フォーラム博板堂のハードウェアリーカー、高手一号氏は以下のようの述べています。 Palit、GALAX、...
@@ -121,7 +362,7 @@ iPhoneやiPad、Android向けのGmailアプリでは、引き続きGmail以外�
 また、iPhoneの標準「メール」アプリやMicrosoft Outlookなど、Gmail以外のメールアプリでGmailのメールを送受信する場合も、今回の仕様変更による影響はありません。
 
 Googleはユーザーからのフィードバックを受け、Gmailから別のメールアドレスを使ってメールを送信できる「送信元」機能の提供を継続することを決…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/28/ezgif-6cc150dd427d8334.jpg" alt="Gmailが2027年1月に仕様変更〜廃止される2つの機能とは？"></p>]]></description><source url="https://iphone-mania.jp/apple-611073/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/ezgif-6cc150dd427d8334.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/28/ezgif-6cc150dd427d8334.jpg"/></item>
-<item><title>��������󥸥���š�����֥������Ϥ������饲�����Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ���ϡ��ɥ뤬�����ä�������ʬ�κ�ꤿ����������뤿���ɬ�פʤ��ȡΥ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/991/G999101/20261228002/</link><guid isPermaLink="true">https://www.4gamer.net/games/991/G999101/20261228002/</guid><pubDate>Mon, 28 Dec 2026 04:30:00 +0000</pubDate><description><![CDATA[<p>���������󥸥������š��������֥������Ϥ������饲�������Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ����ϡ��ɥ뤬�����ä�������ʬ�κ��ꤿ�������������뤿����ɬ�פʤ��ȡΥ��󥿥ӥ塼��
+<item><title>���������󥸥������š��������֥������Ϥ������饲�������Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ����ϡ��ɥ뤬�����ä�������ʬ�κ��ꤿ�������������뤿����ɬ�פʤ��ȡΥ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/991/G999101/20261228002/</link><guid isPermaLink="true">https://www.4gamer.net/games/991/G999101/20261228002/</guid><pubDate>Mon, 28 Dec 2026 04:30:00 +0000</pubDate><description><![CDATA[<p>���������󥸥������š��������֥������Ϥ������饲�������Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ����ϡ��ɥ뤬�����ä�������ʬ�κ��ꤿ�������������뤿����ɬ�פʤ��ȡΥ��󥿥ӥ塼��
 
 2026年12月26日に開催された「大阪ゲームダンジョン2」で，主催の岩崎匠史氏に話を聞いた。会場1.9倍拡大や年2回化構想，「インディー」という言葉の揺らぎ，生成AI時代の作家性と先着順への悩みま…
 
@@ -135,7 +376,7 @@ Googleはユーザーからのフィードバックを受け、Gmailから別の
 
 ↓アイコン/タイトル↓ コンテンツ満載で目移りしがちな「白銀の城」序盤ガイド。君はシルバニアの生活を謳歌しているか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
-↓アイ…</p><p><img src="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg" alt="��������󥸥���š�����֥������Ϥ������饲�����Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ���ϡ��ɥ뤬�����ä�������ʬ�κ�ꤿ����������뤿���ɬ�פʤ��ȡΥ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/991/G999101/20261228002/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg"/></item>
+↓アイ…</p><p><img src="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg" alt="���������󥸥������š��������֥������Ϥ������饲�������Ĥ������פ���2ǯȾ��AI�Ƿ��ˤ����ϡ��ɥ뤬�����ä�������ʬ�κ��ꤿ�������������뤿����ɬ�פʤ��ȡΥ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/991/G999101/20261228002/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/991/G999101/20261228002/SS/003.jpg"/></item>
 <item><title>片手で握れるワイド折りたたみ「moto razr x」、中国で予約開始！1月7日登場</title><link>https://smhn.info/202612-moto-razr-x-china-reservation-january-7</link><guid isPermaLink="true">https://smhn.info/202612-moto-razr-x-china-reservation-january-7</guid><pubDate>Mon, 28 Dec 2026 04:29:21 +0000</pubDate><description><![CDATA[<p>片手で握れるワイド折りたたみ「moto razr x」、中国で予約開始！1月7日登場
 
 Motorola初のワイド型折りたたみスマートフォン「moto razr x」の予約受付が12月24日、中国の通販大手・京東（JD.com）で始まりました。発売は2027年1月7日です。京東とMotorolaの予約ポスターには、画面が点灯した本体の姿がはっきりと写っています。閉じ...
@@ -242,7 +483,7 @@ Core i5-1235UやDVD-ROMドライブ搭載の15.6型ノートPCが41,580円！Qua
 主な仕様は、ディスプレイ解像度が1,366×768ドット、メモリが8GB(空きスロット×0)、ストレージが256GB SSD、OSがWindows 11 Pro。インターフェイスには、HDMIやUSB Type-C、SDカードスロットなどを備えるほか、Webカメラや無線LAN機能、DVD-ROMドライブを搭載しています。
 
 セール期間は2027年1月12日（火）までとなっています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/401/a1.jpg" alt="Core i5-1235UやDVD-ROMドライブ搭載の15.6型ノートPCが41,580円！Qualitの中古Cランク品が期間限定セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168401.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/401/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/401/a1.jpg"/></item>
-<item><title>���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ�Ρɤ򥲡���ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/014/G101490/20261216009/</link><guid isPermaLink="true">https://www.4gamer.net/games/014/G101490/20261216009/</guid><pubDate>Mon, 28 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ��Ρɤ򥲡����ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��
+<item><title>���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ��Ρɤ򥲡����ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/014/G101490/20261216009/</link><guid isPermaLink="true">https://www.4gamer.net/games/014/G101490/20261216009/</guid><pubDate>Mon, 28 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ��Ρɤ򥲡����ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��
 
 Tencent傘下のFizzglee Studioが手がける新作「チェイシング・カレイドライダー」の期間限定テスト「ドキドキテスト」が12月17日に始まった。責任者のClamkie氏に開発経緯や恋愛…
 
@@ -256,7 +497,7 @@ Tencent傘下のFizzglee Studioが手がける新作「チェイシング・カ�
 
 ↓アイコン/タイトル↓ コンテンツ満載で目移りしがちな「白銀の城」序盤ガイド。君はシルバニアの生活を謳歌しているか？ ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
-↓アイコン/タイトル↓ 天気に合わせて部隊を編成し…</p><p><img src="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg" alt="���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ�Ρɤ򥲡���ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/014/G101490/20261216009/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg"/></item>
+↓アイコン/タイトル↓ 天気に合わせて部隊を編成し…</p><p><img src="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg" alt="���������ߥХ����פʤΤ˥졼���򤢤��Ƽ����������������Τ��Ρɤ򥲡����ˡ��֥��������󥰡����쥤�ɥ饤�����פ��ܵ��������Ǥ���3D������RPG�Υ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/014/G101490/20261216009/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/014/G101490/20261216009/SS/028.jpg"/></item>
 <item><title>他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意</title><link>https://smhn.info/202612-meta-muse-network-real-name-visible</link><guid isPermaLink="true">https://smhn.info/202612-meta-muse-network-real-name-visible</guid><pubDate>Mon, 28 Dec 2026 02:13:37 +0000</pubDate><description><![CDATA[<p>他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意
 
 Metaは12月21日（米国時間）、AIエージェント「Muse」同士をつなぐ新機能「Museネットワーク」の提供を始めました。自分のMuseが友人や家族のMuseと裏でやり取りし、食事の日程などを決めてくれるもので、10月にMuseが上陸した日本でも利用できます。ところが使い始め...
@@ -1225,6 +1466,19 @@ Amazon初売りは1月3日（日）9時から1月7日（木）23時59分まで�
 アマゾンジャパンが Amazon初売り の開催を発表した。期間は 1月3日（日）9時から1月7日（木）23時59分までの5日間 だ。テーマは「いい一年を、笑顔で始めよう。」で、今年も「スマイルSale」の名前で案内されている。
 
 カスタマーレビュー星3.5以上の商品を中心に、 Amazon デバイス、 家電 、日用品、ファッション、食品・飲料が特価になる。福袋のほか、プレミアムブランドセール、 家電 の特集2つ、寒さ対策特集も同じ…</p><p><img src="https://gori.me/uploads/2026/12/1798328290837-Amazon-New-Years-Sale-2027-01.jpg" alt="Amazon初売り2027、1月3日9時から5日間。福袋と最大5,000ポイント上乗せ"></p>]]></description><source url="https://gori.me/amazon/amazon-sale/174263">gori.me</source><media:content url="https://gori.me/uploads/2026/12/1798328290837-Amazon-New-Years-Sale-2027-01.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/12/1798328290837-Amazon-New-Years-Sale-2027-01.jpg"/></item>
+<item><title>Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html</guid><pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール
+
+14コア(Pコア6、Eコア8)/20スレッドのCore i5-13500Tを搭載したDELL製ミニPC「OptiPlex 7010 Micro」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で特価販売中。
+
+Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール
+
+14コア(Pコア6、Eコア8)/20スレッドのCore i5-13500Tを搭載したDELL製ミニPC「OptiPlex 7010 Micro」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で特価販売中 。
+
+今回販売されているのは、「気にならない程度の打痕や塗装剥がれなどがある」(同店)というBランク中古品で、販売価格は63,360円。保証期間は12か月となっています。
+
+主な仕様は、メモリが16GB、ストレージが256GB SSD、OSがWindows 11 Pro。インターフェイスには、HDMIやUSB 3.2 Type-Aなどを備え、Wi-Fi 6対応の無線LAN機能も搭載しています。
+
+セール期間は1月12日までとなっています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg" alt="Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg"/></item>
 <item><title>Amazon初売りは1月3日9時から5日間！ポイントアップは12月29日からエントリー受付</title><link>https://smhn.info/202612-amazon-new-year-sale-january-2027</link><guid isPermaLink="true">https://smhn.info/202612-amazon-new-year-sale-january-2027</guid><pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>Amazon初売りは1月3日9時から5日間！ポイントアップは12月29日からエントリー受付
 
 Amazonは2027年1月3日（日）9時から、年始の大型セール「Amazon 初売り」を開催します。期間は1月7日（木）23時59分までの5日間。今回の値下げ対象は、Amazonデバイスや家電、日用品、ファッション、食品など。カスタマーレビューが星3.5以上の商品を中心に揃える...
@@ -1246,19 +1500,6 @@ Amazonは2027年1月3日（日）9時から、年始の大型セール「 Amazon
 そして家電分野では2つの特集を展開。「 新春プロ厳選の逸品家電 」では、パソコンやテレビ、冷蔵庫、ゲーミング機器など値の張る商品を中心に扱います。
 
 一方の「 暮らしが変わる家電特集 」には、ロボット掃除機や食器洗い機に加えて、イヤホン、プロジェクター、スマートホーム…</p><p><img src="https://smhn.info/wp-content/uploads/2026/12/amazon-new-year-sale-2027-keyvisual.webp" alt="Amazon初売りは1月3日9時から5日間！ポイントアップは12月29日からエントリー受付"></p>]]></description><source url="https://smhn.info/202612-amazon-new-year-sale-january-2027">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/12/amazon-new-year-sale-2027-keyvisual.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/12/amazon-new-year-sale-2027-keyvisual.webp"/></item>
-<item><title>Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html</guid><pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール
-
-14コア(Pコア6、Eコア8)/20スレッドのCore i5-13500Tを搭載したDELL製ミニPC「OptiPlex 7010 Micro」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で特価販売中。
-
-Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール
-
-14コア(Pコア6、Eコア8)/20スレッドのCore i5-13500Tを搭載したDELL製ミニPC「OptiPlex 7010 Micro」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で特価販売中 。
-
-今回販売されているのは、「気にならない程度の打痕や塗装剥がれなどがある」(同店)というBランク中古品で、販売価格は63,360円。保証期間は12か月となっています。
-
-主な仕様は、メモリが16GB、ストレージが256GB SSD、OSがWindows 11 Pro。インターフェイスには、HDMIやUSB 3.2 Type-Aなどを備え、Wi-Fi 6対応の無線LAN機能も搭載しています。
-
-セール期間は1月12日までとなっています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg" alt="Core i5-13500Tや16GBメモリを搭載したDELL製ミニPCが63,360円、Qualitの中古Bランク品が期間限定セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168376.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2168/376/a1.jpg"/></item>
 <item><title>6.7インチAndroidスマホ「nubia S2 Lite」が21,800円！未使用品が大量入荷</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2168319.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2168319.html</guid><pubDate>Sun, 27 Dec 2026 02:30:00 +0000</pubDate><description><![CDATA[<p>6.7インチAndroidスマホ「nubia S2 Lite」が21,800円！未使用品が大量入荷
 
 ZTE製の6.7インチスマートフォン「nubia S2 Lite」の未使用品が、イオシス各店に大量入荷。
@@ -3249,6 +3490,15 @@ NM10は、MC2L-80 8mmデュアル磁気回路・デュアルキャビティシ�
 Stardustは、⽚側に1基のダイナミックドライバーと4基のバランスドアーマチュアドライバーを搭載した、5ドライバー・ハイブリッド構成を採⽤しています。低域から中低域には、専⽤設計の10mm PU＋LCP複合振動板ダイナミックドライバーを配置。⼒強い低域の量感と明瞭な輪郭を両⽴し、⾳楽に⾃然な厚みと躍動感をもたらします。 中域から⾼域には4基のBAドライバーを採⽤しています。各ドライバーの特性を活かすことで、ボーカルの⾃然な存在感、楽器の繊細なニュアンス、明瞭で伸びやかな⾼域表現を追求しています。異なる駆動⽅式を組み合わせることで、低域の迫⼒と中⾼域の精密な描写を両⽴。⾳楽の各要素を⾃然に描き分けながら、全体としてまとまりのあるサウンドを⽬指しています。
 
 Stardustの低域には、10mm⼝径のPU＋LCP複合振動板ダイナミックドライバーを採⽤しています。振動板は、LCP（液晶ポリマー）ドームとPU（ポリウレタン）素材を組み合わせた複合構造です。LCPドームの⾼い剛性とPU素材による安定した振動特性を活かし、低域再⽣に求められる応答性とコントロール性能を追求しています。 これにより、深く沈み込むサブベースから中低域まで、豊かな量感と明瞭な輪郭を備えた再⽣を⽬指しています。キ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/Kiwi-Ears-Stardust.webp" alt="【12/12発売】Kiwi Earsから1DD＋4BAによる5ドライバー・ハイブリッド構成の有線イヤホン Stardust が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1565113">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/Kiwi-Ears-Stardust.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/Kiwi-Ears-Stardust.webp"/></item>
+<item><title>【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！</title><link>https://e-earphone.blog/?p=1565102</link><guid isPermaLink="true">https://e-earphone.blog/?p=1565102</guid><pubDate>Fri, 25 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！
+
+こんにちは！e☆イヤホンのPRスタッフです！ 今回はEarFunからの新製品のご紹介です。 EarFun Wave Pro X 2026年12月25日発売！ 【同軸デュアルドライバーが生み出す、妥協なき高音質】 独自のD […]
+
+【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！
+
+独自のDCAA™（Dual-Coaxial Acoustic Architecture）を採用。40mm大口径ドライバーが深みのある低音と豊かなダイナミクスを生み出し、10mm高精度ドライバーがボーカルや楽器の繊細なニュアンスまで鮮明に描き出します。さらに、2つのドライバーを同軸配置することで、音の定位や帯域のつながりを自然に再現。 最新世代Qualcomm QCC3095 BluetoothオーディオSoCとBluetooth 6.0対応により、低消費電力で安定したワイヤレス接続を実現し、電波環境が混雑した状況でも途切れにくい再生を可能にします。音の細部までクリアに描写し、ワイヤレスでも高精細な音質を維持します。
+
+新たに進化したEarFun独自のANC技術「QuietSmart 3.5」により、環境に応じた最適なノイズ制御を実現。外部ノイズを高精度に解析し、さまざまな環境で効果的にノイズを低減します。 さらに4段階のノイズキャンセリング調整に対応し、シーンに合わせた最適な静寂を提供。周囲の雑音を効果的に抑え、音楽やコンテンツに深く集中できるリスニング環境を実現します。 ※より高いノイズキャンセリング効果を得るには、耳との間に隙間ができないよ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp" alt="【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1565102">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp"/></item>
 <item><title>【e☆イヤホン・ラボ】Hematite（ヘマタイト）発売【オーディオコンディショナー】</title><link>https://e-earphone.blog/?p=1565191</link><guid isPermaLink="true">https://e-earphone.blog/?p=1565191</guid><pubDate>Fri, 25 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【e☆イヤホン・ラボ】Hematite（ヘマタイト）発売【オーディオコンディショナー】
 
 こんにちはがっきーです( ´ ▽ ` )ﾉ ＜今年ももうわずか信じられない！！）新製品、発売のお知らせです！ e☆イヤホン・ラボ Hematite 3.5-3.5¥32,000‐3.5mm（シングルエンド出力）専用 e☆ […]
@@ -3268,15 +3518,6 @@ e☆イヤホン・ラボが作ったポータブル向けの小さな“整音�
 縁の下の力持ちとして、効く場所にちゃんと効かせたい、という思いで設計しています。
 
 ここ10年くらいで身の回りの高周波ノイズは確実に増えたと思っています。 5Gの普及やWi-Fiの進化、ワイヤレスイヤホンやスマートウォッチ等のBluetooth搭載機器の増加など、無線で通信する機器が一気に身近になりました。 それに加えてUSB-C充電器やワイヤレス充電器、LED照明など、「効率よく電力を変換するために、内部で高速に電気を切り替えている電源」も日常的に増えています。 その結果、以前より電磁的…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/80ec93f73414fe30f3df143d558a3a69.png" alt="【e☆イヤホン・ラボ】Hematite（ヘマタイト）発売【オーディオコンディショナー】"></p>]]></description><source url="https://e-earphone.blog/?p=1565191">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/80ec93f73414fe30f3df143d558a3a69.png" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/80ec93f73414fe30f3df143d558a3a69.png"/></item>
-<item><title>【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！</title><link>https://e-earphone.blog/?p=1565102</link><guid isPermaLink="true">https://e-earphone.blog/?p=1565102</guid><pubDate>Fri, 25 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！
-
-こんにちは！e☆イヤホンのPRスタッフです！ 今回はEarFunからの新製品のご紹介です。 EarFun Wave Pro X 2026年12月25日発売！ 【同軸デュアルドライバーが生み出す、妥協なき高音質】 独自のD […]
-
-【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！
-
-独自のDCAA™（Dual-Coaxial Acoustic Architecture）を採用。40mm大口径ドライバーが深みのある低音と豊かなダイナミクスを生み出し、10mm高精度ドライバーがボーカルや楽器の繊細なニュアンスまで鮮明に描き出します。さらに、2つのドライバーを同軸配置することで、音の定位や帯域のつながりを自然に再現。 最新世代Qualcomm QCC3095 BluetoothオーディオSoCとBluetooth 6.0対応により、低消費電力で安定したワイヤレス接続を実現し、電波環境が混雑した状況でも途切れにくい再生を可能にします。音の細部までクリアに描写し、ワイヤレスでも高精細な音質を維持します。
-
-新たに進化したEarFun独自のANC技術「QuietSmart 3.5」により、環境に応じた最適なノイズ制御を実現。外部ノイズを高精度に解析し、さまざまな環境で効果的にノイズを低減します。 さらに4段階のノイズキャンセリング調整に対応し、シーンに合わせた最適な静寂を提供。周囲の雑音を効果的に抑え、音楽やコンテンツに深く集中できるリスニング環境を実現します。 ※より高いノイズキャンセリング効果を得るには、耳との間に隙間ができないよ…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp" alt="【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！"></p>]]></description><source url="https://e-earphone.blog/?p=1565102">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/EarFun-Wave-Pro-X.webp"/></item>
 <item><title>【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167958.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2167958.html</guid><pubDate>Fri, 25 Dec 2026 01:59:11 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】HUAWEI WATCH FIT 4 Proが約7,600円引きでAmazonセール中
 
 Amazonにおいて、HUAWEIのスマートウォッチ「WATCH FIT 4 Pro」(ブラック)が、 直近価格から7,590円引きの2万5,800円 で販売中だ。
@@ -4136,17 +4377,6 @@ SNKの格闘ゲーム大会の集大成となる「SNK World Championship 2026�
 ケースで立てて使う様子。手前が杖の形のペン（公式のイメージ）
 
 電源を入れてからも遊び心は続き、専用アプリ「Casas de Hogwarts（ホグワーツの寮）」で自分の寮を選べます。グリフィンドール、スリザリン、レイブンクロー、ハッフルパフから選ぶと、壁紙やテーマ、画面の色が変化。アラームや通知音まで作品…</p><p><img src="https://smhn.info/wp-content/uploads/2026/12/positivo-vision-tab-11-harry-potter-case.webp" alt="ハリー・ポッターの杖がペンに！公式タブレット「Vision Tab 11 Harry Potter」登場"></p>]]></description><source url="https://smhn.info/202612-positivo-vision-tab-11-harry-potter-wand-pen-brazil">すまほん!!</source><media:content url="https://smhn.info/wp-content/uploads/2026/12/positivo-vision-tab-11-harry-potter-case.webp" medium="image"/><media:thumbnail url="https://smhn.info/wp-content/uploads/2026/12/positivo-vision-tab-11-harry-potter-case.webp"/></item>
-<item><title>Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html</guid><pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール
-
-Core i5-9500(6コア/6スレッド)を搭載したDELL製デスクトップPC「Optiplex 3070 3000SFF」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で期間限定セール中。
-
-Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール
-
-Core i5-9500(6コア/6スレッド)を搭載したDELL製デスクトップPC「Optiplex 3070 3000SFF」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で期間限定セール中 。
-
-今回販売されているのは、「傷や使用感が見られる」(同店)というCランク中古品で、販売価格は41,800円。保証期間は12か月となっています。
-
-主な仕様は、メモリが8GB(空きスロット×1)、ストレージが256GB M.2 SATA SSD、OSがWindows 11 Pro。インターフェイスには、DisplayPortやHDMI、VGAなどを備えるほか、DVDマルチドライブを搭載しています。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg" alt="Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg"/></item>
 <item><title>�ե��������ɤΡȤ��Ĥ��βơɤ򥲡����ˡ���Finnish Cottage Simulator�׳�ȯ�Ԥ�ʹ�����ζ������餷��������ͳ�Υ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/069/G106938/20261222002/</link><guid isPermaLink="true">https://www.4gamer.net/games/069/G106938/20261222002/</guid><pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>�ե��������ɤΡȤ��Ĥ��βơɤ򥲡����ˡ���Finnish Cottage Simulator�׳�ȯ�Ԥ�ʹ�����ζ������餷��������ͳ�Υ��󥿥ӥ塼��
 
 サウナに入り，釣りをして，ビールを飲む。「Finnish Cottage Simulator」は，フィンランドのコテージ暮らしがテーマの生活シム。密造酒作りという要素もある本作は，どんな考えで作られ…
@@ -4162,6 +4392,17 @@ Core i5-9500(6コア/6スレッド)を搭載したDELL製デスクトップPC「
 ↓アイコン/タイトル↓ 本日20周年を迎えたWiiの特徴は，直感的操作だけではない。「Wiiチャンネル」「WiiConnect24」が目指したものは今，人々の手の中にある ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
 ↓アイコン/タイトル↓ 俺，この仕事が終わったらGTA…</p><p><img src="https://www.4gamer.net/games/069/G106938/20261222002/SS/001.jpg" alt="�ե��������ɤΡȤ��Ĥ��βơɤ򥲡����ˡ���Finnish Cottage Simulator�׳�ȯ�Ԥ�ʹ�����ζ������餷��������ͳ�Υ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/069/G106938/20261222002/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/069/G106938/20261222002/SS/001.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/069/G106938/20261222002/SS/001.jpg"/></item>
+<item><title>Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html</guid><pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate><description><![CDATA[<p>Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール
+
+Core i5-9500(6コア/6スレッド)を搭載したDELL製デスクトップPC「Optiplex 3070 3000SFF」の中古品が、横河レンタ・リースが運営する通販サイト「Qualit」で期間限定セール中。
+
+Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール
+
+Core i5-9500(6コア/6スレッド)を搭載したDELL製デスクトップPC「Optiplex 3070 3000SFF」の中古品が、横河レンタ・リースが運営する 通販サイト「Qualit」で期間限定セール中 。
+
+今回販売されているのは、「傷や使用感が見られる」(同店)というCランク中古品で、販売価格は41,800円。保証期間は12か月となっています。
+
+主な仕様は、メモリが8GB(空きスロット×1)、ストレージが256GB M.2 SATA SSD、OSがWindows 11 Pro。インターフェイスには、DisplayPortやHDMI、VGAなどを備えるほか、DVDマルチドライブを搭載しています。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg" alt="Core i5-9500やDVDマルチドライブ搭載のDELL製スリムPCが41,800円、Qualitの中古Cランク品セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2167485.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/485/a1.jpg"/></item>
 <item><title>【福袋2027】Xiaomiの新春福袋販売開始｜全11種類で家電やPC周辺機器、ガジェット類など</title><link>https://komameblog.jp/sale/lb2027-xiaomi/</link><guid isPermaLink="true">https://komameblog.jp/sale/lb2027-xiaomi/</guid><pubDate>Thu, 24 Dec 2026 02:52:59 +0000</pubDate><description><![CDATA[<p>【福袋2027】Xiaomiの新春福袋販売開始｜全11種類で家電やPC周辺機器、ガジェット類など
 
 シャオミ公式オンラインストアにて、2027年向けの新春福袋が販売されました。ラインナップはヘルスケアからハイエンドスマホまで、全部で11種類。いずれも中身は公開されています。福袋の概要販売ショップシャオミ公式オンラインストア販売期間2026...
@@ -4257,6 +4498,21 @@ iPhone Maniaが集計しているApple直販価格や中古相場と比べても
 iPhone初期化でeSIMは消す？使い続ける場合と手放す場合の違い
 
 iPhone Maniaが12月22日に確認した時点で、 Apple直販のiPhone16（128GB）は139,800円 です。今回の95,904円はそれより43,896円安く、中古販売の相場（128GBで115,920円）と比べても20,016円下回ります…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2025/04/11/Apple-iPhone-16-lineup-240909_big.large_2x.jpg" alt="ワイモバイルでiPhone16が95,904円に値下げ〜新規・MNP対象、在庫限り"></p>]]></description><source url="https://iphone-mania.jp/carrier-610766/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2025/04/11/Apple-iPhone-16-lineup-240909_big.large_2x.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2025/04/11/Apple-iPhone-16-lineup-240909_big.large_2x.jpg"/></item>
+<item><title>パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]</title><link>https://pc.watch.impress.co.jp/docs/topic/special/2166215.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/special/2166215.html</guid><pubDate>Thu, 24 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]
+
+開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった。「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ。
+
+パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？
+
+開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった。「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ。
+
+中でも注目したいのが、GeForce RTX 5070 Tiを2枚搭載した「 iiyama PC SOLUTION-W1X8-R77-UKDX 」だ。標準構成の直販価格は99万9,700円となる。
+
+これらのモデルにおいて、Strataでどのように性能が変化するのか？今回ユニットコムから、全8構成に加え、5種類のビデオカードをそれぞれ1枚で使った場合の性能測定結果を提供してもらった。回答を書き進める速さと、最初のひと言が出るまでの待ち時間に分けて、デュアルGPUの効果を見ていこう。
+
+たとえば、社外秘の新製品の仕様書と旧製品の仕様書をAIに読み込ませ、変更点を表にまとめてもらう。あるいは、研究室に蓄積した実験記録から、特定の条件で行なった実験を抜き出す。
+
+こうし…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg" alt="パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/topic/special/2166215.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg"/></item>
 <item><title>マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター</title><link>https://pc.watch.impress.co.jp/docs/news/2167537.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2167537.html</guid><pubDate>Thu, 24 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター
 
 マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した。価格は2万7,940円。
@@ -4274,21 +4530,6 @@ G-MASTER GCB2784HSU-B1Aは、曲率1,500Rの湾曲VAパネルを採用した27�
 インターフェイスは、HDMI 2基、DisplayPort、2W+2Wスピーカー、3.5mmステレオミニジャックを装備。USB 2.0 2基のハブ機能も備える。
 
 本体サイズは610.5×213×409～553mm、重量は5.4kg。スタンドは、-5～23度のチルト、左右45度ずつのスイベル、左右90度ずつのピボット、150mmの高さ調整が可能。100×100mmのVESAマウント…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2167/537/01.jpg" alt="マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2167537.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2167/537/01.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2167/537/01.jpg"/></item>
-<item><title>パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]</title><link>https://pc.watch.impress.co.jp/docs/topic/special/2166215.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/topic/special/2166215.html</guid><pubDate>Thu, 24 Dec 2026 02:00:00 +0000</pubDate><description><![CDATA[<p>パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]
-
-開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった。「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ。
-
-パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？
-
-開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。これを受けてパソコン工房を運営するユニットコムが用意したのは、同一GPU 2基構成から、異なるGPUを組み合わせたものまで、全8構成のAI PCだった。「SOLUTION∞ Workstation」ブランドの製品で、直販価格は59万9,800円からだ。
-
-中でも注目したいのが、GeForce RTX 5070 Tiを2枚搭載した「 iiyama PC SOLUTION-W1X8-R77-UKDX 」だ。標準構成の直販価格は99万9,700円となる。
-
-これらのモデルにおいて、Strataでどのように性能が変化するのか？今回ユニットコムから、全8構成に加え、5種類のビデオカードをそれぞれ1枚で使った場合の性能測定結果を提供してもらった。回答を書き進める速さと、最初のひと言が出るまでの待ち時間に分けて、デュアルGPUの効果を見ていこう。
-
-たとえば、社外秘の新製品の仕様書と旧製品の仕様書をAIに読み込ませ、変更点を表にまとめてもらう。あるいは、研究室に蓄積した実験記録から、特定の条件で行なった実験を抜き出す。
-
-こうし…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg" alt="パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/topic/special/2166215.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2166/215/04.jpg"/></item>
 <item><title>【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html</guid><pubDate>Thu, 24 Dec 2026 01:41:14 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！
 
 Amazonにおいて、スナック菓子がお買い得だ。カルビー「ピザポテトBIG」(126g)×12袋セットは、 12月21日の価格から263円引きと210円引きクーポンで、3,329円 にて購入できる。チーズとトマト、スパイスの複雑な味わいが楽しめるという、ピザ風ポテトチップス。満足感ある126g入りのビッグサイズだ。
@@ -4572,15 +4813,6 @@ Bionic for iOSは、AIとのチャットやリモートエージェントの操�
 バラバラなタスク管理にむちゃくちゃ便利なClaude Duet
 
 筆者は仕事が嫌いだ。以前はJiraやTrelloなどのアジャイルスクラム的なカンバンボード管理を試し…</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2167/383/02-duet-intro.png" alt="【AIこんな感じで使ってます】AIデータ基盤エンジニアはAIをこう使っている"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/column/ai-relay/2167383.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2167/383/02-duet-intro.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2167/383/02-duet-intro.png"/></item>
-<item><title>ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」</title><link>https://pc.watch.impress.co.jp/docs/news/2167501.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2167501.html</guid><pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」
-
-※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
-
-ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」
-
-※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」を Twitch と YouTube で配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
-
-12月17日の配信では、同日に実装されたスト6の最新パッチをチェック。ガチくん、ぷげらさんの2人で、実際にゲームをプレイしながら調整内容を確認しました。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png" alt="ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2167501.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png"/></item>
 <item><title>iPhone18とMacBook Neo 2は値上げ回避なるか〜2027年の製品展望</title><link>https://iphone-mania.jp/apple-610794/</link><guid isPermaLink="true">https://iphone-mania.jp/apple-610794/</guid><pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>iPhone18とMacBook Neo 2は値上げ回避なるか〜2027年の製品展望
 
 Bloombergのマーク・ガーマン記者が、2026年最後となるポッドキャスト「Power On」で、2027年にAppleが発売する見込みの新製品について、同僚のブラド・サボフ氏（Vlad Savov氏）およびテックレポーターのクリス・ウェルチ氏と意見を交わしています。
@@ -4598,6 +4830,15 @@ Bloombergのマーク・ガーマン記者が、2026年最後となるポッド�
 MacBook Neo 2は12GBメモリ搭載で価格維持なるか
 
 出演者からは、MacBook Neoの手頃な販売価格やキーボードの打鍵感、携帯性などを評価する意見が出ています。…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/24/MacBook-Neo-2-AH-1224_1200.jpg" alt="iPhone18とMacBook Neo 2は値上げ回避なるか〜2027年の製品展望"></p>]]></description><source url="https://iphone-mania.jp/apple-610794/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/24/MacBook-Neo-2-AH-1224_1200.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/24/MacBook-Neo-2-AH-1224_1200.jpg"/></item>
+<item><title>ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」</title><link>https://pc.watch.impress.co.jp/docs/news/2167501.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2167501.html</guid><pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate><description><![CDATA[<p>ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」
+
+※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
+
+ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」
+
+※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」を Twitch と YouTube で配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。
+
+12月17日の配信では、同日に実装されたスト6の最新パッチをチェック。ガチくん、ぷげらさんの2人で、実際にゲームをプレイしながら調整内容を確認しました。</p><p><img src="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png" alt="ガチくんに! 第445回切り抜き「全キャラ調整実施！持ちキャラの変更を確かめ合うガチくんとぷげら」"></p>]]></description><source url="https://pc.watch.impress.co.jp/docs/news/2167501.html">PC Watch</source><media:content url="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png" medium="image"/><media:thumbnail url="https://pc.watch.impress.co.jp/img/pcw/list/2167/501/01.png"/></item>
 <item><title>Gigabyte、次世代Ryzen AI CPU搭載ノートPCを予告。Zen 6 Ryzenか</title><link>https://www.nichepcgamer.com/archives/post-135086.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135086.html</guid><pubDate>Wed, 23 Dec 2026 19:00:56 +0000</pubDate><description><![CDATA[<p>Gigabyte、次世代Ryzen AI CPU搭載ノートPCを予告。Zen 6 Ryzenか
 
 Gigabyteは、次世代Ryzen AI CPUを搭載したノートPCを予告しました。 GigabyteのX (旧Twitter)でのポストがこちら。 CES 2027を前に、バーが鮮やかに光り輝き...
@@ -5079,6 +5320,21 @@ iPhone20がiPhone18よりも薄く軽くなるのであれば、iPhone Airシリ
 これらの情報を照らし合わせると、2028年春に iPhone20が登場する際に、iPhone Airシリーズと統合 されることが考えられます。
 
 薄型化とバッテ…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/23/th_iphone-2027-AC-1223.jpg" alt="iPhone20は薄型化とMagSafe刷新の可能性〜iPhone Airと統合か"></p>]]></description><source url="https://iphone-mania.jp/apple-610731/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/23/th_iphone-2027-AC-1223.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/23/th_iphone-2027-AC-1223.jpg"/></item>
+<item><title>スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html</guid><pubDate>Wed, 23 Dec 2026 04:05:00 +0000</pubDate><description><![CDATA[<p>スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール
+
+スリム筐体で持ちやすい6.5インチスマートフォン「Xperia 1 IV（SO-51C）」の未使用品が、イオシス各店でセール中。
+
+スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール
+
+スリム筐体で持ちやすい6.5インチスマートフォン「Xperia 1 IV（SO-51C）」の未使用品が、イオシス各店でセール中。
+
+今回入荷したのは「NTTドコモ版のSIMフリーモデル」（同店）で、カラーはアイスホワイト。店頭価格は59,800円で、保証期間は6か月となっています。
+
+主な仕様は、画面解像度が3,840×1,644ドット、搭載CPUがSnapdragon8 Gen 1、メモリが12GB、ストレージ容量が256GB、OSがAndroid 12以降など。
+
+microSDXCスロット（最大1TB）やイヤホンジャックを備えるほか、おサイフケータイや防水/防塵、指紋認証、ワイヤレス充電もサポートしています。本体サイズは約165×71×8.2mm、重量は約187g。nanoSIM対応で、バッテリー容量は5,000mAhとなっています。
+
+店頭のほか、同店の通販サイトでも販売されているので、興味がある方は確認してみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg" alt="スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg"/></item>
 <item><title>FanatecのPlayStation対応ハンコン「Gran Turismo DD Pro」が入荷、クラッチペダルやシフターなど対応アクセサリーも</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2165779.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2165779.html</guid><pubDate>Wed, 23 Dec 2026 04:05:00 +0000</pubDate><description><![CDATA[<p>FanatecのPlayStation対応ハンコン「Gran Turismo DD Pro」が入荷、クラッチペダルやシフターなど対応アクセサリーも
 
 Fanatecブランドのステアリングホイールコントローラー「Gran Turismo DD Pro (5Nm)」と、対応アクセサリーなどが入荷。
@@ -5106,21 +5362,6 @@ CSL Pedals Clutch Kitは、同社ペダルキットの「CSL Pedals」を3ペダ
 ClubSport Shifter SQ V1.5（CRD-9040002-WW）
 
 ClubSport Shifter SQ…</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/779/s01.jpg" alt="FanatecのPlayStation対応ハンコン「Gran Turismo DD Pro」が入荷、クラッチペダルやシフターなど対応アクセサリーも"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2165779.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/779/s01.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/779/s01.jpg"/></item>
-<item><title>スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html</guid><pubDate>Wed, 23 Dec 2026 04:05:00 +0000</pubDate><description><![CDATA[<p>スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール
-
-スリム筐体で持ちやすい6.5インチスマートフォン「Xperia 1 IV（SO-51C）」の未使用品が、イオシス各店でセール中。
-
-スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール
-
-スリム筐体で持ちやすい6.5インチスマートフォン「Xperia 1 IV（SO-51C）」の未使用品が、イオシス各店でセール中。
-
-今回入荷したのは「NTTドコモ版のSIMフリーモデル」（同店）で、カラーはアイスホワイト。店頭価格は59,800円で、保証期間は6か月となっています。
-
-主な仕様は、画面解像度が3,840×1,644ドット、搭載CPUがSnapdragon8 Gen 1、メモリが12GB、ストレージ容量が256GB、OSがAndroid 12以降など。
-
-microSDXCスロット（最大1TB）やイヤホンジャックを備えるほか、おサイフケータイや防水/防塵、指紋認証、ワイヤレス充電もサポートしています。本体サイズは約165×71×8.2mm、重量は約187g。nanoSIM対応で、バッテリー容量は5,000mAhとなっています。
-
-店頭のほか、同店の通販サイトでも販売されているので、興味がある方は確認してみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg" alt="スリムで持ちやすい6.5型スマホ「Xperia 1 IV」が59,800円！未使用品セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2166979.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/979/a1.jpg"/></item>
 <item><title>【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク</title><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html</link><guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html</guid><pubDate>Wed, 23 Dec 2026 03:15:08 +0000</pubDate><description><![CDATA[<p>【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク
 
 Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、伊藤園の「健康ミネラルむぎ茶 485ml×24本」が、 直近価格から676円引きの1,498円 で販売中だ。1本あたりの価格は約62円。
@@ -5414,17 +5655,6 @@ iDroidはエミュレーターではありません。 iOSのコードをAndroid
 iOS27はiOS26より本当に速い？iPhone11と17の実測で差を比較
 
 iPhoneの通知返信が…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610716-202612.jpg" alt="iOS27がGalaxy S26で起動〜エミュレーター不要の「iDroid」で実現"></p>]]></description><source url="https://iphone-mania.jp/ios-610716/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610716-202612.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-610716-202612.jpg"/></item>
-<item><title>【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場</title><link>https://e-earphone.blog/?p=1565023</link><guid isPermaLink="true">https://e-earphone.blog/?p=1565023</guid><pubDate>Wed, 23 Dec 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場
-
-こんにちは！e☆イヤホンのPRスタッフです！今回はintime（アンティーム）から新製品のご紹介です。 Hearing Sonar（ヒアリングソナー） 世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器。カクテルパー […]
-
-【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場
-
-こんにちは！e☆イヤホンのPRスタッフです！ 今回はintime（アンティーム）から新製品のご紹介です。
-
-世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器。 カクテルパーティー効果に着目した、新しい「聞こえ」のかたち
-
-独自の圧電セラミックス技術を軸に、イヤホンの音づくりを追求してきたオーツェイド。 そして、イヤホン・ヘッドホン専門店として、数多くのお客様の声に耳を傾け、音の魅力を届けてきたe☆イヤホン。 音を熟知した両社が手を組み、約3年の歳月をかけて取り組んだのは、年齢とともに変化する人の「聞こえ」です。 両社が目指したのは、従来の集音器の常識にとらわれず、イヤホンの音づくりの技術と知見を活かした、新しい発想の集音器です。 Hearing Sonarは、人間が本来持っている音を聞き分ける能力「カクテルパーティー効果」に着目した、世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器です。 単に音を大きくするのではなく、音の方向や言葉の輪郭を大切にすることで、「うるさくない集音器」を目指しました。 家族との団らん、友人との食事、孫との会話、夫婦で楽しむテレビ。年齢を重ねても、そんな何気ない日常をいつまでも楽しんでいただきたい。 Hearing Sonarは、音の世界に携わってきた両社の技術と知見、そして共通の思いから生ま…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp" alt="【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場"></p>]]></description><source url="https://e-earphone.blog/?p=1565023">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp"/></item>
 <item><title>��Football Manager 27�פϤɤΤ褦�˸��¤Υ��å������Ƹ����Ƥ����Τ���������ǽ��ɾ�������Ѥλ��Ȥߤ�ʹ�����Υ��󥿥ӥ塼��</title><link>https://www.4gamer.net/games/037/G103744/20261222001/</link><guid isPermaLink="true">https://www.4gamer.net/games/037/G103744/20261222001/</guid><pubDate>Wed, 23 Dec 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>��Football Manager 27�פϤɤΤ褦�˸��¤Υ��å������Ƹ����Ƥ����Τ���������ǽ��ɾ�������Ѥλ��Ȥߤ�ʹ�����Υ��󥿥ӥ塼��
 
 2026年11月に発売された「Football Manager 27」の開発元・Sports Interactiveにメールインタビューを行った。Unityに移行した前作からの改善点や選手のデータベ…
@@ -5440,6 +5670,17 @@ iPhoneの通知返信が…</p><p><img src="https://iphone-mania.jp/wp-content/u
 ↓アイコン/タイトル↓ 本日20周年を迎えたWiiの特徴は，直感的操作だけではない。「Wiiチャンネル」「WiiConnect24」が目指したものは今，人々の手の中にある ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
 ↓アイコン/タイトル↓ 俺，この仕事が終わったらGTA6する…</p><p><img src="https://www.4gamer.net/games/037/G103744/20261222001/SS/012.jpg" alt="��Football Manager 27�פϤɤΤ褦�˸��¤Υ��å������Ƹ����Ƥ����Τ���������ǽ��ɾ�������Ѥλ��Ȥߤ�ʹ�����Υ��󥿥ӥ塼��"></p>]]></description><source url="https://www.4gamer.net/games/037/G103744/20261222001/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/037/G103744/20261222001/SS/012.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/037/G103744/20261222001/SS/012.jpg"/></item>
+<item><title>【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場</title><link>https://e-earphone.blog/?p=1565023</link><guid isPermaLink="true">https://e-earphone.blog/?p=1565023</guid><pubDate>Wed, 23 Dec 2026 01:00:00 +0000</pubDate><description><![CDATA[<p>【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場
+
+こんにちは！e☆イヤホンのPRスタッフです！今回はintime（アンティーム）から新製品のご紹介です。 Hearing Sonar（ヒアリングソナー） 世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器。カクテルパー […]
+
+【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場
+
+こんにちは！e☆イヤホンのPRスタッフです！ 今回はintime（アンティーム）から新製品のご紹介です。
+
+世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器。 カクテルパーティー効果に着目した、新しい「聞こえ」のかたち
+
+独自の圧電セラミックス技術を軸に、イヤホンの音づくりを追求してきたオーツェイド。 そして、イヤホン・ヘッドホン専門店として、数多くのお客様の声に耳を傾け、音の魅力を届けてきたe☆イヤホン。 音を熟知した両社が手を組み、約3年の歳月をかけて取り組んだのは、年齢とともに変化する人の「聞こえ」です。 両社が目指したのは、従来の集音器の常識にとらわれず、イヤホンの音づくりの技術と知見を活かした、新しい発想の集音器です。 Hearing Sonarは、人間が本来持っている音を聞き分ける能力「カクテルパーティー効果」に着目した、世界初※のピエゾ（圧電）ツイーター採用・高解像度集音器です。 単に音を大きくするのではなく、音の方向や言葉の輪郭を大切にすることで、「うるさくない集音器」を目指しました。 家族との団らん、友人との食事、孫との会話、夫婦で楽しむテレビ。年齢を重ねても、そんな何気ない日常をいつまでも楽しんでいただきたい。 Hearing Sonarは、音の世界に携わってきた両社の技術と知見、そして共通の思いから生ま…</p><p><img src="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp" alt="【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場"></p>]]></description><source url="https://e-earphone.blog/?p=1565023">e☆イヤホン</source><media:content url="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp" medium="image"/><media:thumbnail url="https://e-earphone.blog/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-21.webp"/></item>
 <item><title>7万ドルでAIが庭の芝生の伸びすぎを監視。米ノースラスベガス市、プライバシー侵害だと住民の反発も</title><link>https://gori.me/lifestyle/174156</link><guid isPermaLink="true">https://gori.me/lifestyle/174156</guid><pubDate>Wed, 23 Dec 2026 00:41:06 +0000</pubDate><description><![CDATA[<p>7万ドルでAIが庭の芝生の伸びすぎを監視。米ノースラスベガス市、プライバシー侵害だと住民の反発も
 
 米ネバダ州ノースラスベガス市の市議会が12月16日、City Detect社のAIソフトの試験導入に最大7万ドルの支出を承認した。市の車のカメラで住宅街を撮影し、伸び放題の芝生や落書きなど条例違反の疑いを拾い出す。2027年初めに1台で始める予定。顔とナンバーはぼかすというが、住民の意見は割れている。
@@ -7952,23 +8193,6 @@ HP Inc.（本社：アメリカ・カリフォルニア州）は、同社初と�
 映像入力端子はDisplayPort 1.4、HDMI、USB Type-Cが各1系統。USB Type-Cは最大100WのUSB PD給電に対応するほか、USBハブ機能やギガビットLAN、KVM機能、PBP/PIP機能を搭載する。
 
 外形寸法は幅814.4mm、奥行237.2mm、高さ585.2mm、重量9.85kg（いずれもスタンド含む）。スタンドは100mmの高さ調整、チルト-5～+20°、スイベル±30°に対応する。なお国内での発…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/12/21/DN9L7AA_02.jpg" alt="HP、V-Stripe配列を採用した34型ビジネス向けQD-OLEDモニター「734wx」を公開"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1221/665977">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/12/21/DN9L7AA_02.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/12/21/DN9L7AA_02.jpg"/></item>
-<item><title>MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測</title><link>https://iphone-mania.jp/mac-610604/</link><guid isPermaLink="true">https://iphone-mania.jp/mac-610604/</guid><pubDate>Sun, 20 Dec 2026 15:05:00 +0000</pubDate><description><![CDATA[<p>MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測
-
-調査会社Omdiaの最新の市場予測によると、2027年第1四半期〜第3四半期におけるSamsung DisplayのIT製品向け有機EL（OLED）ディスプレイ売上高は、前年同期比70%増となる見通しです。
-
-MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測
-
-調査会社Omdiaの最新の市場予測によると、2027年第1四半期〜第3四半期における Samsung DisplayのIT製品向け有機EL（OLED）ディスプレイ売上高は、前年同期比70%増 となる見通しです。
-
-MacBook ProなどのノートPC向けOLEDディスプレイの需要拡大は、第8.6世代OLED製造ラインの稼働率向上や、将来的なMacBook Air向けOLEDディスプレイの製造コスト低減にもつながると期待されます。
-
-中国メディアWitDisplayが2026年12月18日に報じたOmdiaの調査データによれば、Samsung Displayの2027年第1四半期〜第3四半期におけるIT製品向けOLEDディスプレイ売上高は、28億9,570万ドル（約4,344億円）に達する見通しです。
-
-そのうち、ノートPC向けOLEDディスプレイの売上高は16億5,160万ドル（約2,477億円）と、 前年同期比で80%増加 すると予測されています。製品分野別の売上高と増加率をまとめると、次のようになります。
-
-ノートPC向けは2027年第1四半期〜第3四半期におけるIT製品向けOLEDディスプレイ売上高の約57%を占め、前年同期からの売上高増加分の約62%を占める計算です。
-
-Samsung Displayが OLED搭載MacBook Pro向けのディスプレイパネルを独占供給 していることも、市場シェアの拡大に貢献する見通しです。 ノートPC向けOLEDディスプレイ市場 における同社の売上高ベースのシェアは、2026年第3四半期の76%から2027年第3四半期には81%に拡大すると予測され…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg" alt="MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測"></p>]]></description><source url="https://iphone-mania.jp/mac-610604/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg"/></item>
 <item><title>Intel Arc G3搭載の8インチゲーミングPC「Predator Atlas 8」が登場</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166308.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2166308.html</guid><pubDate>Sun, 20 Dec 2026 15:05:00 +0000</pubDate><description><![CDATA[<p>Intel Arc G3搭載の8インチゲーミングPC「Predator Atlas 8」が登場
 
 IntelのArc G3/G3 Extremeプロセッサーを搭載した8インチポータブルゲーミングPC「Predator Atlas 8」を日本エイサーが発売する。同社は12月21日よりAcer公式オンラインストアなどにて順次発売するとしている。
@@ -7986,6 +8210,23 @@ Amazon.co.jpの価格はA76Yが199,800円、A74Yが249,800円、A94Zが299,800�
 Predator Atlas 8はIntelのArc G3/G3 Extremeプロセッサーを搭載したポータブルゲーミングPC。本体質量はA76YとA74Yが約800g、A94Zが約852g。
 
 ディスプレイには、アスペクト比16:10の8インチWUXGA（1,920×1,200ドット）10点マルチタッチパネルを搭載。リフレッシュレートは120HzでVRRをサポートし、ピーク輝度は500nit、色域はsRGB 100%。表面には反射を低減するCorning Gorilla G…</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/308/a1.jpg" alt="Intel Arc G3搭載の8インチゲーミングPC「Predator Atlas 8」が登場"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2166308.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/308/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/308/a1.jpg"/></item>
+<item><title>MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測</title><link>https://iphone-mania.jp/mac-610604/</link><guid isPermaLink="true">https://iphone-mania.jp/mac-610604/</guid><pubDate>Sun, 20 Dec 2026 15:05:00 +0000</pubDate><description><![CDATA[<p>MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測
+
+調査会社Omdiaの最新の市場予測によると、2027年第1四半期〜第3四半期におけるSamsung DisplayのIT製品向け有機EL（OLED）ディスプレイ売上高は、前年同期比70%増となる見通しです。
+
+MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測
+
+調査会社Omdiaの最新の市場予測によると、2027年第1四半期〜第3四半期における Samsung DisplayのIT製品向け有機EL（OLED）ディスプレイ売上高は、前年同期比70%増 となる見通しです。
+
+MacBook ProなどのノートPC向けOLEDディスプレイの需要拡大は、第8.6世代OLED製造ラインの稼働率向上や、将来的なMacBook Air向けOLEDディスプレイの製造コスト低減にもつながると期待されます。
+
+中国メディアWitDisplayが2026年12月18日に報じたOmdiaの調査データによれば、Samsung Displayの2027年第1四半期〜第3四半期におけるIT製品向けOLEDディスプレイ売上高は、28億9,570万ドル（約4,344億円）に達する見通しです。
+
+そのうち、ノートPC向けOLEDディスプレイの売上高は16億5,160万ドル（約2,477億円）と、 前年同期比で80%増加 すると予測されています。製品分野別の売上高と増加率をまとめると、次のようになります。
+
+ノートPC向けは2027年第1四半期〜第3四半期におけるIT製品向けOLEDディスプレイ売上高の約57%を占め、前年同期からの売上高増加分の約62%を占める計算です。
+
+Samsung Displayが OLED搭載MacBook Pro向けのディスプレイパネルを独占供給 していることも、市場シェアの拡大に貢献する見通しです。 ノートPC向けOLEDディスプレイ市場 における同社の売上高ベースのシェアは、2026年第3四半期の76%から2027年第3四半期には81%に拡大すると予測され…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg" alt="MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測"></p>]]></description><source url="https://iphone-mania.jp/mac-610604/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg"/></item>
 <item><title>最大75％オフ！Kindle本 クリスマスセール開催中</title><link>https://www.nichepcgamer.com/archives/post-134805.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-134805.html</guid><pubDate>Sun, 20 Dec 2026 15:00:40 +0000</pubDate><description><![CDATA[<p>最大75％オフ！Kindle本 クリスマスセール開催中
 
 Amazon Kindleストアにて、Kindle本が最大75％オフの『Kindle本 クリスマスセール』が開催されています。 Kindle本はKindleデバイスだけでなく、無料の専用アプリを使え...
@@ -8024,6 +8265,19 @@ Thermaltake、360mm簡易水冷「WB360-S」「OB360」を国内…
 DeepCool、最大540W対応の空冷CPUクーラー「StationX 622…
 
 Formul…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/NEX_A61_BK_001.jpg" alt="XERON、Socket AM5向けにヒートパイプの配置を最適化した空冷クーラー「NEX A61 ARGB」"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1221/665970">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/NEX_A61_BK_001.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/NEX_A61_BK_001.jpg"/></item>
+<item><title>MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]</title><link>https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html</guid><pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate><description><![CDATA[<p>MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]
+
+MacBook Airに外部モニターをつなぐと、写真や資料を大きく表示でき、複数のウィンドウを並べる余裕も生まれる。ただ、画面が増えると気になるのが、モニター側の設定を変える操作と、内蔵画面との色味の違いだ。白い原稿や写真を行き来するたびに、色味が異なると、どちらを基準に作業すればよいか迷う。
+
+MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた
+
+接続はもちろんUSBケーブル1本でOK、KVM対応で複数環境でも使いやすく text by 芹澤 正芳
+
+MacBook Airに外部モニターをつなぐと、写真や資料を大きく表示でき、複数のウィンドウを並べる余裕も生まれる。ただ、画面が増えると気になるのが、モニター側の設定を変える操作と、内蔵画面との色味の違いだ。白い原稿や写真を行き来するたびに、色味が異なると、どちらを基準に作業すればよいか迷う。
+
+MSIの「PRO MAX 271UPXW12G」は、Macとの連係を意識して設計された26.5型の4K QD-OLEDモニターだ。Mac用アプリ「MSI M-Mate」を使い、明るさや音量、色モードなどの設定をMacの画面からコントロールできる。さらに、MacBookに合わせた色味を目指す「M-Color」や、明るさ・音量の操作を連係させる「M-Sync」も備えている。ここでは、13インチのMacBook Air(M5、2026年モデル)と組み合わせ、実際の使い心地を確かめてみた。
+
+なお、MSIの「PRO MAX」シリーズは、24型/フルHDの液晶パネルモデルから、34型/UWQHDのQD-OLEDパネルモデルまで、全…</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg" alt="MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg"/></item>
 <item><title>FEZ�ǥͥ��ޤ��ƹ������ƥ������ʤ���(^_^;)�����֥ե��󥿥��������� ������20��ǯ�ˡ��������ο������Υӥ����ʽ������򡤤��ʤ���</title><link>https://www.4gamer.net/games/017/G001785/20261217036/</link><guid isPermaLink="true">https://www.4gamer.net/games/017/G001785/20261217036/</guid><pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate><description><![CDATA[<p>FEZ�ǥͥ��ޤ��ƹ������ƥ������ʤ���(^_^;)�����֥ե��󥿥��������� ������20��ǯ�ˡ��������ο������Υӥ����ʽ������򡤤��ʤ���
 
 自らのゲーム人生で最も大きな出来事を，三つ挙げよ。そう言われたなら私は，「裏切りの呪い」と「感謝のラブレター」に次いで，「ファンタジーアース ゼロ」のことを思い出す。私にとってFEZは，いうなれば「…
@@ -8039,19 +8293,6 @@ FEZでネカマして告られてゴメンなさい(^_^;)――「ファンタ�
 ↓アイコン/タイトル↓ 天気に合わせて部隊を編成し，カードバトルを楽しもう！ 気軽に遊べる＆掘り下げると奥深いゲームフリーク新作「雨のちハレ女」の遊び方を紹介 ↑アイコン/タイトル↑ ↓リード画像↓ ↑リード画像↑
 
 ↓アイコン/タイトル↓ 本日20周年を迎えたWiiの特徴は，直感的操作だけではない。「Wiiチャンネル」「WiiConnect24」が目指したものは今，人々の手の中にある ↑アイコン/タイトル↑ ↓…</p><p><img src="https://www.4gamer.net/games/017/G001785/20261217036/SS/001.jpg" alt="FEZ�ǥͥ��ޤ��ƹ������ƥ������ʤ���(^_^;)�����֥ե��󥿥��������� ������20��ǯ�ˡ��������ο������Υӥ����ʽ������򡤤��ʤ���"></p>]]></description><source url="https://www.4gamer.net/games/017/G001785/20261217036/">4Gamer.net Hardware</source><media:content url="https://www.4gamer.net/games/017/G001785/20261217036/SS/001.jpg" medium="image"/><media:thumbnail url="https://www.4gamer.net/games/017/G001785/20261217036/SS/001.jpg"/></item>
-<item><title>MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]</title><link>https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html</guid><pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate><description><![CDATA[<p>MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]
-
-MacBook Airに外部モニターをつなぐと、写真や資料を大きく表示でき、複数のウィンドウを並べる余裕も生まれる。ただ、画面が増えると気になるのが、モニター側の設定を変える操作と、内蔵画面との色味の違いだ。白い原稿や写真を行き来するたびに、色味が異なると、どちらを基準に作業すればよいか迷う。
-
-MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた
-
-接続はもちろんUSBケーブル1本でOK、KVM対応で複数環境でも使いやすく text by 芹澤 正芳
-
-MacBook Airに外部モニターをつなぐと、写真や資料を大きく表示でき、複数のウィンドウを並べる余裕も生まれる。ただ、画面が増えると気になるのが、モニター側の設定を変える操作と、内蔵画面との色味の違いだ。白い原稿や写真を行き来するたびに、色味が異なると、どちらを基準に作業すればよいか迷う。
-
-MSIの「PRO MAX 271UPXW12G」は、Macとの連係を意識して設計された26.5型の4K QD-OLEDモニターだ。Mac用アプリ「MSI M-Mate」を使い、明るさや音量、色モードなどの設定をMacの画面からコントロールできる。さらに、MacBookに合わせた色味を目指す「M-Color」や、明るさ・音量の操作を連係させる「M-Sync」も備えている。ここでは、13インチのMacBook Air(M5、2026年モデル)と組み合わせ、実際の使い心地を確かめてみた。
-
-なお、MSIの「PRO MAX」シリーズは、24型/フルHDの液晶パネルモデルから、34型/UWQHDのQD-OLEDパネルモデルまで、全…</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg" alt="MacBook Airとの色合わせや連係もOK。MSI「PRO MAX 271UPXW12G」をM-Mateで使ってみた[Sponsored]"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/topic/special/2165792.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2165/792/top.jpg"/></item>
 <item><title>“Zen 7”の製造プロセスはTSMC A14？</title><link>https://northwood.blog.fc2.com/blog-entry-13300.html</link><guid isPermaLink="true">https://northwood.blog.fc2.com/blog-entry-13300.html</guid><pubDate>Sun, 20 Dec 2026 14:36:08 +0000</pubDate><description><![CDATA[<p>“Zen 7”の製造プロセスはTSMC A14？
 
 北森瓦版 - Northwood Blog (Author : 北森八雲. Since July 10, 2006.)
@@ -8654,278 +8895,4 @@ ASUSTeK Computer Inc.（本社：台湾）は、26.5型QD-OLEDパネルを採用
 インターフェイスはDisplayPort 1.4 ×1、HDMI 2.1（TMDS）×2、イヤホンジャック×1。なお240Hz表示にはDSC対応のDisplayPort接続が必要で、HDMI接続時は最大144Hzとなる。
 
 「VG27AQDM5A」と「VG27AQDM5F」はチルト調整のみのスタンドを採用。「VG27AQDML5A」と「VG27AQD…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/VG27AQDML5A_002.jpg" alt="ASUS、TUF Gamingシリーズに240Hz対応のQD-OLEDゲーミングディスプレイ4機種"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1220/665959">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/VG27AQDML5A_002.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/VG27AQDML5A_002.jpg"/></item>
-<item><title>Muse、会話の要約をInstagram広告に利用へ。2027年3月31日から、新規利用者は最初からオン</title><link>https://gori.me/facebook/facebook-news/174062</link><guid isPermaLink="true">https://gori.me/facebook/facebook-news/174062</guid><pubDate>Sat, 19 Dec 2026 22:44:09 +0000</pubDate><description><![CDATA[<p>Muse、会話の要約をInstagram広告に利用へ。2027年3月31日から、新規利用者は最初からオン
-
-MetaはAIのMuseの会話から作る興味と買い物の好みの要約を、InstagramやFacebookの広告に使うと発表した。広告への利用開始は2027年3月31日以降で、新規利用者は最初からオン、既存の利用者は自分でオンにする形だ。要約は利用者が見て編集できる。日本での提供時期は不明だ。
-
-Muse、会話の要約をInstagram広告に利用へ。2027年3月31日から、新規利用者は最初からオン
-
-Metaが米国時間12月18日に発表。要約は自分で見て編集でき、日本での提供は未定
-
-通知を受け取る ゴリミーをGoogleの お気に入りに追加 1件のコメント コメントを読む コメントを投稿する この記事で話していること
-
-MetaがMuseの新機能Interestsを発表した。会話から作った興味と買い物の好みの要約を、InstagramやFacebookに共有する。
-
-広告への利用開始は2027年3月31日以降。新規利用者は最初からオン、既存の利用者は自分でオンにする。要約は見て編集できる。
-
-日本上陸時にMetaは会話を広告システムと共有しないと説明していた。今回渡るのは会話そのものではなく要約だ。
-
-Museとの会話をもとにした「興味の要約」が、Instagramなどの広告選びに使われることになった。MetaがMuseの新しい連携機能「 Interests 」を、米国時間の12月18日に発表した。
-
-Interestsは、Museでの会話から作った興味と買い物の好みの要約を、同じMetaアカウントのInstagramやFacebookなどに共有する機能だ。広告のパーソナライズに使い始めるのは 2027年3月31日以降 で、 Axios が報じた。
-
-新しく使い始める…</p><p><img src="https://gori.me/uploads/2026/12/1797719776881-Muse-Charm.jpg" alt="Muse、会話の要約をInstagram広告に利用へ。2027年3月31日から、新規利用者は最初からオン"></p>]]></description><source url="https://gori.me/facebook/facebook-news/174062">gori.me</source><media:content url="https://gori.me/uploads/2026/12/1797719776881-Muse-Charm.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/12/1797719776881-Muse-Charm.jpg"/></item>
-<item><title>AOC、動的ブルーライト低減機能を備えた280Hzゲーミング液晶「Q27G4Z8」</title><link>https://www.gdm.or.jp/pressrelease/2026/1220/665954</link><guid isPermaLink="true">https://www.gdm.or.jp/pressrelease/2026/1220/665954</guid><pubDate>Sat, 19 Dec 2026 22:37:44 +0000</pubDate><description><![CDATA[<p>AOC、動的ブルーライト低減機能を備えた280Hzゲーミング液晶「Q27G4Z8」
-
-AOCから、動的ブルーライト低減機能を備える27型WQHD/280HzのFast IPSゲーミング液晶ディスプレイ「Q27G4Z8」が登場。
-
-AOC、動的ブルーライト低減機能を備えた280Hzゲーミング液晶「Q27G4Z8」
-
-AOC（本社：台湾）は、中国向け公式サイトに27型ゲーミング液晶ディスプレイ 「Q27G4Z8」 の製品情報を公開した。12月19日（現地時間）には中国での取り扱いが報じられ、販売価格は1,110人民元。
-
-解像度WQHD（2,560×1,440ドット）、リフレッシュレート280HzのFast IPSパネルを採用するゲーミングモデル。ハードウェアレベルでブルーライトを抑制するパネルに加え、画面を領域ごとにリアルタイムで制御する動的ブルーライト低減機能を備える。
-
-輝度はSDR時350cd/m²、HDR時450cd/m²（いずれも標準値）で、VESA DisplayHDR 400認証を取得。Adaptive-Sync（FreeSync）や、残像低減機能「MBR/MBR Sync」にも対応する。
-
-主なスペックは、コントラスト比1,000：1、応答速度0.3ms（MPRT）/1ms（GTG）、視野角水平・垂直178°、表示色数約10億7,000万色。色域はsRGBカバー率100％、DCI-P3カバー率93％、色精度は平均ΔE＜2（sRGB）。
-
-インターフェイスはHDMI 2.1、DisplayPort 1.4、オーディオ出力端子を備える。HDMI 2.1は48Gbpsの伝送帯域に対応し、DisplayPort 1.4接続でWQHD/280Hzの最大性能を引き出すにはDSC対応グラフィックスカードが必要。
-
-スタンドはチルト-5～23°、スイベル±30°、ピボット±90°、130mmの高さ調整に対応。外形寸法は幅613.9mm、奥行240mm、高さ386.6～516.6mm、重量4.89kg。VESAマウンタは100×100mm。なお国内市場への投入については明ら…</p><p><img src="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/Q27G4Z8_001.jpg" alt="AOC、動的ブルーライト低減機能を備えた280Hzゲーミング液晶「Q27G4Z8」"></p>]]></description><source url="https://www.gdm.or.jp/pressrelease/2026/1220/665954">エルミタージュ秋葉原</source><media:content url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/Q27G4Z8_001.jpg" medium="image"/><media:thumbnail url="https://www.gdm.or.jp/wp-content/uploads/2026/12/20/Q27G4Z8_001.jpg"/></item>
-<item><title>遺伝子組み換えの紫トマト、オーストラリアで販売開始</title><link>https://gori.me/it/174058</link><guid isPermaLink="true">https://gori.me/it/174058</guid><pubDate>Sat, 19 Dec 2026 22:30:48 +0000</pubDate><description><![CDATA[<p>遺伝子組み換えの紫トマト、オーストラリアで販売開始
-
-皮だけでなく実の中まで紫のミニトマト「Purple Bliss」が、オーストラリアの青果店で売られ始めた。ABC Newsによると、同国で承認・栽培・販売された初の遺伝子組み換えの丸ごとの食品。キンギョソウの遺伝子2つでアントシアニンを作らせている。日本での販売は確認できていない。
-
-クイック 遺伝子組み換えの紫トマト、オーストラリアで販売開始
-
-実の中まで紫のミニトマト「Purple Bliss」が、オーストラリアの青果店で売られ始めた
-
-キンギョソウの遺伝子2つを入れ、アントシアニンを作らせて黒に近い紫にしている
-
-家庭菜園向けの苗もあるが、西オーストラリア州は検疫ルールで対象外
-
-皮だけでなく実の中まで紫のミニトマト が、 オーストラリアの八百屋に並び始めた 。 ABC News によると、メルボルン・ブリスベン・シドニー・アデレードの青果店や独立系スーパーで売られていて、 同国で承認・栽培・販売された初の遺伝子組み換えの丸ごとの食品 になる。
-
-トマトは、米カリフォルニアの Norfolk Healthy Produce が販売する「 Purple Bliss 」。開発に18年かかったもので、キンギョソウの花の遺伝子2つを入れて、ブルーベリーにも含まれる色素のアントシアニンを作らせ、ほぼ黒に近い紫にしている。遺伝子組み換えとは、別の生物の遺伝子を入れて作物の性質を変える技術のことだ。
-
-承認は、オーストラリアの遺伝子技術規制官事務所（OGTR）が1月、食品基準機関（FSANZ）が2025年末に出している。豪州では家庭菜園向けの苗も出ているが、 西オーストラリア州は検疫ルールのため対象外 で、日本での販売は確認できていない。
-
-僕は、科学としてはすごいと思うし、ワクワクもする。ただ食べたいかと聞かれると、遺伝子組み換えの食べ物への怖さがまだ拭えず、抵抗がある。八百屋に並んでいたら、ちょっと怖いと思う。収穫の様子や売り先の詳しい話は、ABCの記事で読める。
-
-コメント シェア シェアする リンクをコピー この記事…</p><p><img src="https://gori.me/uploads/2026/12/1797719377883-purple-bliss-debuts-in-australia-1797719378.jpg" alt="遺伝子組み換えの紫トマト、オーストラリアで販売開始"></p>]]></description><source url="https://gori.me/it/174058">gori.me</source><media:content url="https://gori.me/uploads/2026/12/1797719377883-purple-bliss-debuts-in-australia-1797719378.jpg" medium="image"/><media:thumbnail url="https://gori.me/uploads/2026/12/1797719377883-purple-bliss-debuts-in-australia-1797719378.jpg"/></item>
-<item><title>Core i5-11500やDVD-ROMドライブ搭載のデスクトップPCが59,980円、パソコン工房で中古Bランク品が販売中</title><link>https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166271.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166271.html</guid><pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate><description><![CDATA[<p>Core i5-11500やDVD-ROMドライブ搭載のデスクトップPCが59,980円、パソコン工房で中古Bランク品が販売中
-
-Core i5-11500(6コア/12スレッド)を搭載したデスクトップPC「OptiPlex 5090」の中古品が、パソコン工房の通販サイトで販売中。
-
-Core i5-11500やDVD-ROMドライブ搭載のデスクトップPCが59,980円、パソコン工房で中古Bランク品が販売中
-
-Core i5-11500(6コア/12スレッド)を搭載したデスクトップPC「OptiPlex 5090」の中古品が、 パソコン工房の通販サイト で販売中。
-
-販売されているのは、「少し傷があるが、動作・機能には支障のない状態」というBランク中古品で、価格は59,980円。保証期間は3か月間となっています。
-
-主な仕様は、メモリが8GB、ストレージが256GB SSD、OSがWindows 11 Pro(MAR)。このほか、DVD-ROMドライブを搭載しています。興味がある方はチェックしてみてください。</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/271/a1.jpg" alt="Core i5-11500やDVD-ROMドライブ搭載のデスクトップPCが59,980円、パソコン工房で中古Bランク品が販売中"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166271.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/271/a1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/271/a1.jpg"/></item>
-<item><title>10.5インチWindowsタブレット「Surface Go 2」が11,800円！キーボードカバー付きのCランク中古品セール</title><link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166249.html</link><guid isPermaLink="true">https://akiba-pc.watch.impress.co.jp/docs/news/news/2166249.html</guid><pubDate>Sat, 19 Dec 2026 21:05:00 +0000</pubDate><description><![CDATA[<p>10.5インチWindowsタブレット「Surface Go 2」が11,800円！キーボードカバー付きのCランク中古品セール
-
-Microsoftの10.5インチWindowsタブレット「Surface Go 2（STZ-00012）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。
-
-10.5インチWindowsタブレット「Surface Go 2」が11,800円！キーボードカバー付きのCランク中古品セール
-
-Microsoftの10.5インチWindowsタブレット「Surface Go 2（STZ-00012）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。
-
-販売されているのは「経年劣化に該当しない傷、汚れなどがある」「教育機関向けモデル」というタイプカバー付きの中古Cランク品で、価格は11,800円。保証期間は3か月となっています。
-
-主な仕様は、ディスプレイが1,920×1,280ドット、CPUがPentium Gold 4425Y(2コア/4スレッド)、メモリが4GB、ストレージが64GB eMMC、OSがWindows 11 Proなど。
-
-Surface Go2 STZ-00012【Pentium(1.7GHz)/4GB/64GB eMMC/Win11Pro】
-
-Microsoft Office Home 2024(最新 永続版)|オンラインコード
-
-Microsoft Office Home &amp; Business 2024(最新 永続版)|オンラインコード版</p><p><img src="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/249/s1.jpg" alt="10.5インチWindowsタブレット「Surface Go 2」が11,800円！キーボードカバー付きのCランク中古品セール"></p>]]></description><source url="https://akiba-pc.watch.impress.co.jp/docs/news/news/2166249.html">AKIBA PC Hotline!</source><media:content url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/249/s1.jpg" medium="image"/><media:thumbnail url="https://akiba-pc.watch.impress.co.jp/img/ah/list/2166/249/s1.jpg"/></item>
-<item><title>iPhone Duoを本日受け取り可能な全国のApple Storeを調査【12/20】</title><link>https://iphone-mania.jp/iphone18-610580/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-610580/</guid><pubDate>Sat, 19 Dec 2026 19:35:47 +0000</pubDate><description><![CDATA[<p>iPhone Duoを本日受け取り可能な全国のApple Storeを調査【12/20】
-
-Appleオンラインストアから店舗受け取りを選択し、本日（2026年12月20日）受け取り可能と案内されているApple Storeを調査しました。Appleオンラインストアで注文して配送を選んだ場合のお届け予定日は、明日（12月21日）です。
-
-iPhone Duoを本日受け取り可能な全国のApple Storeを調査【12/20】
-
-Appleオンラインストアから店舗受け取りを選択 し、本日（2026年12月20日）受け取り可能と案内されているApple Storeを調査しました。Appleオンラインストアで注文して配送を選んだ場合のお届け予定日は、明日（12月21日）です。
-
-12月11日時点の調査時 と比べ、ナイトスカイの1TBモデルは2店舗から3店舗に増えた一方、スターホワイトの1TBはApple 銀座とApple 丸の内で本日の受け取りができなくなっています。
-
-2026年12月20日午前4時30分時点で、iPhone Duoを注文し、Appleオンラインストアから店舗受け取りを選択した場合に、 本日受け取れるApple Store を「 ◯ 」で示しました。
-
-12月11日と比べると、 ナイトスカイの1TBモデルを本日受け取り可能な店舗がApple 京都とApple 梅田、Apple 福岡の3店舗に 増加したものの、他のモデルと比べて在庫があるApple Storeが少ない状況が続いています。
-
-配送を選択した場合のお届け予定日は翌日か地域によっては2日後です。ナイトスカイの1TBモデルの購入を検討する場合は、配送を選んだほうが確実に入手できそうです。
-
-iOS27.4でiPhone Duoのパスワード自動入力が高速化？隠し機能が報告
-
-iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格
-
-iPhone DuoがMKBHDの年間最高賞に！折りたたみ部門は佳作なのになぜ？
-
---PR-- [公式] - iPhoneの購入や予約はオン…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/10/24/iphone-duo-apple.jpg" alt="iPhone Duoを本日受け取り可能な全国のApple Storeを調査【12/20】"></p>]]></description><source url="https://iphone-mania.jp/iphone18-610580/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/10/24/iphone-duo-apple.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/10/24/iphone-duo-apple.jpg"/></item>
-<item><title>M5 MacBook AirやWatchなど複数販売中〜Amazonアウトレット</title><link>https://iphone-mania.jp/sale-610578/</link><guid isPermaLink="true">https://iphone-mania.jp/sale-610578/</guid><pubDate>Sat, 19 Dec 2026 19:22:31 +0000</pubDate><description><![CDATA[<p>M5 MacBook AirやWatchなど複数販売中〜Amazonアウトレット
-
-Amazonアウトレットで、M5搭載MacBook AirやApple Watch、純正アクセサリーなどが販売されています。特にApple Watch SE 3のアウトレット品の在庫が多めで、現在は3モデルが販売されています。また、M4搭載iMacのアウトレット品も久しぶりに入荷しています。
-
-M5 MacBook AirやWatchなど複数販売中〜Amazonアウトレット
-
-Amazonアウトレット で、M5搭載MacBook AirやApple Watch、純正アクセサリーなどが販売されています。特にApple Watch SE 3のアウトレット品の在庫が多めで、現在は3モデルが販売されています。また、M4搭載iMacのアウトレット品も久しぶりに入荷しています。
-
-2026年12月20日午前3時55分時点でAmazonアウトレットで販売されているApple製品の、販売価格と程度は次の通りです。
-
-Amazonアウトレット および販売商品のコンディションに関し、Amazonは下記のように説明しています。
-
-Amazonアウトレットでは、お客様から返品された商品や、倉庫内で梱包に傷を負った商品のうち、商品の状態が良いもの、食品および飲料については倉庫内で保管され賞味期限が近づいたものを、お手頃な価格で販売しています。
-
-ほぼ新品 ：梱包が開梱された形跡や、商品が使用された形跡はありません。外装はきれいで新品同様の状態です
-
-非常に良い ：梱包に多少の傷・へこみ・汚れがあります。商品に目立った傷はありません
-
-良い ：梱包に多少の傷・へこみ・汚れがあります。商品に傷がありますが、使用の妨げにはなりません
-
-可 ：梱包が破損しています。商品に傷がありますが、使用の妨げにはなりません
-
-販売ページ: Apple Watch SE 3 (1) , (2) , (3) , Apple Watch Series 11 , Apple Watch Series 12 , iMac , MacBook …</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/amazon-outlet-1220.jpg" alt="M5 MacBook AirやWatchなど複数販売中〜Amazonアウトレット"></p>]]></description><source url="https://iphone-mania.jp/sale-610578/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/amazon-outlet-1220.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/amazon-outlet-1220.jpg"/></item>
-<item><title>iOS27.4でiPhone Duoのパスワード自動入力が高速化？隠し機能が報告</title><link>https://iphone-mania.jp/iphone18-610576/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-610576/</guid><pubDate>Sat, 19 Dec 2026 18:46:43 +0000</pubDate><description><![CDATA[<p>iOS27.4でiPhone Duoのパスワード自動入力が高速化？隠し機能が報告
-
-iOS27.4ベータの内部コードから、iPhone Duoにおけるパスワードの自動入力を高速化する仕組みと、通知センターの新たな表示方法に関する機能フラグが確認されたと、Appleの各OSの解析情報を発信しているpdfu氏（＠itspdfu）がXに投稿しました。
-
-iOS27.4でiPhone Duoのパスワード自動入力が高速化？隠し機能が報告
-
-iOS27.4ベータの内部コードから、 iPhone Duoにおけるパスワードの自動入力を高速化 する仕組みと、 通知センターの新たな表示方法に関する機能フラグ が確認されたと、Appleの各OSの解析情報を発信しているpdfu氏（＠itspdfu）がXに投稿しました。
-
-いずれも標準状態では無効に設定されており、正式版での提供時期は未定です。
-
-iOS27.4では、 iPhone Duoでパスワードを自動入力する際の操作手順を減らすための機能が開発 されている模様です。現在、iPhone Duoでパスワードの自動入力候補が表示された際は、画面上のボタンをタップしてからTouch IDで認証する必要があります。
-
-新しい設計では、候補が表示された時点でTouch IDによる認証が可能になります。今回確認された機能フラグは「LocalAuthentication/TouchIDSpinner」です。
-
-現行仕様：パスワードの自動入力候補が表示された後、ボタンをタップしてTouch IDで認証
-
-新仕様：パスワードの自動入力候補が表示された時点でTouch IDによる認証が可能
-
-Touch ID自体の認証速度を高めるのではなく、認証を開始するまでの操作手順を減らすことで、パスワード入力に要する時間を短縮するものです。pdfu氏（＠itspdfu）の投稿には、比較動画が含まれています。
-
-In iOS 27.4, Apple is working on faster password AutoFill for iPhone Duo. With th…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/ios274-iphone-duo-pdfu-1220.jpg" alt="iOS27.4でiPhone Duoのパスワード自動入力が高速化？隠し機能が報告"></p>]]></description><source url="https://iphone-mania.jp/iphone18-610576/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/ios274-iphone-duo-pdfu-1220.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/ios274-iphone-duo-pdfu-1220.jpg"/></item>
-<item><title>iPhone Air 2のUSB-C端子が中央配置に？カメラバンプの形状も変更へ</title><link>https://iphone-mania.jp/iphone-air-610571/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone-air-610571/</guid><pubDate>Sat, 19 Dec 2026 17:58:58 +0000</pubDate><description><![CDATA[<p>iPhone Air 2のUSB-C端子が中央配置に？カメラバンプの形状も変更へ
-
-2027年春に発売されると噂のiPhone Air 2について、YouTubeチャンネル「Max Tech」のVadim Yuryev氏がXに新たな情報を投稿しました。
-
-iPhone Air 2のUSB-C端子が中央配置に？カメラバンプの形状も変更へ
-
-2027年春に発売されると噂の iPhone Air 2 について、 YouTubeチャンネル「Max Tech」のVadim Yuryev氏 がXに新たな情報を投稿しました。
-
-2眼カメラの搭載に伴い本体とメインカメラバンプが厚くなると噂されるiPhone Air 2 ですが、 USB-C端子の配置やメインカメラバンプの形状にも変更が加えられる 模様です。
-
-Vadim Yuryev氏（＠VadimYuryev）によると、iPhone Air 2では底面の USB-C端子が本体の厚さ方向の中央に配置 されるとのことです。 現行iPhone AirのUSB-C端子は、本体の中心線よりもわずかに背面パネル側に配置 されています。この点については、正式発表前の iPhone Airのモックアップでも確認されていました 。
-
-Appleは厚さ5.64mmのiPhone AirにUSB-C端子を収めるため、3Dプリンティングによるチタニウム製USB-C端子を採用しています。従来の鍛造による製造方法と比較して、原材料の使用量を33%削減しながら薄型化と強度向上を実現したとAppleは説明していました。
-
-iPhone Air 2では本体厚が増すことで、 ディスプレイユニットとUSB-C端子との干渉を避けるために端子の位置をずらす必要がなくなるのかも しれません。底面フレームの開口部周囲の肉厚も確保しやすくなることが期待されます。
-
-iPhone Air 2の 底面には、USB-C端子の両側に計4つの開口部が配置 されると伝えられています。現行iPhone Airも底面に4つの開口部を備えていますが、底面スピーカーは搭載しておらず、ディスプレイ上部…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone-Air-Air-2-X08-1220.jpg" alt="iPhone Air 2のUSB-C端子が中央配置に？カメラバンプの形状も変更へ"></p>]]></description><source url="https://iphone-mania.jp/iphone-air-610571/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone-Air-Air-2-X08-1220.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone-Air-Air-2-X08-1220.jpg"/></item>
-<item><title>GeForce RTX 3070 Ti、中国以外でも再販されそう。少なくともドイツでは2026年12月28日に入荷</title><link>https://www.nichepcgamer.com/archives/post-135021.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-135021.html</guid><pubDate>Sat, 19 Dec 2026 17:46:23 +0000</pubDate><description><![CDATA[<p>GeForce RTX 3070 Ti、中国以外でも再販されそう。少なくともドイツでは2026年12月28日に入荷
-
-先日、中国で再販が始まったGeForce RTX 3070 Tiですが、中国以外でも再販されそうです。 と申しますのも、ドイツの代理店、ECOM TradingのWebサイトでは、 GeForce ...
-
-先日 、中国で再販が始まったGeForce RTX 3070 Tiですが、 中国以外でも再販されそうです。
-
-と申しますのも、ドイツの代理店、ECOM TradingのWebサイトでは、
-
-Gigabyte製のGeForce RTX 3070 Ti GAMING OC 8G (Rev. 2.0)が2026年12月28日に入荷とされています。 これはつまり、Gigabyteが新たにGeForce RTX 3070 Ti GAMING OC 8G (Rev. 2.0)を製造しているものと見て取れます。 そしてその新たに製造されたものがドイツでも流通する(再販される)ことを意味します。
-
-GeForce RTX 3070 Ti GAMING OC 8G (Rev. 2.0)の主なスペックは、6144CUDA、8GB GDDR6X 19Gbps 256-bit、PCIe 4.0 x16、補助電源8ピン x2。
-
-GeForce RTX 3070 Tiの再販は中国だけでなく、ほかの国でも行われる模様ですが、日本でも再販されるかどうかは現時点では定かではありません。
-
-日本でも再販されるとしたらどのくらいの価格で登場するのか気になるところです。なお、中国ではGainward GeForce RTX 3070 Ti 追风X3 OCが3649元、日本円にして約87,576円で販売・再販されています。
-
-筆者は自作PC歴20年以上の経験を持ち、Windows OSの細部にわたるカスタマイズや高度な設定、PCゲームの最適化、PCハードウェアとソフトウェアに関する専門知識をもとに、PC環境を快適にするための情報、不具合に遭わないようにするための情報、そして、ちょっとニッチ…</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2026/12/g-3070ti.jpg" alt="GeForce RTX 3070 Ti、中国以外でも再販されそう。少なくともドイツでは2026年12月28日に入荷"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-135021.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/g-3070ti.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/g-3070ti.jpg"/></item>
-<item><title>iPhone18とiPhone18eで異なる主要部品は3つだけ！？共通化の狙いを推察</title><link>https://iphone-mania.jp/iphone18-610549/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-610549/</guid><pubDate>Sat, 19 Dec 2026 17:11:56 +0000</pubDate><description><![CDATA[<p>iPhone18とiPhone18eで異なる主要部品は3つだけ！？共通化の狙いを推察
-
-iPhone18とiPhone18eのモックアップを入手し、新情報をXに投稿したYouTubeチャンネル「Max Tech」のVadim Yuryev氏（＠VadimYuryev）が、モックアップの再現度に自信を示しています。
-
-iPhone18とiPhone18eで異なる主要部品は3つだけ！？共通化の狙いを推察
-
-iPhone18 と iPhone18e のモックアップを入手し、新情報をXに投稿したYouTubeチャンネル「Max Tech」のVadim Yuryev氏（＠VadimYuryev）が、 モックアップの再現度に自信 を示しています。
-
-同氏によれば、 これまでに入手したほかのモックアップでは、リアカメラバンプ（カメラ周囲の台座部分）の再現度は100% だったとのことです。
-
-今回のモックアップも製品版のデザインを正確に反映しているのであれば、 iPhone18のリアカメラ周囲はフラットになり、2つのカメラのレンズ周囲だけが背面ガラスパネルから突出 することになります。
-
-iPhone18のカメラデザイン変更は18eとの共通化が狙い？
-
-Vadim Yuryev氏が公開したiPhone18のモックアップ で興味深いのは、縦並びの2眼カメラを囲む リアカメラバンプが廃止 されている点です。iPhone17では、縦長の リアカメラバンプ内に2つのカメラが配置 され、 その間に背面マイクの開口部 が設けられています。LEDフラッシュは、リアカメラバンプの右側にある背面ガラスパネルと同一面に配置されています。
-
-iPhone18のモックアップでは、 2つのカメラが独立して背面ガラスパネルから突出 するデザインになっています。 背面マイクの開口部は2つのカメラの間から右側へと移動 し…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone18-AH-1220.jpg" alt="iPhone18とiPhone18eで異なる主要部品は3つだけ！？共通化の狙いを推察"></p>]]></description><source url="https://iphone-mania.jp/iphone18-610549/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone18-AH-1220.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_iPhone18-AH-1220.jpg"/></item>
-<item><title>MetaのAI「Muse」とCarPlayで日本語会話！降車後に調査結果も届いた</title><link>https://iphone-mania.jp/app-610567/</link><guid isPermaLink="true">https://iphone-mania.jp/app-610567/</guid><pubDate>Sat, 19 Dec 2026 16:49:52 +0000</pubDate><description><![CDATA[<p>MetaのAI「Muse」とCarPlayで日本語会話！降車後に調査結果も届いた
-
-Metaは12月18日、AIエージェント「Muse」のボイスモードを日本でも提供開始しました。前回は利用できなかったCarPlayでの音声会話を、iPhone Duoとスバルのレヴォーグ
-
-MetaのAI「Muse」とCarPlayで日本語会話！降車後に調査結果も届いた
-
-Metaは12月18日、AIエージェント「 Muse 」の ボイスモード を日本でも提供開始しました。前回は利用できなかった CarPlayでの音声会話 を、iPhone Duoとスバルのレヴォーグ レイバックで再検証しました。日本語でスムーズに会話でき、車内から依頼した調査の結果を降車後にiPhoneで確認できました。一方、音楽再生との併用には課題もありました。
-
-Meta は12月18日、パーソナルAIエージェント「 Muse 」の ボイスモード を日本でも提供開始したと発表しました。
-
-ボイスモード は、米国で11月5日に提供が開始されていた機能で、Museとリアルタイムに音声で会話できます。Museが話している途中で割り込んで会話を続けることも可能です。
-
-会話に合わせてアバターの表情や身振りが変化するほか、音声や話し方を好みに合わせて変更できます。
-
-また、音声で会話しながら、Museにバックグラウンドで作業を進めてもらうことも可能です。
-
-Metaは日本でのボイスモードの提供開始を発表した際、AppleのCarPlayでの音声会話にも言及しています。
-
-Museは、現地時間12月7日にCarPlayへの対応が発表されています。
-
-筆者は12月9日、 日本でもCarPlayでMuseを利用できるか検証しました 。
-
-CarPlayの画面からMuseを起動することはできましたが、当時は音声会話が利用できませんでした…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/19/Meta-Muse-VoiceMode-JA-0.jpg" alt="MetaのAI「Muse」とCarPlayで日本語会話！降車後に調査結果も届いた"></p>]]></description><source url="https://iphone-mania.jp/app-610567/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/19/Meta-Muse-VoiceMode-JA-0.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/19/Meta-Muse-VoiceMode-JA-0.jpg"/></item>
-<item><title>Epic Games Storeにて『1000xRESIST』が無料配布中。2026年12月21日AM1時まで</title><link>https://www.nichepcgamer.com/archives/post-134544.html</link><guid isPermaLink="true">https://www.nichepcgamer.com/archives/post-134544.html</guid><pubDate>Sat, 19 Dec 2026 16:14:32 +0000</pubDate><description><![CDATA[<p>Epic Games Storeにて『1000xRESIST』が無料配布中。2026年12月21日AM1時まで
-
-Epic Games Storeにて、『1000xRESIST』が無料配布されています。 1000xRESIST 『1000xRESIST』は人類のほとんどがいなくなった1000年後の未来を舞台にし...
-
-Epic Games Storeにて、『 1000xRESIST 』が無料配布されています。
-
-『1000xRESIST』は人類のほとんどがいなくなった1000年後の未来を舞台にしたSFアドベンチャーゲームだ。ウォッチャーとなって「全能の母」に仕え、任務をまっとうせよ。
-
-さほど遠くない未来で、我らは知る。この宇宙に生きるのは、我らのみではない、と。突如現れた、謎の巨大な異星種族。我らはそれを「占有者」(The Occupants)と呼んだ。
-
-無料配布期限は 2026年12月21日(月)AM01:00まで とのこと。やってみたい方は下記のページよりどうぞ！
-
-筆者は自作PC歴20年以上の経験を持ち、Windows OSの細部にわたるカスタマイズや高度な設定、PCゲームの最適化、PCハードウェアとソフトウェアに関する専門知識をもとに、PC環境を快適にするための情報、不具合に遭わないようにするための情報、そして、ちょっとニッチよりなPCユーザー向け記事の執筆を2015年4月から11年にわたって行っています。
-
-長年の経験により得たノウハウを活かし、初心者から上級者まで幅広く対応できる情報を提供し、読者様のPCライフをより快適で充実したものにすることを目指しています。</p><p><img src="https://www.nichepcgamer.com/wp-content/uploads/2026/12/1000xresist.jpg" alt="Epic Games Storeにて『1000xRESIST』が無料配布中。2026年12月21日AM1時まで"></p>]]></description><source url="https://www.nichepcgamer.com/archives/post-134544.html">ニッチなPCゲーマーの環境構築Z</source><media:content url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/1000xresist.jpg" medium="image"/><media:thumbnail url="https://www.nichepcgamer.com/wp-content/uploads/2026/12/1000xresist.jpg"/></item>
-<item><title>OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減</title><link>https://iphone-mania.jp/mac-610530/</link><guid isPermaLink="true">https://iphone-mania.jp/mac-610530/</guid><pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate><description><![CDATA[<p>OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減
-
-将来のiMacやMacBook Airへの採用を見据えてLG Displayが開発を進めていると噂の次世代有機EL（OLED）製造技術「FLiPP」について、2028年以降のIT製品向けOLEDパネルの製造コストがSamsung Display比で約18%低くなるとの試算が報告されました。
-
-OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減
-
-将来のiMacやMacBook Airへの採用を見据えてLG Displayが開発 を進めていると噂の次世代有機EL（OLED）製造技術「 FLiPP 」について、2028年以降のIT製品向けOLEDパネルの 製造コストがSamsung Display比で約18%低くなる との試算が報告されました。
-
-AppleがOLED搭載iMacの開発計画を見直している と報じられる中、パネルメーカー各社の製造 コスト低減が、今後のApple製品へのOLED採用計画にどのような影響を及ぼすのか 注目されます。
-
-調査会社Counterpoint Researchが公開した試算によると、Samsung Displayの第8.7世代酸化物TFT（Oxide TFT）製造ラインにおける15.5インチQHD（2,560×1,440ピクセル）OLEDパネルの製造コストは、2028年の約246ドルから2030年には約234ドルに低下する見通しです。
-
-LG Displayの第8.5世代酸化物TFT／FLiPP採用ライン では、同パネルの製造コストが約201ドルから約191ドルに低下し、 Samsung Displayに対する約18%のコスト優位性を維持 すると試算されています。
-
-FLiPP（FMM-Less innovative Pixel Patterning）は、従…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/08/11/iMac-OLED-AH-0811-1200.jpg" alt="OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減"></p>]]></description><source url="https://iphone-mania.jp/mac-610530/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/08/11/iMac-OLED-AH-0811-1200.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/08/11/iMac-OLED-AH-0811-1200.jpg"/></item>
-<item><title>iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格</title><link>https://iphone-mania.jp/iphone18-610515/</link><guid isPermaLink="true">https://iphone-mania.jp/iphone18-610515/</guid><pubDate>Sat, 19 Dec 2026 15:05:00 +0000</pubDate><description><![CDATA[<p>iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格
-
-Motorolaが2027年1月6日に発表するとみられる新型折りたたみスマートフォン「Razr Flex 27」の主な仕様と、欧州での販売価格がリークされました。
-
-iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格
-
-Motorolaが2027年1月6日に発表するとみられる新型折りたたみスマートフォン「 Razr Flex 27 」の 主な仕様 と、 欧州での販売価格 がリークされました。
-
-Razr Flex 27 には、 iPhone20 Proへの採用が噂されている LOFIC（横方向オーバーフロー蓄積容量） 技術を用いたイメージセンサー が搭載 される模様です。Motorola製スマートフォンの欧州と日本での販売価格をもとに、 Razr Flex 27が日本で発売された場合の価格も試算 しました。
-
-ドイツメディアWinFutureによると、Razr Flex 27のリアカメラは、5,000万画素の広角カメラ（F1.68）と、マクロ撮影にも対応する5,000万画素の超広角カメラ（F2.0）で構成されるとのことです。注目されるのは、 広角カメラにソニーの1/1.28型イメージセンサー「LYTIA L910」が採用 される点です。
-
-ソニーが2026年6月17日に発表した LYTIA L910は、LOFIC構造を採用した、約5,000万画素の積層型CMOSイメージセンサー です。
-
-LOFICは、フォトダイオードからあふれた電荷を別の蓄積領域に保持することで、飽和電荷量を増やす技術です。LYTIA L910では、電荷を3種類の変換効率で読み出すTCG-HDR技術と組み合わせることで、1回の露光で100dBのダイナミックレンジを実現しています。
-…</p><p><img src="https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Razr-Flex-27-1219_1.jpeg.jpg" alt="iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格"></p>]]></description><source url="https://iphone-mania.jp/iphone18-610515/">iPhone Mania</source><media:content url="https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Razr-Flex-27-1219_1.jpeg.jpg" medium="image"/><media:thumbnail url="https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Razr-Flex-27-1219_1.jpeg.jpg"/></item>
 </channel></rss>
